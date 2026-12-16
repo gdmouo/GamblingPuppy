@@ -1,0 +1,5322 @@
+[
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.007513679063503152189914294362",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.003326852986617443311664882187",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.003742253064227642074356063367",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01044898218475386168662521420",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01847513395390497146300163685",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.006724248737500000214564220423",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.005833331178952330180474274585",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.007285923253911734196888534610",
+        "market": "KXXRP15M-26DEC131800-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4648549196293325787520119835",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4414919423542024096006699354",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5016901777409090916411402535",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.5910248974895270427183333123",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3648953532239385198706142146",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4540570886772727182059277615",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4538638105876459300469890177",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4546657216199752974244776013",
+        "market": "KXXRP15M-26DEC141415-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05294938701002288965884332383",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04680343680668951613960759512",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03093761288698347021648183918",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02858449085644227209407799399",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07167531306778212405306186530",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04463448954524793300772488576",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04956303159313199490814822321",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04453590179348376703319096251",
+        "market": "KXXRP15M-26DEC141430-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1611791693838789668235794448",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1461293457482512064194227351",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1153772355705056173534516470",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.09896274571147700979560583948",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1098969087260322114617724359",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1386954146634831456990479482",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1472359126198733334089615961",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1287705177590802981963435101",
+        "market": "KXXRP15M-26DEC141445-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4945510490100204780943243501",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.5224175037104780974180527494",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5270060330628260886813662916",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.4210037148594331708062253463",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2218436949108111688765375617",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4541414858095652159828413299",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4523115483156617504479456523",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4335905515346743206958038863",
+        "market": "KXXRP15M-26DEC141500-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1176346643243333551498059098",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1160935140493319960769952612",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1429901892084821433321556257",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1423098108573711634477237349",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1719804801807363866188199224",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1326977941917410712683926225",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1294294887091905477888459733",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1320231716416717399015023889",
+        "market": "KXXRP15M-26DEC141515-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01018486545037920896282784284",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01005381283086129571153804240",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.007311908913953488515192846502",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01678043504836891237913880962",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1318922073040564843176035767",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01613103050542635643143447314",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01682388600886249579562470867",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02153542848076980344828380122",
+        "market": "KXXRP15M-26DEC141530-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05803094412280828445256834783",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04443918690175274371344728615",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02811815949519999846191761888",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03509849791546632117419546487",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01384052451238415517167626301",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.042798584190199998442094045",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03470252098182527131453116647",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03495161844527810598928030066",
+        "market": "KXXRP15M-26DEC141545-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2116913687893290160790525692",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2064173355178513977311460164",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2692504446970588245279317085",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2968287891897560830270865078",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.5577827279906082473776222356",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2589964130279411722621794086",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2544349946461670023222048092",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2830524506015318065024446363",
+        "market": "KXXRP15M-26DEC141600-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.001310961403756747235911456412",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.00005869310095697442924080258111",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.0007415535256097561005210338132",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.001519681148571843143077392007",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01098428261805140505024045782",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.0009018514764227642389319484797",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.00006364605018056730019992874536",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.001143141344566012177362667285",
+        "market": "KXXRP15M-26DEC141615-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02432838297211439775074930122",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01923605554477459396909187719",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01906228999062499883786390154",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.002217373319080863514207354646",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.161995236455463726926070507",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01817163582500000143608299696",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01738463705251174495072179338",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0250924734257029858396399496",
+        "market": "KXXRP15M-26DEC141630-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1132187196895497208859286648",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1070384197408404720912152318",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1027390140099999991638803998",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1564446899498787829459659465",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07953709009670515337811028146",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1140013394449999928958983730",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1044275482698449547564015983",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1033110092952167963737938000",
+        "market": "KXXRP15M-26DEC141715-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1506911743500661090662498596",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1747446151743155348280564056",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1633755682991228106975347046",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1601607218314370117816487775",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02255643361501338270417118888",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1593998142723684226491255610",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1721132216249887975912661604",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1304137698735197462352426469",
+        "market": "KXXRP15M-26DEC141730-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1036261306004082201528531073",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1006286171580439450384461922",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1056017836269230737378202695",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1243771134457401907844234729",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03085859618339555416322195103",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1130106455557692329179152962",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.105290527628474417035341198",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.09370173043316335037710639369",
+        "market": "KXXRP15M-26DEC141745-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2161048745687903639631439597",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.24519477476043022392578945",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1932109489988281228776758517",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1504136558527051852300738823",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2111411735734502070657804766",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2090774933097656230887571331",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2260750463061757398565011495",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1992043043171312373064389564",
+        "market": "KXXRP15M-26DEC141815-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06211191605840978264583327910",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02579838609393819331276936581",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04040007662764422997274391674",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04702054156515209690967102712",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07333870739844127068064810669",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05434188209326923034104806969",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04306979165042752190247759649",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04738541403002847609132086239",
+        "market": "KXXRP15M-26DEC141830-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2467213900528063295623916183",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.3018148824796518492657549743",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2652535142228260846183026713",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2125830923489759193227135911",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3149121572799017485557107670",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2344322361282608707600224922",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2505240980823717760525851417",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2577687705444791879443378613",
+        "market": "KXXRP15M-26DEC141845-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1739291204750684257815299227",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2038628047710037957413926556",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2016545566556962011561200153",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2122015716109275291507218197",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1488845698574558857685093711",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1805432583401898771792689104",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1803244793141974435532854727",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1841426683575366764122745765",
+        "market": "KXXRP15M-26DEC141900-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1954160759863916251212752211",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1517782573536395353640061875",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1600056544157894701179262987",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.09535411082890361332479934372",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2659321741828990480070696370",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1901394516789473703766591933",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1876429849812934373029953180",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1711480721563007492086674716",
+        "market": "KXXRP15M-26DEC141915-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04428595713750192328904008148",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04063866877163020309856466807",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03709928450750000159600832114",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06102116507413097838826161304",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.05472691304975513990535271807",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05934696804136363582016518931",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04763389920449901750570702596",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04756287381126826305069360855",
+        "market": "KXXRP15M-26DEC141930-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02882020258716272588597022805",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01603521526028693166087536815",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01270078644465648861953685127",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01683367776384756853818840718",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1153778876726394221945251527",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03152330684274809068293817244",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03156107135257786599206916079",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03083642903137410947853067456",
+        "market": "KXXRP15M-26DEC141945-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1103355969188893590888570686",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.09869466837322493307960208103",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.08687157777430555498252334126",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07406612306323833939063613547",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1708920722340490237955592740",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1073542536864583333289855717",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1085028773977594100590352615",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1045223025088484824976631369",
+        "market": "KXXRP15M-26DEC142000-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2935847429289985074568674457",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2888679436636043208751312332",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.3002890651640243906234607415",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2295453054344969890273641118",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3527073852925257343665712687",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2628879740981707348421548784",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2743922896056290296604054349",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2807880122745357673322803851",
+        "market": "KXXRP15M-26DEC142015-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06082630432396974032764051504",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.05828792104178653249433693633",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.05211969034927184422109766276",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08262960369117800171600402848",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.06224266807162886564058044599",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07591752653058252524108950950",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07167223508224989738163846901",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06458027849465664581897368776",
+        "market": "KXXRP15M-26DEC142030-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4811485251082578882395519670",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.5176292655052239784410560046",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5270070562364130427054467261",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3991549681946899058548620354",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.5120949870128322678035659363",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4678334714418478233978215713",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4601381563588885296716045520",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4743667096867600831747328385",
+        "market": "KXXRP15M-26DEC142045-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1528928899762672384320612921",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1342546298998284541930308245",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1413591497646875015327392639",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1310088349998339001643965658",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09530082310717990332983695232",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1646222884371874998423075639",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1615433418124655089441609145",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1335844191134137055481338195",
+        "market": "KXXRP15M-26DEC142100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03642212952736526683174648016",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02659257387060828305276268172",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02338620883289473773157992783",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02541774100167830334443887846",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1672563020981250277368706912",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03223280655657894704106912461",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03910832653320995116793833271",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0408208441401884594566610156",
+        "market": "KXXRP15M-26DEC142115-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04379111038648907876686955583",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03496645936162939297820618127",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03515820485515873009024161319",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05770286926338001893158518697",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03930035116564150687285484690",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05132473883373015982750042633",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.05222094905422700491147909602",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04398116954823336447425157795",
+        "market": "KXXRP15M-26DEC142130-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06545453039680652087686049338",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04291551829189951902839534991",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04386478078950000196335765783",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04802092519432538491575509325",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1633305359222838258554932914",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05598843271475000045152925135",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06101949026139049129044806906",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06306402756332840359554926294",
+        "market": "KXXRP15M-26DEC142145-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.310056248062553919849003315",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.3553694964789137823063409352",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.3666558519805555518894332219",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3798731418985244217903821047",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1622159673455712039210790574",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3268911876919444483658014818",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3145196934683045041613967003",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.3105987111326498832156417811",
+        "market": "KXXRP15M-26DEC142200-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02031077646133995600679451566",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.005933531425113959228587474779",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01029771485988372116563708525",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02084376530236238354837312644",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02111115535032601688200931730",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01743766908313953460413376557",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01455553320112037335716310573",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01490356829737944538662277619",
+        "market": "KXXRP15M-26DEC142215-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.07628930048211839750240247209",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04332704682297702475920855267",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.06036899143089887958363521887",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08351981735848469037919457052",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09386623797373698673657501389",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07397873422415730360060846502",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06873722176538934651971280615",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06976080951942411723771006662",
+        "market": "KXXRP15M-26DEC142230-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.008309948779498318218313174685",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.002142978870181389102385289903",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.004273801017137096794303770282",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.009237141610735552122438374589",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02656354947287934860617456745",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.008030521492741935637081030310",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.008581986302260711906182771952",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.008258330057075190004443879573",
+        "market": "KXXRP15M-26DEC142245-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.231056950568444513590612982",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2317828336886659606419030534",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2575949970787500011120197278",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2560056298645207984442755305",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.220369033149071253691537258",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2439839647075000005758362979",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2399005489255857114601827568",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2377888023997610701943779550",
+        "market": "KXXRP15M-26DEC142300-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01846546995058234360388462947",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01608528573164987885765677671",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01293049332291666666088612744",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02176678735199450285435178640",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.06694030070117548062994644592",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02313444733287037012706022559",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02258314457467264331830470477",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02358185665962038946025625570",
+        "market": "KXXRP15M-26DEC142315-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05653032429674954235293127997",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01353601213935595569984241176",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03203447310147058918870293097",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04743073023730752896633302761",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04638914976356163069307597230",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04115880141575630036406706034",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03069597564981685078662499165",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03635767659277730422820866881",
+        "market": "KXXRP15M-26DEC142330-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05243542339516892585207973098",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02104845342856682967591631064",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03106104373250000056806483755",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04239506433276148719342365432",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0442230933046347337135609132",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04222089942288461476438318535",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03889302651255938841267983235",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03760441695672573223614716045",
+        "market": "KXXRP15M-26DEC142345-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2777054047999416580882991623",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.3296198296815159515556127805",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2934914891760101017328231226",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2547158858005415829709372348",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1538103975550587283802775017",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2699242566303030295124760391",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2919892747491164494596641587",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2631231469772481799421044764",
+        "market": "KXXRP15M-26DEC150000-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2027004375941713271215242357",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2216288301091677210614908288",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2129975482720149226501367927",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2012913397364028948097554752",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2138655614339427559308840778",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2113807526350746226378466278",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2079027443433723611050434731",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2066201892143988995707785158",
+        "market": "KXXRP15M-26DEC150015-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.6749050994108715076408243384",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.6981947975038392663827569991",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.7175531765341397862440680492",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.6783281419673527496799764224",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4217572942421373354222624983",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.6516118015177419336118104963",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.6584253785714173165712777582",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.6384037185681387710842740419",
+        "market": "KXXRP15M-26DEC150030-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02536600612033971232875887828",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01620493449983775108330473605",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02103695987795454547838035881",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02813751126182644224537731463",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09159636848368708528136694491",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02755914651977272759827553276",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02891817653417348163718025935",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03036985937303609052849249593",
+        "market": "KXXRP15M-26DEC150045-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2343239238096003052466981949",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2544320177376307279998846530",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2747135489478723428565271602",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2220945497749466763468432926",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2731177433675231408108645306",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2471085638824468030159181677",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2382710819980136972738162206",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2466467775914190824257679479",
+        "market": "KXXRP15M-26DEC150100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01593690955224114095851465633",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01208402647889730135189767346",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01146814959027777785863731057",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01545326449336400683027361583",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07424569878599801011089723646",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02003321180396825412713602467",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02076987799731285784093202461",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01990137007703674015068428040",
+        "market": "KXXRP15M-26DEC150115-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04673847215234346984852551245",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04112659711536804551033211676",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03890885388797169811304957144",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04045597797349665987650877933",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1174856411931198174474340642",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05460989038820754661498267119",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.05526141168402908471730213908",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05265697239664150407724928619",
+        "market": "KXXRP15M-26DEC150130-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.09936043696166574788617404354",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1030157953176902965155706303",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.102875847434423077164125953",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.100871735073033130152700839",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1413381308124482451593082162",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.098406591927307693046373739",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1052333324682283271750461391",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1021806735955982245089840832",
+        "market": "KXXRP15M-26DEC150145-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06007033615031916407133386060",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03171276062323743780044394023",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04645476525288461421246659001",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04747371543266321949870632577",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08192006754050188169474490355",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05444024233141025548201586835",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03681993404250162867591588417",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0484523957997670525772211085",
+        "market": "KXXRP15M-26DEC150200-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02978209558979131636888871482",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01105091579284714948478169551",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01692546544266304396339295092",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02577675172465488933977516417",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09050049474626709984741160114",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02266688995978260766665091867",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02191324064657461351309116946",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02675421533329460155439076268",
+        "market": "KXXRP15M-26DEC150215-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03876031123514462109554748075",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01475532507638363778050054548",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02877972195889423047717866182",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03539457140337477390595601868",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07568116371903100150804151512",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03579807018677884551414223084",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03642234490421934675593307975",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03486763662780487019853663665",
+        "market": "KXXRP15M-26DEC150230-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04866923379457565527434197155",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01148645967640489532969749852",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02609406892692307692599968596",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04290887288955504467518660907",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09099491619991183818647947869",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03674452626230769362773759924",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03316558324571050945602236969",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03819041871639352451130833709",
+        "market": "KXXRP15M-26DEC150245-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04273092745744923923429931216",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02505031465706243048000001920",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03357481067454128449107001197",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04486797456734973846464662150",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09319317698512812911974030358",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04609264603188073363505124630",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04022404693949812652419973969",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04336754774113573505616541710",
+        "market": "KXXRP15M-26DEC150300-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03948032211925600428262496049",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02549573786747573682077443215",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02878209367964601790746186513",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03704465721832706236440372325",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09985947285280315861736709965",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04438431508495575182795760939",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04232290527048350773836387756",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04218880937151407792390469896",
+        "market": "KXXRP15M-26DEC150315-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03055363519566224020807256202",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02522525284268507962319133033",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01998064313035714227363057394",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02648975335240249528636893899",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07896154039110067186200413280",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03512591909404761986434750317",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03511746772505512197284717808",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03268946995594340114919530364",
+        "market": "KXXRP15M-26DEC150330-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1297869094767106196486470772",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1026044398130309364402128027",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.09854147590934343524340276014",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1021930309918989298875610210",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2165418518128131423562159611",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1193553428851010091791745471",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1294164483485120327905038826",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1221358238809008297904635976",
+        "market": "KXXRP15M-26DEC150345-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03597041949750217684657687745",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03831546259174820308107451998",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03473006015187499996948833417",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03321014426281900346924480541",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0679791336103124866459187655",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03269378442208333290012689072",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03242957457296070748282943522",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03670851250614854756846068356",
+        "market": "KXXRP15M-26DEC150400-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03253514856149975063166589465",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01004321527570313383911244249",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01875429071712598522191492559",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02593515534567021072341776223",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03420211652979335981456520324",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02525665247303149593227313410",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01992004485812092394857457376",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02270673745584303541804662640",
+        "market": "KXXRP15M-26DEC150415-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03435561306663244826766470961",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01936425994833119961860035438",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02439051124423076926344515383",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03689558331759908061194101334",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1219803993115174274317029901",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03619488242740384649633230965",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03102442782105873722048232215",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03873708182072563425757840009",
+        "market": "KXXRP15M-26DEC150430-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1638087039551853363608347658",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1434418294797190285601016027",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1413766592806451642218341668",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1384860107429710888516585105",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1135593825233672701110270271",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1528075497008064564975674101",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1568343366013033601628708529",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1415602920909099759591225310",
+        "market": "KXXRP15M-26DEC150445-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02747351505942254851064305759",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02158465096244603665097989130",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01290032223991596728168028061",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02018518653190505906892732099",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07017986354524608857005318620",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02600771392415966389517738212",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02908358842322900266818105472",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02699799932233200326187362355",
+        "market": "KXXRP15M-26DEC150500-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04485240635363496456122355073",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02984924946480324420807947597",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02528534920842696520034172456",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03659197070184072429778136317",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07995944489077101117170754858",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03887138378286516909727922251",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03366603030531637056793539940",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03957688851767824473391733563",
+        "market": "KXXRP15M-26DEC150515-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06110362818667719994206632282",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04719268726587741523521365915",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03966465811300000164425848585",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05386717454284039991492484725",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1399571876084815215332830002",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05473040698174999685236875636",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.05530096025706602741105899975",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06103251692263132273887495231",
+        "market": "KXXRP15M-26DEC150530-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1845957615119530434284721256",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1782702946514271691315255477",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1690210697314393949292807088",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1494688389091358314104387493",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2951615085986437474766299014",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1697398697977272785474692515",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1765047014499691899640936098",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1838071172284138717876000395",
+        "market": "KXXRP15M-26DEC150545-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02263024388148840135752467037",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02320913425222785105551374051",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01295629524846153770758217678",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01862368797030695626438240917",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.090991526526562889317573138",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02152841396730769192984032895",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02328278027512320919399932152",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02610200137205454393023949582",
+        "market": "KXXRP15M-26DEC150600-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01294218842127689647402615633",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.002862392377665274560050661566",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.005368807686309523738827578997",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.009286358670671678925868227595",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03933840752225627852614874152",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.008415601719444443988378718183",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.003660710412961172105995094233",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.009357819185166023849019656016",
+        "market": "KXXRP15M-26DEC150615-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4234936485326666053310039063",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4605343443943012297922827997",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4677637511243333305837815608",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3877536595766034413762780471",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4634896441552879942310281596",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4229844393956666675698185529",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4403486120680293707990366377",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4356336127753368396284129772",
+        "market": "KXXRP15M-26DEC150630-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06449748021356366437395561681",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04371378912278578703436229973",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03919726404028925703844225607",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04609791040843060295219884525",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1206673879914538317954371593",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05360648608595041381583650972",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06175625152029210454941225083",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.057927056964300280751449102",
+        "market": "KXXRP15M-26DEC150645-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02898251937025589002696503860",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01929359494887153464461469253",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02011547581902654887706208905",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03574634768178315115631192351",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04947598456354949288060293466",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03003618930685840674682565647",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03280237882945955635409674568",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02997877071872579530881498809",
+        "market": "KXXRP15M-26DEC150700-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01416731005727036531823791683",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.008399312876532005116251515895",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.006120241382518796577709320339",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.009766379788746754182583956639",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.06708485260716201490039881823",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01128252904887218077358902181",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01651152611632300606893871735",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01455840773380572761879643648",
+        "market": "KXXRP15M-26DEC150715-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2957129332129141711015118481",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2905564870917748848614040293",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.3056265962127976198740780677",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2584691881922256719710950012",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2936002644264200397539676274",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2743002963532738089442955062",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2787802107201069046002833614",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2792676016187187412385304913",
+        "market": "KXXRP15M-26DEC150730-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03974905740314440972676516155",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02935048033489260549689161176",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03148730326527778134978954069",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03562867032777733994537182658",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.269593065002605311645953896",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03499641335555555536789237673",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03954478813034202263007569046",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04600277364047520310861059967",
+        "market": "KXXRP15M-26DEC150745-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1156002299821935110442326495",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03428155170895959185192921392",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.09317385786980519403555811762",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1234266411647861866533787535",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.06962034011724258146506952486",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1038092580840909082417672745",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.05127651363435636472463310294",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07621849954251534521310851782",
+        "market": "KXXRP15M-26DEC150800-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05648400740602893103960104135",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.009587495365878133951320798504",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04032915199427480956399820822",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05883168546929702004150503108",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03171879189218164403462363289",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05310894997786259555252998767",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02057064759374268087619117344",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03499468743621973033029660660",
+        "market": "KXXRP15M-26DEC150815-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06040160973903732180409533153",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03823856191947626098734062591",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04117966609763513460601515846",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04797877466827886568051867341",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2516075894152053645092543977",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05937154013378378416982891109",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03900406294509682616768867539",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06386937399497172556584239024",
+        "market": "KXXRP15M-26DEC150830-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06946297570138291158692975336",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03460956346712797945950671641",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.05335276352895833305992798461",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06872672120274202888450059416",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02761579351079150642492057803",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.06648468906375000029753116859",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04530518798643644589278119603",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04821531456883214355596836801",
+        "market": "KXXRP15M-26DEC150845-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2143648481511107411843676714",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2494758607044912809894948805",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2153561267420886046761518776",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1921188154842098370568741115",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4093736958691221469778763896",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2059685114455696173723593524",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2248096913630707818411950297",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2361928386033103557797997009",
+        "market": "KXXRP15M-26DEC150900-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03638721887323558327939585327",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01798726244577620705161503675",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.0273501494993181820417880303",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03825093907804411976814867543",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01925985321070788053417047716",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04095659991931818201345742947",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03271178983013202514916776256",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02890377023741405360975578201",
+        "market": "KXXRP15M-26DEC150915-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04686053874444151246350516542",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01562979357352011710597955270",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02431617029549180365993939954",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03186853451628275126049993329",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2185021665228248061951026717",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04131082451782786917980018403",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04556879927852794434950701425",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04780907647938123708641868923",
+        "market": "KXXRP15M-26DEC150930-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02914094192939961261140768772",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01647315549503142508426411801",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02214360704391891935022588980",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03102777083173908019913940002",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01893010135933585997146831540",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02826828272612612539593984250",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02669476622009949747128697973",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02343035608985127053062649149",
+        "market": "KXXRP15M-26DEC150945-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06999257077252977414792873423",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03061290298719758947615126604",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.05191103129212328770405274105",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05366852265693610140668224415",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1708488180744623959713872512",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05737931865924657561555771955",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04859617022646212588753258537",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05786309266637053381113515244",
+        "market": "KXXRP15M-26DEC151000-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.004639396081520041544010210371",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0001635567942623834325813027471",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.002516120817091836630623349086",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.005106016115263516289620915634",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.001492578236116795413413690852",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.003767366843877550913129347469",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.001232597723169145419973480487",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.002275197073346594034281005217",
+        "market": "KXXRP15M-26DEC151015-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01035052161515487686126509162",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0006079632133139767726553981476",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.004387556512500000708751544064",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.006892667231774463806774888012",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01074704242046212210137078605",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.007338744783974357914259943573",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002421664424254694348313988314",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.005243194676392350582128924695",
+        "market": "KXXRP15M-26DEC151030-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.3904280902811928612699080018",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.5091050725636067654836258939",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4170873669435810826640397872",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3721509963595266654464190465",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4336370406459928210871147901",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3852801677415540585235124247",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4157811722668331523535513608",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4141406240612115842311286486",
+        "market": "KXXRP15M-26DEC151045-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4625750652244330146549125434",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.6393552020802628355664053816",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5445994312867647055561918498",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.5011951629685825422854791344",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4053043726757173524851332418",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4931591070614705885393631388",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.5511021193528149436990721348",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.5106296799835310774866040588",
+        "market": "KXXRP15M-26DEC151100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04098131344588451236338800278",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02374199451631772528688748250",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02389231793281249685744809241",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02273603632615651342161936098",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07194163252797411288895949531",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03462107220546875023323988294",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03566698137699872774480238444",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03333665433822882355989308156",
+        "market": "KXXRP15M-26DEC151215-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03535381426861603535054854438",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02219074624180420078378612501",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02707564718526785746654316726",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04246807130330514595581548360",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04685410675961377162286390542",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04225870707209821476049551017",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04216435586019062383040440679",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03551782545132354683855995022",
+        "market": "KXXRP15M-26DEC151230-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01710815810048511956232679752",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01077380897389328296916352234",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.008312466819444444290246456733",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.001903101800681810804545559132",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03822125708158219367164414969",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01417330568958333196496318527",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01811889761133644681044444831",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01288887811207252045185954179",
+        "market": "KXXRP15M-26DEC151300-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.00001008090285953434600280362463",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.00001341501871744791723135529816",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00007905062187500000317430422224",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "4.807535598211683527140884145E-15",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0001366013747240255851230832998",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.00004543868125000000504626625861",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.000004477196040635703478413623208",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.00002399612419754592990245123522",
+        "market": "KXXRP15M-26DEC151345-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04135959397770793347715220815",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03339360649357212618484223755",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.001350572779615384687618782782",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03599470374056194585762132289",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02260149046077752791939971077",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02748220935000000044874957345",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03205004891030395235155972106",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02381920421132232087016779928",
+        "market": "KXXRP15M-26DEC151445-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.002448804053715821554448189148",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0003718147710299451439591365261",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.001113399501190476202395035489",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.001351141273797513517090999308",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01215295726868749867744393232",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.0005668341916666666685217617343",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.0003540900816937438238675172781",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.001640809184386234930769612590",
+        "market": "KXXRP15M-26DEC151500-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03100786922292015839318395591",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.007715623007140822158279082762",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01382695386740000127428901637",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02688691375895435913496252119",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1689449095637571605056980342",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01326893383399999949380861610",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.007405905510953054458536439298",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02695270272976235731138163697",
+        "market": "KXXRP15M-26DEC151515-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06900995047893247252897482628",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04607784793581347528653595892",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.05245614148737863931667358575",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07253540644112966674664755294",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2092882803705168180489889675",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05182233711310679410093727354",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04961762184785113588052704538",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07010317244318442438381969183",
+        "market": "KXXRP15M-26DEC151530-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04258595226450706477255564167",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01906962477245896272810509571",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02602322541466942141950814617",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04352151069473340352176272471",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1370231293359363808187411188",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03137354714380165399562496002",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03566316306610622182625493547",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04266125675460308950471217091",
+        "market": "KXXRP15M-26DEC151545-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.07131654634764543524001737758",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03750097690127239584180963704",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03976151328000000092230198399",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06167101007843212767796016238",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1827150974992417723381839635",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04140591009578947436219117524",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04459111016102987866629177376",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06174928692230008470124348809",
+        "market": "KXXRP15M-26DEC151615-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04220133288352946996239472051",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03713894679840443449966803904",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03816469436273585120378021426",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04014336798128200416028125058",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04425775874357745789336563628",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03797802355377358647702986168",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03783442407284174543543874275",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03745430752097947345505451881",
+        "market": "KXXRP15M-26DEC151700-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08465203864175977869374258331",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.05074016530135533419734692486",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.06284104350897435923127321617",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07720896354135787567494223254",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08136866027870181474724840611",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08691701942841880341383015462",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07583283643487109283473683383",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07241089324270898252700591703",
+        "market": "KXXRP15M-26DEC151715-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.00002147994145666335273108259453",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0001663876815497527621408246906",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00009822040000000023103170734529",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "1.355627698832720387548587448E-7",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.008586713673978738005699090967",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.00002115133888888884531501351679",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.00001853926744015646832678195261",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0003307282924046345957559781832",
+        "market": "KXXRP15M-26DEC151730-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.0002391463022591798213299070757",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0001746155700505723584716135118",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.0001680723143939393966221647168",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.00008785905494071112468231189442",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.008318192177939932034630702691",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.0001906850295454545348367441128",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.0002453859152623592182573913359",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0005868797229171419462080202855",
+        "market": "KXXRP15M-26DEC151745-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1030386496478301732969967414",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.07414343780413791199352854166",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.07240504487091837083054408178",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.09167857276698085037582692833",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2160545058391232831653550040",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08280964879617347097359343621",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.09120343130595330915777983088",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.09808112246356699935776182294",
+        "market": "KXXRP15M-26DEC151800-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02270292197404156186201398749",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01444360112219276556720001806",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01721549169885786783284637639",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02278056492815590392521358854",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03567641476205095811720127296",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02049468736319796966045300094",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02267962713389688755331032868",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02158728076390924602892673389",
+        "market": "KXXRP15M-26DEC151815-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05056663044794199018658973452",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.05825311122993782738580075395",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.05847011457054054300787243789",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04836867227316191561888879911",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04080810335556825772534844294",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05534441006675675691588774957",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.05162574652237486617269442768",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05158499535345048826345843285",
+        "market": "KXXRP15M-26DEC151830-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03553526717592849709456267688",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01239170131388334313169333414",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02227380012562500001458159163",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03825099820169719022081531621",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0488051740421132279959738947",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05185779622937499983434242939",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02677307345065686454893763998",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03162664692631303998462573768",
+        "market": "KXXRP15M-26DEC151845-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05394777380421742664444049793",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02872532077756636974332096899",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04255536206050531968439556765",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05422923554464347096320705681",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07655266521160929148412923133",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05755648469587765998791102356",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03993814322409293443447402173",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04904901115589427024384324982",
+        "market": "KXXRP15M-26DEC151900-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04175763855846383579840764043",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02348216226133223719548830055",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02707842365036407767228903068",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03851380784314653273019012644",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03229820909258205610526924186",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03728083722087378791038081655",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03303629773489500674109428517",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03272919640963645156510497087",
+        "market": "KXXRP15M-26DEC151930-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05300704027630987302396289668",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03403555474514449497550381015",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04292866003142361125985764258",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05566234407593074563355056176",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09703975680862223122808607049",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04793893695694444607664083302",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04309575597470509411317090342",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05138213957497705493194962598",
+        "market": "KXXRP15M-26DEC151945-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01013408905914984544223046038",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.004291312853020449708931001485",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.006949262584837962999584037403",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01139537326360587448230362968",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03825950854941314458654329826",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.009387060685995370326973523931",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.009919895902957293995103149889",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01117297680176295337121404453",
+        "market": "KXXRP15M-26DEC152000-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4004244716318207909506870993",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4953669779080174248284188232",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4241466298390243846877652476",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3655157519718241702610927059",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4830859790029225862597063644",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3807698149219512191457294261",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3706452237076162320968290690",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4158087439326978562199623080",
+        "market": "KXXRP15M-26DEC152015-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04648028611951321029770340691",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02846800641982431050447541209",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03269499174809417038693405237",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04128632869226740431074790391",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02924593383017125413143675374",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04225323444091928277992398305",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04128111433485427824129375156",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03653606891668415700728291857",
+        "market": "KXXRP15M-26DEC152030-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1851256209250474461316553268",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2054189401177238119598759623",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2016311540826171840104941466",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1838511495566785112247548693",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2334884493749056316462903365",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1912674820658203113702959891",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1886677412648754759294270641",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1965935826495994060614846870",
+        "market": "KXXRP15M-26DEC152045-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1209746628212059267316984905",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1101088726322665464981727820",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1049192231763005783322351688",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1092004234897998948668839548",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08353458229228756328169705329",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1093540941556358362464206718",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1140257871722770990808897584",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1064311176790026105019971418",
+        "market": "KXXRP15M-26DEC152100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1622267679031870826044584101",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1750318509319373313561615346",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1776710877219798638006508609",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1774299370177402989690986370",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1850686128350177044024619032",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1739330448721476571043955164",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1701232727624236069611160196",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1737028758052373312338838611",
+        "market": "KXXRP15M-26DEC152115-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1727757414121578394688501911",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1349569125563397409147763569",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1389567318519999970267833973",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1619170107183878577183392714",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1090020023485135774063877194",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1486842520104999996412504331",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1583791984743300506102378663",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1456156954992851820918279931",
+        "market": "KXXRP15M-26DEC152130-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08019487826673550012708653930",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.08992681375872043110088478415",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.08178218888596491456503094053",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07496493256573537997672587316",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.05818525360920486173317765496",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07921399077953216331539908918",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07872993057507486383840716485",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07694198836354484723708204860",
+        "market": "KXXRP15M-26DEC152145-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4082389350227672693796792425",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4703493887408903267196466893",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4462822190746183189090110139",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3843110855455841668837705178",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4349483036532400800081246092",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4175626839812977118251046624",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4053413005919481912458466156",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4210343138178384429432190310",
+        "market": "KXXRP15M-26DEC152200-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08530584492567009102395077483",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.06114870701707786040740264040",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.07386677620905172405665255824",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08799470747955312493488621960",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.06575132761758834797235154364",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08621635768189655183769619112",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.08573396315285816942551461231",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07715104819632017949363702153",
+        "market": "KXXRP15M-26DEC152230-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.0881209412748009718557006548",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1191978865325235677212886164",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.08313560058200000035186135248",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06430435713635941796705586464",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08941897580472861333669599208",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1029075051800000053488905393",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1054718066493676137553403484",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.08949249383606181418205263256",
+        "market": "KXXRP15M-26DEC160015-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "7.137351249395421668963325592E-12",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "6.849799999999945154627312248E-8",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "2.030848770799232829227687587E-17",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0001970823465146083645388740932",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "5.807999999998871672346468876E-9",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "4.030250229069701027263522892E-12",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.000005918133706935511148416701104",
+        "market": "KXXRP15M-26DEC160230-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05494483289318785644047034221",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04507621220655828538962629574",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01771894700147058822516192458",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04297452361295845901237947206",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03338123577829015097387557474",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04328488401382352975886079475",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.04517220100310471750206188689",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03807849561940913069868499228",
+        "market": "KXXRP15M-26DEC160245-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1285181387955771994012545078",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.09717819677397194840141801609",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1009681119315624990620400523",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1450654688748946722673770741",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1139713608628688540471269435",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1329662504315625005890112212",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.137359939090506500218066664",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1144660660114176762993429293",
+        "market": "KXXRP15M-26DEC160300-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.163896024058811420259284986",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1356166663311049498783172636",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.09555715303571427835752987486",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2222267691771268573554484481",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1381484692749564016101499971",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.200935926475000003789621239",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2017014402484836148964985257",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1617719462887264601080132271",
+        "market": "KXXRP15M-26DEC160315-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08938275311875377070555683620",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.08700556503869456369268754734",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04711901852656250089430645388",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06809673897528195857572832618",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.06595557965370270672143244856",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08419720459479166842783433392",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07260342951148356934912423454",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06841395219650770670451253162",
+        "market": "KXXRP15M-26DEC160415-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.001839314023759766998689460915",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.00003016344927183117427326351886",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.000003050262352941176473504054429",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.001820786873726809727977217441",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.003569401432013396326980576001",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.00094408155897058824211644944",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.0003123883716778150217385600005",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0007705549635926689688500674541",
+        "market": "KXXRP15M-26DEC160430-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02679418701183500650275914761",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.008893275271773787895355171295",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00005152751144578315639407707590",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01524008297934352725100219328",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04063043710673391103203418022",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01799184161174698714366667365",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01990126735272276441666311542",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01482666597440699182774016669",
+        "market": "KXXRP15M-26DEC160445-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1507580430584506510159877714",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1355321574842837855915771517",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1037429872586330934839723715",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1121024621404409798605679153",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2122689212459458054656569352",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1436434158839928056822736604",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1338978620894862859242964647",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1318071462324882262534654734",
+        "market": "KXXRP15M-26DEC160500-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "1.528254787680552367853358601E-7",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0001235752712364665709156021444",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "6.051071428571077466886306803E-9",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "2.314496637761056151266988986E-8",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0009758208110871486247941254644",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.000005867272857142878610043266819",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "2.489986279338911417860701084E-7",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.00004550758660997736387441350567",
+        "market": "KXXRP15M-26DEC160515-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.006014613894471694384690042346",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.005551482674841136719484893630",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00001008992280701755465571024392",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.0005336674099970425813807312411",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02299299034424294924340815739",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.002989495034649122041163344307",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.003533595977945877948275444528",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.003711209125062189671484033265",
+        "market": "KXXRP15M-26DEC160615-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.3282363805775125187004075430",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.3387650091895066172359444548",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4283513564562499992728192425",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2454227404361178713918277607",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2664151510851466566237624001",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2873808743395833342729078927",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2827600035327929128801723873",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.3034007385829909445284420157",
+        "market": "KXXRP15M-26DEC160630-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01487023275100010929589407699",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01887078787603240687714790002",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00006726086346153846221738085238",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03160291475919278561557557862",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.0430491788106097248869771808",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02319934274423077097674815462",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03270761027462791265512484681",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01976692981841060459328867931",
+        "market": "KXXRP15M-26DEC160645-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.6824044701512586673871099903",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.7160289462625496133005690758",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.9132000352184210525356232668",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.5935006593409472578995721466",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.5000829097325318891627602203",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.7034265383203947377828409066",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.6800339126134570014444548679",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.66497255054578120478566409",
+        "market": "KXXRP15M-26DEC160730-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03544509090089588499935451263",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01168712328562303452200084060",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00008760639234693877440211445340",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03673355028592615007469348218",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.05311879993358018799474175326",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02914704278775510203155152058",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03650658622309504666796930359",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02394058430463242570387627507",
+        "market": "KXXRP15M-26DEC160745-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08062840494557206013700901124",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04721610745851296329562887308",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.001961883589108910984865654846",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08828602082987631958491117552",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1677855585379423088256758080",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08506082455940594162643105066",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.09243569270083131969363405863",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06842155925696281925101243141",
+        "market": "KXXRP15M-26DEC160800-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.0480237889635843034380514615",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02095668287306919399058307077",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02286767765823863586530261170",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05574394834240075114946695122",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1224654131931530960134445145",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.05166328718068181718888347256",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06070422466786452776779894997",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04694962005460987031242027935",
+        "market": "KXXRP15M-26DEC160815-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1012079137637789228200321371",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.07994499045429528025313076396",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02081750363544776134530311860",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06291824207533401438215345689",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1159983131389592342333815986",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07535588764085820812766475836",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.08249887886213100058488093776",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06995774682624303427760951459",
+        "market": "KXXRP15M-26DEC160830-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.000007048595651273509745417952773",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.00004359303284018477576909884477",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.000001277850961538461520305588962",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.000001869045689519005592538471491",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01187020168207593540842904508",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.00003277535961538461565581392304",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.00001323945727927654775567430318",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0003269746769997133898565560440",
+        "market": "KXXRP15M-26DEC160845-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.001922146039029457408918999011",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00001575695000000000030982184409",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.003048013075954304392296012371",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02365159595610695947148366888",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.00177514544444444442989366411",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002861242542983780415240620912",
+        "market": "KXXRP15M-26DEC160930-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.002473449425313546421816115546",
+        "market": "KXXRP15M-26DEC160930-30"
+    }
+]
