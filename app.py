@@ -96,7 +96,7 @@ class App:
                 ui.kelly_fraction.set(kelly_fraction)
 
             estimation_method = machine_settings.get("estimation_method","")
-            if estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
+            if estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
                 ui.estimation_method.set(estimation_method)
                 
             if env in ("Demo","Production"):

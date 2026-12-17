@@ -496,18 +496,20 @@ class GamblingPuppy:
 
             if (estimation_method == 'Ensemble'):
                 est = ['Mix']
-                if self.series_ticker == 'KXBTC15M' or self.series_ticker == 'KXETH15M':
-                    if vol_1m <= Decimal('0.0004'):
-                        est = ['AbliterationT', 'Empirical']
-                else:
-                    if vol_1m <= Decimal('0.0006'):
-                        est = ['AbliterationT', 'Empirical']
+                #if self.series_ticker == 'KXBTC15M' or self.series_ticker == 'KXETH15M':
+                #    if vol_1m <= Decimal('0.0004'):
+                #        est = ['AbliterationT', 'Empirical']
+                #else:
+                #    if vol_1m <= Decimal('0.0006'):
+                #        est = ['AbliterationT', 'Empirical']
 
-                if vol_1m <= Decimal('0.0008'):
-                    est = ['Empirical', 'WateverThisIs']
+                if vol_1m <= Decimal('0.0006'):
+                    est = ['AbliterationT', 'WateverThisIs','AblT2']
                 
                 if abs(Decimal(str(yes_bid)) - Decimal('0.5')) <= Decimal('0.10'):
                     est = ['Historical']
+            elif (estimation_method == 'Ensemble_2'):
+                est = ['WateverThisIs','AbliterationT','AblT2']
             else:
                 est = [estimation_method]
 

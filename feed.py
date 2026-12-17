@@ -1,6 +1,5 @@
 import threading
 from tkinter import messagebox
-from datetime import datetime, timezone
 import logging
 from feed_ui import (MonitorUI)
 from coinbase_socket import (CoinbaseSocket)

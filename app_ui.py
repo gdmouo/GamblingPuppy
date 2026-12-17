@@ -98,18 +98,6 @@ class AppUI:
         right = ttk.LabelFrame(frame, text="Extensions", padding=8)
         right.grid(row=0, column=1, sticky="nsew", padx=(4, 0))
 
-       # btc = ttk.LabelFrame(frame, text="Extensions", padding=8)
-        #btc.grid(row=0, column=2, sticky="nsew", padx=(4, 0))
-
-        #eth = ttk.LabelFrame(frame, text="Extensions", padding=8)
-        #eth.grid(row=0, column=3, sticky="nsew", padx=(4, 0))
-
-        #sol = ttk.LabelFrame(frame, text="Extensions", padding=8)
-        #sol.grid(row=0, column=4, sticky="nsew", padx=(4, 0))
-
-       # xrp = ttk.LabelFrame(frame, text="Extensions", padding=8)
-       # xrp.grid(row=0, column=5, sticky="nsew", padx=(4, 0))
-
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         self.execute_loop_button = ttk.Button(row, text='Execute', command=self.app.execute_machines)
         self.execute_loop_button.pack(side='left')
@@ -178,7 +166,7 @@ class AppUI:
         self.estimation_method_combo = ttk.Combobox(
         row,
         textvariable=self.estimation_method,
-        values=['Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'],
+        values=['Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'],
         state="readonly",
         width=18
         )

@@ -4358,5 +4358,1890 @@
         "estimation_method": "Mix",
         "brier_value": "0.3327003743239580295780478843",
         "market": "KXBTC15M-26DEC160900-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2973462555607220522717479959",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.3280730945670907426354811915",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5541094436689393911015176918",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3961461103387643545847064088",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4045752629086941540166378179",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3849689362628787871613011917",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3822396546497107944034142432",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.3811119554370091392274058924",
+        "market": "KXBTC15M-26DEC161100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.07804630277293175119505689519",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04471098676194429491196571411",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.09662862758773584827590188943",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1403603629975816631430558494",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2854870115297137210305576188",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1422994000047169803493337820",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1430365858737974609031104559",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1180812667598559635555434412",
+        "market": "KXBTC15M-26DEC161115-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1957489272291096666687918695",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2164184828235741074903518721",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4154060863816287822608960542",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2825534006494633927861834994",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3124081925125526405112693437",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2763637290863636326392019655",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2811429521714769408262679973",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2739636089510623649910676314",
+        "market": "KXBTC15M-26DEC161130-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.5888804987730463756891720352",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.6195457157918413862352237830",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.7002895712814516128192195949",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.4711343839069873818453479852",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.276262328595771847809761735",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4404997193352822586624592052",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4528313885878633942765761324",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4963260944798884841946173160",
+        "market": "KXBTC15M-26DEC161145-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1316972886348274712376044638",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1268164070919083133103219535",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02133601988863636434815372550",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07340999197350211560051081433",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07470530173662801161770966573",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07969889517479338618346512489",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.08414354345391701717530116066",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07802612704240957965720096989",
+        "market": "KXBTC15M-26DEC161200-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1202582862362715908255008460",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1150891059167731275277337997",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.008250510657627118211589752275",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06779047842445431712841320693",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07490933896817912649673972469",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07111669761737288248144375324",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07257138973982347559542402608",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06860149828724532008904841988",
+        "market": "KXBTC15M-26DEC161215-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1296141817118032995988648525",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1400249827415550781195762908",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1667086728445652162916110899",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1414093781947173331831469880",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1895113099745255194720890476",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1584315759380434802675969953",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1550804031338908517573836192",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1447725431107680856745021981",
+        "market": "KXBTC15M-26DEC161230-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.5507567191627702541424169706",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.583688102968822028668421898",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.7603482367573809533683614266",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.5126448717157504504060818772",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3218398936595317121986935446",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4655707125714285720018148603",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4749732655567718556113702594",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.5135074329149241986009983604",
+        "market": "KXBTC15M-26DEC161245-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1246505265524229295922951503",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1130071068641769554439841875",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2619720343007692336379796014",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1559559031656891890559727565",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1936527800128982831991867869",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1475373842053846130958304776",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.148194962754470850929408378",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1560730374363016853684907522",
+        "market": "KXBTC15M-26DEC161300-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05677218492871658332553667275",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.05571070957759199796550435435",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04209258429147059011319888931",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08198085495266127916787206574",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1580018846951741001433350631",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08408586031941176712997061692",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.08152135637140458345932407759",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07212212136215573533889863356",
+        "market": "KXBTC15M-26DEC161315-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2194075187143872970495587488",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2292430653994843848997030562",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2043119279216292131558074873",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1474106812227751857585635891",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1545941035760754041485639413",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1670775932393258436086801387",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1660566810478387047894072364",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1756486435743358521303790515",
+        "market": "KXBTC15M-26DEC161330-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1212833189818041336433214885",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1257247103015290612481914651",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1899074777171717172141360503",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1037354847377458428683794499",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.07223275751507058194246192745",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1078386060398989923766432985",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1081260101312384123845074794",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1131857474990110112693990114",
+        "market": "KXBTC15M-26DEC161345-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.0020598558940740322683367608",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.001207385185404791985695677202",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.001439731492800000035555368070",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.002484752275486537465419697875",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.005296997769071713111981831606",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.002695639136399999773585710726",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002959624153938894767279661919",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.002369731894566811892515044238",
+        "market": "KXBTC15M-26DEC161400-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01898777917252560990250187120",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01179904543740392497754122501",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01977513739399038497034391835",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02530620137494084859771373990",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03965860396489051858289490912",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02800953265673076918428477002",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03034140774800208542965103048",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02383041353590759062713084234",
+        "market": "KXBTC15M-26DEC161415-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2041169249404643696750691101",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1999508373859432745658476849",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1323051297382022476518664939",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1742245580568037448166517529",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2282367071073533108268773121",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1462428230463483134143062442",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1459697897558627688015256992",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1724918477132569519235435504",
+        "market": "KXBTC15M-26DEC161430-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2684830902045235732975907742",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2961974972808961276000683027",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4221193822376760549373418294",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3657258305737087474218979110",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.22998108285837282803798572",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3728643374792253489657462755",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3864593730386709387456200970",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.3290210191694882706040788310",
+        "market": "KXBTC15M-26DEC161445-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.003206583243027519349425275247",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.004565674651049925216445643586",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.008202729990878378752542530291",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.008523520346035876568058601186",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.02419653915060233582544692222",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01260098059391891990354739857",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01032651242124118989312084352",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.008773211603352588869248801265",
+        "market": "KXBTC15M-26DEC161500-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.5804595163041321770761677354",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.5689181649235595926317553910",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5449236577481707336632325376",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.4650735783217961560997515515",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3795807651203281868145486232",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4396121759128048854440533617",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4501863924243552016013235407",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4845219693592649873805893312",
+        "market": "KXBTC15M-26DEC161515-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2037532827563780451881520465",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2322224686447578003661787867",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.3364311093793478259509544502",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3137999526437554267644156502",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2804018405360753223869644459",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3118731748304347893571773176",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3160764934872201308938202937",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2819606700754549541730114924",
+        "market": "KXBTC15M-26DEC161530-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4875524685399799520509527744",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4803220441632042195318240364",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4370731333527777658527602031",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.4026766124617533941065629789",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3474959517664990870619447178",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3858689592423611148476138128",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3915193203039510390002478744",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4143037359127465593674413247",
+        "market": "KXBTC15M-26DEC161545-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02754386735080741674782795427",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.02599380825689177190495318070",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04064599056380597187610512019",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05965069593387300606620929736",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1020451993056314522859020629",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.07097677788507462618244584876",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06837192662191232540106172590",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05221741530147995218001748018",
+        "market": "KXBTC15M-26DEC161600-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2016708569212833309795889027",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2512201731363207532286889467",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5418392543367187534137967462",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.3833729533380235194307434038",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3238695872115550109522096719",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.3851933800929687461260039372",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.3894261442372764827811186347",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.3446534989647201196842262594",
+        "market": "KXBTC15M-26DEC161615-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.00006614052965774117171347946305",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.00002683516741739926242972852067",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00002249833095238093215131008103",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.000008904319481131945691775374367",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.002359827290989713866150602910",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.0001101478761904764681212212520",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.000151634407550542020715417335",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.0001700637452726717510781148958",
+        "market": "KXBTC15M-26DEC161630-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06989505290316596611130547028",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03936767402217550231094798890",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04520288867753623220452883499",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.09779918363665899317386054097",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1624516662656651154081699767",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1136469606047101446677570089",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1235415515229560145366805306",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.08517198471453082914376853381",
+        "market": "KXBTC15M-26DEC161645-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.387157969642038341236409288",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4173392303719008140021489493",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2986445523708333333362120973",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.337086069670546464749867783",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2299717459888553938613799067",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2850318511124999840524855208",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.284543387901614798318166227",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.3167181729046867725897491228",
+        "market": "KXBTC15M-26DEC161700-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06714325212211875531043754544",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.03744100436963639448908068938",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.06672937247867646804874079191",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07088988678674101415272182287",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1274352937725739970240015076",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08888060539779411753231494379",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.09149845311648630349131230882",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07551040348913295266691170712",
+        "market": "KXBTC15M-26DEC161715-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1205557415008316221328347405",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.068395838854633075125370162",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04395896069673913051545955404",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07074707232650511680466694357",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08014010838274803454850729430",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.06984094914565217711015072191",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06791093797830660944325922383",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07277793467368621382902027978",
+        "market": "KXBTC15M-26DEC161730-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01654466628745398741942349050",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01235058302205772672087247923",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01945803957083333244076858530",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03145872764969905184074477031",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08110204987324300420451352969",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02871423326041666546306496688",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02837638190145505644229658233",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02668608421899232288557081392",
+        "market": "KXBTC15M-26DEC161745-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.002803704818317950506304734471",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0006846277905869261707341178659",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.001022077411016949145868564248",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.001135131759060025588958085971",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01842027734516490195883427285",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.001571251875000000070543259423",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002538181876430551479634454358",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.002621994097808609886315479597",
+        "market": "KXBTC15M-26DEC161800-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.06532272972203147514612236448",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.04223355406898867056925860638",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04749094037007575661414493576",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.07088194331937204183787844753",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09854211337566594470585809135",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.06881855646590909181670181133",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07473363195251817102375913029",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06490981756643097638850096555",
+        "market": "KXBTC15M-26DEC161815-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.05220260690939651060229525485",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.05056837575206338024167988783",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.05501878107269230672994052448",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.06428777083226614223417914522",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1146802870370985098213842922",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.06393938449615384631742534846",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06380720930383551441246958709",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.06306626185482775946693104715",
+        "market": "KXBTC15M-26DEC161830-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2235359066174508665332971724",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.2115915100388466968251105646",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2038489338982638879333014290",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1867557645834564213751739953",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1676433534529819989527713092",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2035837568572916640819324651",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2018958725771515041025818133",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1973686425791593281973798119",
+        "market": "KXBTC15M-26DEC161915-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.6968742940595453590023174919",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.6661330691030453476747855593",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.78637963175904255437978216",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.7283585221720691714250622338",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.4639285824205470651293341548",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.6960932268582446810706105264",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.7141867246802049146796400233",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.6743543911198649797653200135",
+        "market": "KXBTC15M-26DEC161930-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02715756822387729832398155661",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01133666935393716595208997697",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.003974080838218390985290552382",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03007318881257613390931372166",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.03741089309511946273245527292",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02607312792614942672712917348",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01859432539809619953871019282",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01854881848435348518474276685",
+        "market": "KXBTC15M-26DEC161945-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04388263510899176061120777019",
+        "market": "KXBTC15M-26DEC162000-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.02947025000000000116165256428",
+        "market": "KXBTC15M-26DEC162000-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.001861768442032546266293508769",
+        "market": "KXBTC15M-26DEC162015-15"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.005204519607843136662539200629",
+        "market": "KXBTC15M-26DEC162015-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2185829868312067072664847521",
+        "market": "KXBTC15M-26DEC162030-30"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.2274431844660194127722284305",
+        "market": "KXBTC15M-26DEC162030-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01935252378134040529550693749",
+        "market": "KXBTC15M-26DEC162045-45"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.03144092708333333351520636851",
+        "market": "KXBTC15M-26DEC162045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01370536110570604507678913002",
+        "market": "KXBTC15M-26DEC162100-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.01102891752577319570453887462",
+        "market": "KXBTC15M-26DEC162100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05702859525668924690731498232",
+        "market": "KXBTC15M-26DEC162115-15"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.04135684042553191559902261340",
+        "market": "KXBTC15M-26DEC162115-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2071828242604619593012925669",
+        "market": "KXBTC15M-26DEC162130-30"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.1954173684210526333109610234",
+        "market": "KXBTC15M-26DEC162130-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1141973110455239596484020184",
+        "market": "KXBTC15M-26DEC162145-45"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.1364117634408602156514979675",
+        "market": "KXBTC15M-26DEC162145-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02611363012099515783917685911",
+        "market": "KXBTC15M-26DEC162200-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.01415013636363636389422807320",
+        "market": "KXBTC15M-26DEC162200-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.04840559329856531162845729117",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.07165379378237016028361366238",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00006167226760563379853244090693",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.01035485328566073319094916475",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04921448582854366227713742975",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01892945762922535226161114230",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07219552321692320003570837608",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.03003274098003181561278197194",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.01525461971830985963695968183",
+        "market": "KXBTC15M-26DEC162230-30"
+    },
+    {
+        "estimation_method": "Ensemble",
+        "brier_value": "0.02177180710396009052244035061",
+        "market": "KXBTC15M-26DEC170000-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.03634130888030887807498898727",
+        "market": "KXBTC15M-26DEC170000-00"
+    },
+    {
+        "estimation_method": "Ensemble",
+        "brier_value": "0.5518557655609160146020859606",
+        "market": "KXBTC15M-26DEC170015-15"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.5401150943396226455472941547",
+        "market": "KXBTC15M-26DEC170015-15"
+    },
+    {
+        "estimation_method": "Ensemble",
+        "brier_value": "0.02000776069258614740183948296",
+        "market": "KXBTC15M-26DEC170030-30"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.01777508955223880526904507076",
+        "market": "KXBTC15M-26DEC170030-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1844499652082118746524541695",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1800053993549411169038425289",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1668397633068345339888889942",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1667533638611251605102297684",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1647630341569286086491736895",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1667647586053956823903846414",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1660019870929858368472666165",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1676453926695797512361070757",
+        "market": "KXBTC15M-26DEC170045-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.4346380074729871636984501607",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.4636535665363456651639993107",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.5402121227946428560908303405",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.4712604547850830377150145941",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.3717443615766203888664456102",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4904870738104761932573551810",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.4834685896955775744288110529",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.4609829750091385282119955047",
+        "market": "KXBTC15M-26DEC170100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1830500694973978588793884183",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1612569575659742251671614251",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1436556771523913060512130696",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.148708546286829541320420686",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1671552091138235775347624267",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1531150858611956512008133061",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1551698292592300956052943333",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1560679157185067098843653758",
+        "market": "KXBTC15M-26DEC170115-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1052339118795733384364167767",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.09458712816665870077914672530",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.06687294507941810428813529586",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08506467017812046149975990409",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1408370738448506337942968695",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08398795244579741413215067599",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.08450731210623915129368696647",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.09093797692426165008826918004",
+        "market": "KXBTC15M-26DEC170130-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.02237540443347084515303483350",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01231923854482100962045438130",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02001204470997854097481140694",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.02678545870990772155529619644",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.08308164730409697592403583948",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.02870899281233905485126800356",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.02921720456223155688886505852",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02793304664896191107380923884",
+        "market": "KXBTC15M-26DEC170145-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08634238705318697744225764318",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.07784647901569018058780358049",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03127704688555555614913770027",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03271290324244287279795400476",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1041918738542757375054551486",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.06542278589555555762999261547",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.07498836387726869917670672618",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05661476030788972209063045351",
+        "market": "KXBTC15M-26DEC170830-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.0297170702632065037450721766",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.01361684489582605128779919977",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00003553946333333333282986577704",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03076378982777650568357102203",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.09963112288514880583252566644",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03082844430999999945743195417",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.03183840722763958921901146082",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02594834419599246614176500387",
+        "market": "KXBTC15M-26DEC170845-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.09535277125722874644690833881",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1038447392541696083733648426",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1118407858282670464515378334",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1054842528029307376476862966",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1460488797243386142676686780",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1082498731973011357116796388",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1073709539595766908746735282",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.1033079087913202438342686018",
+        "market": "KXBTC15M-26DEC170900-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.005523513081475940080084136559",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.001274338089323461924909188684",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "1.299319832402234619531722510E-7",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.006253503083834939464195549844",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.04709126026752903267100284126",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.006636466505865921795488212737",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.006499428185866900642725928737",
+        "market": "KXBTC15M-26DEC170915-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.005656035610726040687673079430",
+        "market": "KXBTC15M-26DEC170915-15"
     }
 ]

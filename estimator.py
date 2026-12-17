@@ -12,9 +12,7 @@ SECONDS_IN_DAY = 86400
 SECONDS_IN_HOUR = 3600
 HOURS_IN_YEAR = 8760
 
-from datetime import datetime, timezone
-
-def to_unix_timestamp(self, value):
+def to_unix_timestamp(value):
     if isinstance(value, datetime):
         if value.tzinfo is None:
             raise ValueError("Naive datetime is not supported")
@@ -36,7 +34,7 @@ class WinEstimator:
         self.dada = dada
 
         if enable_brier_recording == True:
-            self.brier_recorder = BrierRecorder(self.series,['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'], self)
+            self.brier_recorder = BrierRecorder(self.series,['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Kalshi','Ensemble'], self)
 
     def refresh_volatility(self):
         with self._volatility_lock:
@@ -72,10 +70,6 @@ class WinEstimator:
                         print(str(exc))
                         return None
                     if dict_update:
-                        #meow = {item["time"]: item['close'] for item in dict_update}
-                        #self.coinbase_api.minute_volatility_candles = self.coinbase_api.minute_volatility_candles | meow
-
-                        #array.extend(meow.values())
                         if dict_update:
                             sorted_updates = sorted(dict_update, key=lambda item: int(item["time"]))
                             meow = {int(item["time"]): item["close"] for item in sorted_updates}
@@ -156,8 +150,8 @@ class WinEstimator:
             raise ValueError("CF Benchmarks index does not match the market")
         if not np.isfinite(price) or price <= 0:
             raise ValueError("Invalid CF Benchmarks price")
-        if not 0 <= now_ms - tick_ms <= 5000:
-            raise ValueError("CF Benchmarks tick is stale or ahead of the clock")
+        #if not 0 <= now_ms - tick_ms <= 5000:
+        #    raise ValueError("CF Benchmarks tick is stale or ahead of the clock")
         if now_ms >= close_ms:
             raise ValueError("Market has closed")
 
@@ -187,10 +181,10 @@ class WinEstimator:
             observed_sum = observed * average
 
         self.refresh_volatility()
-        if now is None:
-            check_ms = time.time() * 1000
-            if check_ms >= close_ms or check_ms - tick_ms > 5000:
-                raise ValueError("Benchmark snapshot expired while loading volatility")
+        #if now is None:
+        #    check_ms = time.time() * 1000
+        #    if check_ms >= close_ms or check_ms - tick_ms > 5000:
+        #        raise ValueError("Benchmark snapshot expired while loading volatility")
 
         remaining = 60 - observed
         first_unknown_ms = start_ms + (observed + 1) * 1000
@@ -572,6 +566,12 @@ class WinEstimator:
             up_mix = 0.1428 * (up_log) + 0.1428 * (up_emp) + 0.1428 * (up_t) + 0.1428 * (up_wha) + 0.1428 * (up_meow) + 0.1428 * (up_vag) + 0.1428 * (jump)
             up_mix = float(up_mix)
 
+            #kalshi = self.dada.feed.yes_ask_dollars_str
+            #            if kalshi is not None:
+             #               data = {'Lognormal': up_log, 'Empirical': up_emp, 'AbliterationT': up_t, 'WateverThisIs': up_wha, 'Historical': up_vag, 'AblT2': up_meow, 'Jump': jump, 'Mix': up_mix}
+            #                self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, ['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'])
+            
+
             if self.enable_brier_recording == True:
                 data = {'Lognormal': up_log, 'Empirical': up_emp, 'AbliterationT': up_t, 'WateverThisIs': up_wha, 'Historical': up_vag, 'AblT2': up_meow, 'Jump': jump, 'Mix': up_mix}
                 self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, ['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'])
@@ -622,6 +622,13 @@ class WinEstimator:
             count += 1
 
         average = total/float(count)
+
+        kalshi = self.dada.feed.yes_ask_dollars_str
+        if kalshi is not None:
+            val = float(kalshi)
+            data = {'Ensemble': average, 'Kalshi': val}
+            self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, ['Ensemble','Kalshi'])
+        
         
         return average
 
@@ -633,7 +640,6 @@ class WinEstimator:
         spot = params['spot']
         minutes_remaining = params['minutes_remaining']
 
-        
         try:
             match estimation_method:
                 case 'Lognormal':
