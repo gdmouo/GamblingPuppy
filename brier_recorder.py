@@ -14,6 +14,7 @@ class BrierRecorder:
         self.current_market = ""
         self.dada = dada
         self.file = project_dir / f"files/brier_records/.{series}_briar_file.json"
+        self.last_pair = self.get_recent_saved_pair()
 
     def append_to_list(self, predictions, market_ticker, estimation_methods):
         if self.current_market != "" and market_ticker != self.current_market:
@@ -37,18 +38,31 @@ class BrierRecorder:
         else:
             return False
 
+        results = []
         try:
             for estimation_method in estimation_methods:
                 value = Decimal(value)
                 total = sum((Decimal(prediction) - value)**2 for prediction in self.prediction_entries[estimation_method])
                 entry = Decimal(total)/Decimal(len(self.prediction_entries[estimation_method]))
                 self.prediction_entries[estimation_method].clear()
-                self.save_result(entry, self.current_market, estimation_method)
+                result = self.save_result(entry, self.current_market, estimation_method)
+                results.append(result)
         except Exception as exc:
             print(str(exc))
             return False
 
+        self.last_pair = results
+
         return True
+
+    def get_recent_saved_pair(self):
+        if self.file.exists() and self.file.stat().st_size > 0:
+            with open(self.file, "r", encoding="utf-8") as file:
+                data = json.load(file)
+        else:
+            return None
+
+        return data[-2:]
 
     def save_result(self, value, market_ticker, estimation_method):
         result = {
@@ -67,3 +81,5 @@ class BrierRecorder:
 
         with open(self.file, "w", encoding="utf-8") as file:
             json.dump(data, file, indent=4)
+
+        return result

@@ -10,8 +10,14 @@ class MonitorUI:
         self.dada = dada
         self.refresh_ui_thread = threading.Event()
         self.refresh_ui_running = False
+        self._avg_60s_data = None
+        self._last_60s_windowed_average_15min = None
+        self._market_ticker = None
+        self._strike = None
+        self._close_time = None
+        self._yes_ask = None
+        self._yes_bid = None
         self.build_ui()
-        self.start_refresh_ui(1)
 
     def build_ui(self):
         self.build_market_metrics()
@@ -59,41 +65,3 @@ class MonitorUI:
         ttk.Label(row, text='Benchmark 60s: ').pack(side='left')
         self.benchmark_60s = ttk.Label(row, text='')
         self.benchmark_60s.pack(side='left')
-
-    def refresh_ui_loop(self, interval):
-        try:
-            self.refresh_ui()
-        except Exception as exc:
-            logging.warning('%s metadata: %s', 'Idk', exc)
-
-        while not self.refresh_ui_thread.wait(interval):
-            try:
-                self.refresh_ui()
-            except Exception:
-                continue
-            continue
-    
-    def refresh_ui(self):
-        dada = self.dada
-        self.current_value.config(text=f'{dada.current_spot_str}')
-        self.current_avg_60s.config(text=f'{dada.avg_60s_data_str}')
-        self.yes_bid_dollars.config(text=f'{dada.yes_bid_dollars_str}')
-        self.yes_ask_dollars.config(text=f'{dada.yes_ask_dollars_str}')
-        self.market_ticker.config(text=f'{dada.current_market_ticker}')
-        self.close_time.config(text=f'{dada.close_time_str}')
-        self.strike.config(text=f'{dada.strike_str}')
-        self.benchmark_60s.config(text=f'{dada.benchmark_60s_str}')
-
-    def start_refresh_ui(self, interval):
-        self.refresh_ui_running = True
-
-        def worker():
-            try:
-                self.refresh_ui_loop(interval)
-            except Exception as exc:
-                logging.warning('%s metadata: %s', 'Idk', exc)        
-            finally:
-                self.refresh_ui_thread.set()
-                self.refresh_ui_running = False
-
-        threading.Thread(target=worker, daemon=True).start()

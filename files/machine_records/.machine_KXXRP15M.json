@@ -1,6 +1,272 @@
-{
-    "count": "3.08",
-    "side": "no",
-    "limit": "0.46",
-    "market_ticker": "KXXRP15M-26DEC170930-30"
-}
+[
+    {
+        "count": "1.08",
+        "side": "yes",
+        "limit": "0.11",
+        "market_ticker": "KXXRP15M-26DEC171645-45",
+        "minutes_left": "5.617669383333333",
+        "estimation_method": "Mix",
+        "edge": "0.023855194059555787"
+    },
+    {
+        "count": "1.09",
+        "side": "no",
+        "limit": "0.61",
+        "market_ticker": "KXXRP15M-26DEC171745-45",
+        "minutes_left": "13.8504935",
+        "estimation_method": "Mix",
+        "edge": "0.039321512013435145"
+    },
+    {
+        "count": "1.29",
+        "side": "no",
+        "limit": "0.40",
+        "market_ticker": "KXXRP15M-26DEC171800-00",
+        "minutes_left": "13.870325733333335",
+        "estimation_method": "Mix",
+        "edge": "0.04873217458418816"
+    },
+    {
+        "count": "1.59",
+        "side": "no",
+        "limit": "0.79",
+        "market_ticker": "KXXRP15M-26DEC171815-15",
+        "minutes_left": "13.826080566666667",
+        "estimation_method": "Mix",
+        "edge": "0.08337716615892254"
+    },
+    {
+        "count": "5.09",
+        "side": "no",
+        "limit": "0.20",
+        "market_ticker": "KXXRP15M-26DEC171900-00",
+        "minutes_left": "0.5606672833333334",
+        "estimation_method": "Mix",
+        "edge": "0.13554055984829905"
+    },
+    {
+        "count": "1.00",
+        "side": "no",
+        "limit": "0.22",
+        "market_ticker": "KXXRP15M-26DEC171930-30",
+        "minutes_left": "10.087716366666665",
+        "estimation_method": "Mix",
+        "edge": "0.0650131467392161"
+    },
+    {
+        "count": "2.95",
+        "side": "no",
+        "limit": "0.18",
+        "market_ticker": "KXXRP15M-26DEC171945-45",
+        "minutes_left": "11.983584",
+        "estimation_method": "Mix",
+        "edge": "0.06301355975306719"
+    },
+    {
+        "count": "2.13",
+        "side": "no",
+        "limit": "0.40",
+        "market_ticker": "KXXRP15M-26DEC172000-00",
+        "minutes_left": "6.669445866666666",
+        "estimation_method": "Mix",
+        "edge": "0.07296207176456487"
+    },
+    {
+        "count": "13.08",
+        "side": "yes",
+        "limit": "0.07",
+        "market_ticker": "KXXRP15M-26DEC172015-15",
+        "minutes_left": "0.7509379333333333",
+        "estimation_method": "Mix",
+        "edge": "0.10515282182507735"
+    },
+    {
+        "count": "6.84",
+        "side": "no",
+        "limit": "0.07",
+        "market_ticker": "KXXRP15M-26DEC172030-30",
+        "minutes_left": "2.8883366166666664",
+        "estimation_method": "Mix",
+        "edge": "0.060460191809512065"
+    },
+    {
+        "count": "2.78",
+        "side": "no",
+        "limit": "0.23",
+        "market_ticker": "KXXRP15M-26DEC172045-45",
+        "minutes_left": "6.002410283333333",
+        "estimation_method": "Mix",
+        "edge": "0.061092520168914616"
+    },
+    {
+        "count": "2.37",
+        "side": "no",
+        "limit": "0.46",
+        "market_ticker": "KXXRP15M-26DEC172100-00",
+        "minutes_left": "6.235619666666667",
+        "estimation_method": "Mix",
+        "edge": "0.07202797848139825"
+    },
+    {
+        "count": "2.33",
+        "side": "no",
+        "limit": "0.46",
+        "market_ticker": "KXXRP15M-26DEC172115-15",
+        "minutes_left": "13.456205616666667",
+        "estimation_method": "Mix",
+        "edge": "0.07090874361472183"
+    },
+    {
+        "count": "2.89",
+        "side": "no",
+        "limit": "0.34",
+        "market_ticker": "KXXRP15M-26DEC172200-00",
+        "minutes_left": "13.847112933333333",
+        "estimation_method": "Mix",
+        "edge": "0.07328765666412712"
+    },
+    {
+        "count": "2.77",
+        "side": "no",
+        "limit": "0.29",
+        "market_ticker": "KXXRP15M-26DEC172215-15",
+        "minutes_left": "8.953544533333334",
+        "estimation_method": "Mix",
+        "edge": "0.07260551324968001"
+    },
+    {
+        "count": "2.55",
+        "side": "no",
+        "limit": "0.47",
+        "market_ticker": "KXXRP15M-26DEC172230-30",
+        "minutes_left": "12.646425383333334",
+        "estimation_method": "Mix",
+        "edge": "0.06762421466539198"
+    },
+    {
+        "count": "5.38",
+        "side": "no",
+        "limit": "0.12",
+        "market_ticker": "KXXRP15M-26DEC172300-00",
+        "minutes_left": "3.923767916666667",
+        "estimation_method": "Mix",
+        "edge": "0.06399234771522477"
+    },
+    {
+        "count": "8.09",
+        "side": "yes",
+        "limit": "0.08",
+        "market_ticker": "KXXRP15M-26DEC180000-00",
+        "minutes_left": "3.2999489",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.06577811566439032"
+    },
+    {
+        "count": "22.81",
+        "side": "no",
+        "limit": "0.07",
+        "market_ticker": "KXXRP15M-26DEC180100-00",
+        "minutes_left": "2.24424705",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.15301432854225475"
+    },
+    {
+        "count": "16.38",
+        "side": "no",
+        "limit": "0.09",
+        "market_ticker": "KXXRP15M-26DEC180130-30",
+        "minutes_left": "2.1330000833333336",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.19518286424546172"
+    },
+    {
+        "count": "11.24",
+        "side": "no",
+        "limit": "0.14",
+        "market_ticker": "KXXRP15M-26DEC180245-45",
+        "minutes_left": "1.8239901333333333",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.2838595812424977"
+    },
+    {
+        "count": "3.30",
+        "side": "no",
+        "limit": "0.46",
+        "market_ticker": "KXXRP15M-26DEC180315-15",
+        "minutes_left": "4.9959309166666666",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.17311530528414837"
+    },
+    {
+        "count": "3.48",
+        "side": "no",
+        "limit": "0.46",
+        "market_ticker": "KXXRP15M-26DEC180445-45",
+        "minutes_left": "4.410627016666667",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.16582608638615232"
+    },
+    {
+        "count": "3.75",
+        "side": "no",
+        "limit": "0.29",
+        "market_ticker": "KXXRP15M-26DEC180545-45",
+        "minutes_left": "4.988748533333333",
+        "estimation_method": "Mix",
+        "edge": "0.10508182569746782"
+    },
+    {
+        "count": "4.71",
+        "side": "no",
+        "limit": "0.25",
+        "market_ticker": "KXXRP15M-26DEC180615-15",
+        "minutes_left": "4.433547333333333",
+        "estimation_method": "Mix",
+        "edge": "0.1303815463847421"
+    },
+    {
+        "count": "2.28",
+        "side": "no",
+        "limit": "0.52",
+        "market_ticker": "KXXRP15M-26DEC180645-45",
+        "minutes_left": "3.1803451",
+        "estimation_method": "Mix",
+        "edge": "0.0869488145931322"
+    },
+    {
+        "count": "0.28",
+        "side": "no",
+        "limit": "0.99",
+        "market_ticker": "KXXRP15M-26DEC180645-45",
+        "minutes_left": "0.6042137000000001",
+        "estimation_method": "Mix",
+        "edge": "None"
+    },
+    {
+        "count": "4.59",
+        "side": "no",
+        "limit": "0.26",
+        "market_ticker": "KXXRP15M-26DEC180700-00",
+        "minutes_left": "4.9866514833333335",
+        "estimation_method": "Mix",
+        "edge": "0.14605118154030466"
+    },
+    {
+        "count": "8.57",
+        "side": "no",
+        "limit": "0.09",
+        "market_ticker": "KXXRP15M-26DEC180730-30",
+        "minutes_left": "2.3323958499999997",
+        "estimation_method": "Mix",
+        "edge": "0.12890787946245294"
+    },
+    {
+        "count": "1.85",
+        "side": "no",
+        "limit": "0.33",
+        "market_ticker": "KXXRP15M-26DEC180900-00",
+        "minutes_left": "12.389901516666667",
+        "estimation_method": "Mix",
+        "edge": "0.07692033263350317"
+    }
+]

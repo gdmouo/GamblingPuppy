@@ -1,6 +1,11 @@
-{
-    "count": "1.89",
-    "side": "yes",
-    "limit": "0.69",
-    "market_ticker": "KXSOL15M-26DEC170200-00"
-}
+[
+    {
+        "count": "3.04",
+        "side": "no",
+        "limit": "0.22",
+        "market_ticker": "KXSOL15M-26DEC172045-45",
+        "minutes_left": "3.0352273000000003",
+        "estimation_method": "Mix",
+        "edge": "0.06630711728245098"
+    }
+]

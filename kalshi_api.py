@@ -20,6 +20,7 @@ class KalshiAPI:
         with open(private_key_path, 'rb') as file:
             self.private_key = serialization.load_pem_private_key(file.read(), password=None)
         self.base_url = DEMO_URL if environment == 'Demo' else PRODUCTION_URL
+        self.session = requests.Session()
 
     def create_signature(self, timestamp, method, path):
         message = f"{timestamp}{method}{path.split('?')[0]}".encode()
@@ -42,7 +43,7 @@ class KalshiAPI:
             'KALSHI-ACCESS-SIGNATURE': self.create_signature(timestamp, method, sign_path),
             'KALSHI-ACCESS-TIMESTAMP': timestamp
         }
-        response = requests.request(
+        response = self.session.request(
             method, self.base_url + path, headers=headers, json=data, timeout=15
         )
         if not response.ok:
@@ -82,7 +83,7 @@ class KalshiAPI:
             params = {'series_ticker': ticker.upper(), 'status': 'open', 'limit': 200}
             if cursor:
                 params['cursor'] = cursor
-            response = requests.get(self.base_url + '/markets', params=params, timeout=15)
+            response = self.session.get(self.base_url + '/markets', params=params, timeout=15)
             response.raise_for_status()
             data = response.json()
             markets.extend(data.get('markets', []))
@@ -92,7 +93,7 @@ class KalshiAPI:
         return {'markets': markets}
 
     def market(self, ticker):
-        response = requests.get(self.base_url + '/markets/' + ticker, timeout=15)
+        response = self.session.get(self.base_url + '/markets/' + ticker, timeout=15)
         response.raise_for_status()
         return response.json()['market']
 

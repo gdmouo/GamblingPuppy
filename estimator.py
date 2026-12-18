@@ -11,38 +11,48 @@ from brier_recorder import (BrierRecorder)
 SECONDS_IN_DAY = 86400
 SECONDS_IN_HOUR = 3600
 HOURS_IN_YEAR = 8760
-
-def to_unix_timestamp(value):
-    if isinstance(value, datetime):
-        if value.tzinfo is None:
-            raise ValueError("Naive datetime is not supported")
-
-        return value.timestamp()
-
-    return float(value)
+DEFAULT_MC_SIMS = 25_000
+VOL_REFRESH_SECONDS = 60.0
+HIST_CACHE_SECONDS = 30.0
 
 class WinEstimator:
-    def __init__(self, series, enable_brier_recording, dada):
+    def __init__(self, series, dada):
         self.series = series
         self.closes = None
         self.log_returns = None
         self.vol_1m = None
+        self.df = None
         self.coinbase_api = CoinbaseAPI(series)
         self._volatility_lock = threading.Lock()
         self._refreshed_at = float("-inf")
-        self.enable_brier_recording = enable_brier_recording
+        self._rng = np.random.default_rng()
+        self._cached_hist = None
+        self._cached_hist_key = None
+        self._cached_hist_at = float("-inf")
         self.dada = dada
 
-        if enable_brier_recording == True:
-            self.brier_recorder = BrierRecorder(self.series,['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Kalshi','Ensemble'], self)
+        self.brier_recorder = BrierRecorder(
+            self.series,
+            ['Lognormal', 'Empirical', 'AbliterationT', 'WateverThisIs', 'Historical', 'AblT2', 'Jump', 'Mix', 'Kalshi', 'Ensemble'],
+            self
+        )
+
+    def to_unix_timestamp(self, value):
+        if isinstance(value, datetime):
+            if value.tzinfo is None:
+                raise ValueError("Naive datetime is not supported")
+
+            return value.timestamp()
+
+        return float(value)
 
     def refresh_volatility(self):
         with self._volatility_lock:
             try:
-                if time.monotonic() - self._refreshed_at < 60:
+                if time.monotonic() - self._refreshed_at < VOL_REFRESH_SECONDS and self.vol_1m is not None:
                     return
 
-                lookback_hours=3
+                lookback_hours = 3
 
                 end = int(time.time()) // 60 * 60
                 start = end - lookback_hours * 3600
@@ -70,16 +80,15 @@ class WinEstimator:
                         print(str(exc))
                         return None
                     if dict_update:
-                        if dict_update:
-                            sorted_updates = sorted(dict_update, key=lambda item: int(item["time"]))
-                            meow = {int(item["time"]): item["close"] for item in sorted_updates}
-                            merged = {
-                                int(k): v
-                                for k, v in (self.coinbase_api.minute_volatility_candles | meow).items()
-                            }
-                            self.coinbase_api.minute_volatility_candles = dict(
-                                sorted(merged.items(), key=lambda pair: pair[0])
-                            )
+                        sorted_updates = sorted(dict_update, key=lambda item: int(item["time"]))
+                        meow = {int(item["time"]): item["close"] for item in sorted_updates}
+                        merged = {
+                            int(k): v
+                            for k, v in (self.coinbase_api.minute_volatility_candles | meow).items()
+                        }
+                        self.coinbase_api.minute_volatility_candles = dict(
+                            sorted(merged.items(), key=lambda pair: pair[0])
+                        )
 
                         # Build contiguous series from `start` to `end` in ascending time order
                         array = [
@@ -105,14 +114,15 @@ class WinEstimator:
                     raise RuntimeError("Invalid volatility")
 
                 self.closes = closes
+                if len(returns) < 60:
+                    raise RuntimeError("Insufficient returns")
                 self.log_returns = returns
+                df_sample = returns[-1500:] if returns.size > 1500 else returns
+                self.df, _, _ = stats.t.fit(df_sample, floc=0)
                 self.vol_1m = volatility
                 self._refreshed_at = time.monotonic()
             except Exception as exc:
                 print(str(exc))
-                self.closes = None
-                self.log_returns = None
-                self.vol_1m = None
                 self._refreshed_at = time.monotonic()
 
     def prob_above_settlement(self, strike, close_time, benchmark, *, now=None):
@@ -150,8 +160,6 @@ class WinEstimator:
             raise ValueError("CF Benchmarks index does not match the market")
         if not np.isfinite(price) or price <= 0:
             raise ValueError("Invalid CF Benchmarks price")
-        #if not 0 <= now_ms - tick_ms <= 5000:
-        #    raise ValueError("CF Benchmarks tick is stale or ahead of the clock")
         if now_ms >= close_ms:
             raise ValueError("Market has closed")
 
@@ -181,10 +189,8 @@ class WinEstimator:
             observed_sum = observed * average
 
         self.refresh_volatility()
-        #if now is None:
-        #    check_ms = time.time() * 1000
-        #    if check_ms >= close_ms or check_ms - tick_ms > 5000:
-        #        raise ValueError("Benchmark snapshot expired while loading volatility")
+        if self.vol_1m is None:
+            raise RuntimeError("Volatility unavailable")
 
         remaining = 60 - observed
         first_unknown_ms = start_ms + (observed + 1) * 1000
@@ -197,8 +203,11 @@ class WinEstimator:
         sigma = price * self.vol_1m * np.sqrt(variance_time / 60)
         return float(stats.norm.sf((strike - mean) / sigma))
 
-    def prob_above_t_mc(self, minutes_to_close, strike, spot, n_sims=200_000):
+    def prob_above_t_mc(self, minutes_to_close, strike, spot, n_sims=DEFAULT_MC_SIMS):
         self.refresh_volatility()
+        if self.vol_1m is None or self.df is None:
+            raise RuntimeError("Volatility or df unavailable")
+
         minutes = float(minutes_to_close)
         strike_val = float(strike)
         spot_val = float(spot)
@@ -207,23 +216,22 @@ class WinEstimator:
             raise RuntimeError("Market has closed")
 
         steps = int(np.ceil(minutes))
-
         threshold = np.log(strike_val / spot_val)
 
-        df, _, _ = stats.t.fit(self.log_returns)
-
+        df = self.df
         if df <= 2:
             df = 2.5
 
-        rng = np.random.default_rng()
-        z = rng.standard_t(df, size=(n_sims, steps)) / np.sqrt(df / (df - 2))
-
+        z = self._rng.standard_t(df, size=(n_sims, steps)) / np.sqrt(df / (df - 2))
         total_log_ret = (self.vol_1m * z).sum(axis=1)
 
         return float(np.mean(total_log_ret >= threshold))
 
     def prob_above_lognormal(self, minutes_to_close, strike, spot):
         self.refresh_volatility()
+        if self.vol_1m is None or self.log_returns is None:
+            raise RuntimeError("Volatility or returns unavailable")
+
         minutes = float(minutes_to_close)
         stwike = float(strike)
         cuwwent_pwice = float(spot)
@@ -235,11 +243,9 @@ class WinEstimator:
             stwike / cuwwent_pwice
         )
 
-        sigma = self.vol_1m * np.sqrt(minutes)
-
-        self.mu_1m = np.mean(self.log_returns)
+        self.mu_1m = 0.0
+        #np.mean(self.log_returns)
         mu = self.mu_1m * minutes
-        
         sigma = self.vol_1m * np.sqrt(minutes)
 
         drift = float(
@@ -252,6 +258,9 @@ class WinEstimator:
 
     def prob_above_empirical(self, minutes_to_close, strike, spot):
         self.refresh_volatility()
+        if self.log_returns is None:
+            raise RuntimeError("Returns unavailable")
+
         minutes = float(minutes_to_close)
         strike_val = float(strike)
         spot_val = float(spot)
@@ -260,7 +269,6 @@ class WinEstimator:
             return None
 
         horizon = max(1, round(minutes))
-
         move_needed = np.log(
             strike_val / spot_val
         )
@@ -276,92 +284,124 @@ class WinEstimator:
         )
 
     def prob_historical(self, minutes_to_close, strike, spot):
+        now_mono = time.monotonic()
+        cache_key = (
+            self.series,
+            round(float(spot), 2),
+            int(minutes_to_close),
+            round(float(strike), 2),
+        )
+        if (
+            self._cached_hist is not None
+            and self._cached_hist_key == cache_key
+            and (now_mono - self._cached_hist_at) < HIST_CACHE_SECONDS
+        ):
+            return self._cached_hist
+
         price = Decimal(str(spot))
 
         end = int(time.time()) // 60 * 60
-        start = end - HOURS_IN_YEAR/12 * 3600
-        start = (start // 86400) * 86400
+        start = end - HOURS_IN_YEAR / 12 * 3600
+        start = (int(start) // 86400) * 86400
 
         start_key = str(start)
         coinbase_api = self.coinbase_api
-        result = coinbase_api.daily_candles.get(start_key)
+        dirty_daily = False
+        dirty_hourly = False
+        dirty_minute = False
 
-        if result is None:
-            entries = coinbase_api.get_candles_lookahead(start,SECONDS_IN_DAY,HOURS_IN_YEAR/12)
+        if coinbase_api.daily_candles.get(start_key) is None:
+            entries = coinbase_api.get_candles_lookahead(start, SECONDS_IN_DAY, HOURS_IN_YEAR / 12)
             dict_update = {item["time"]: item for item in entries}
             coinbase_api.daily_candles = coinbase_api.daily_candles | dict_update
-            coinbase_api.save_candles(coinbase_api.daily_candles, coinbase_api.daily_candle_memory)
+            dirty_daily = True
 
-        daily_candles_month_to_now = {k: v for k, v in coinbase_api.daily_candles.items() if Decimal(v['low']) <= price <= Decimal(v['high'])}
+        daily_candles_month_to_now = {
+            k: v
+            for k, v in coinbase_api.daily_candles.items()
+            if Decimal(v['low']) <= price <= Decimal(v['high'])
+        }
         minutes_with_price = {}
 
-        for day in daily_candles_month_to_now.values(): 
-            start = int(day['time'])
-            start_key = str(start)
-            result = coinbase_api.hourly_candles.get(start_key)
-            
-            if result is None:
-                entries = coinbase_api.get_candles_lookahead(start,SECONDS_IN_HOUR,24)
+        for day in daily_candles_month_to_now.values():
+            day_start = int(day['time'])
+            if coinbase_api.hourly_candles.get(str(day_start)) is None:
+                entries = coinbase_api.get_candles_lookahead(day_start, SECONDS_IN_HOUR, 24)
                 dict_update = {item["time"]: item for item in entries}
                 coinbase_api.hourly_candles = coinbase_api.hourly_candles | dict_update
-                coinbase_api.save_candles(coinbase_api.hourly_candles, coinbase_api.hourly_candles_memory)
+                dirty_hourly = True
 
-            hourly_candles_in_day = {k: v for k, v in coinbase_api.hourly_candles.items() if Decimal(v['low']) <= price <= Decimal(v['high'])}
+            hourly_candles_in_day = {
+                k: v
+                for k, v in coinbase_api.hourly_candles.items()
+                if Decimal(v['low']) <= price <= Decimal(v['high'])
+            }
 
             for hour in hourly_candles_in_day.values():
-                start = int(hour['time'])
-                start_key = str(start)
-
-                result = coinbase_api.minute_candles.get(start_key)
-
-                if result is None:
-                    entries = coinbase_api.get_candles_lookahead(start,60,1)
+                hour_start = int(hour['time'])
+                if coinbase_api.minute_candles.get(str(hour_start)) is None:
+                    entries = coinbase_api.get_candles_lookahead(hour_start, 60, 1)
                     dict_update = {item["time"]: item for item in entries}
                     coinbase_api.minute_candles = coinbase_api.minute_candles | dict_update
-                    coinbase_api.save_candles(coinbase_api.minute_candles, coinbase_api.minute_candle_memory)
+                    dirty_minute = True
 
-                minute_candles_in_hour = {k: v for k, v in coinbase_api.minute_candles.items() if Decimal(v['low']) <= price <= Decimal(v['high'])}
+                minute_candles_in_hour = {
+                    k: v
+                    for k, v in coinbase_api.minute_candles.items()
+                    if Decimal(v['low']) <= price <= Decimal(v['high'])
+                }
                 minutes_with_price = minutes_with_price | minute_candles_in_hour
+
+        if dirty_daily:
+            coinbase_api.save_candles(coinbase_api.daily_candles, coinbase_api.daily_candle_memory)
+        if dirty_hourly:
+            coinbase_api.save_candles(coinbase_api.hourly_candles, coinbase_api.hourly_candles_memory)
 
         count = 0
         win_count = 0
-
         lookahead = int(minutes_to_close) * 60
 
         for minute in minutes_with_price.values():
-            count+=1
+            count += 1
             try:
                 key = str(int(int(minute['time']) + lookahead))
                 result = coinbase_api.minute_candles.get(key)
                 if result is None:
-                    result = coinbase_api.get_candle_lookahead(int(minute['time']),60,lookahead)
+                    result = coinbase_api.get_candle_lookahead(int(minute['time']), 60, lookahead)
                     coinbase_api.minute_candles[result['time']] = result
+                    dirty_minute = True
             except Exception:
-                count-= 1
+                count -= 1
                 continue
             low = Decimal(str(result['low']))
             high = Decimal(str(result['high']))
-            start = Decimal(str(result['start']))
-            close = Decimal(str(result['close']))
-            est_avg = (low + high + start + close)/4
-            if est_avg >= strike:
-                win_count+= 1
+            start_val = Decimal(str(result['start']))
+            close_val = Decimal(str(result['close']))
+            est_avg = (low + high + start_val + close_val) / 4
+            if est_avg >= Decimal(str(strike)):
+                win_count += 1
 
-        coinbase_api.save_candles(coinbase_api.minute_candles, coinbase_api.minute_candle_memory)
-    
+        if dirty_minute:
+            coinbase_api.save_candles(coinbase_api.minute_candles, coinbase_api.minute_candle_memory)
+
         try:
-            probability = Decimal(win_count)/Decimal(count)
-            return float(probability)
+            probability = float(Decimal(win_count) / Decimal(count))
         except Exception:
-            return 0
+            probability = 0.0
+
+        self._cached_hist = probability
+        self._cached_hist_key = cache_key
+        self._cached_hist_at = now_mono
+        return probability
 
     def prob_above_t_mc_v2(
-            self, minutes_to_close, strike, spot,
-            n_sims=200_000,
-            seed=None
-        ):
-        
+        self, minutes_to_close, strike, spot,
+        n_sims=DEFAULT_MC_SIMS,
+        seed=None
+    ):
         self.refresh_volatility()
+        if self.log_returns is None or self.df is None:
+            raise RuntimeError("Returns or df unavailable")
 
         minutes = float(minutes_to_close)
         strike = float(strike)
@@ -373,17 +413,10 @@ class WinEstimator:
         if strike <= 0 or spot <= 0:
             raise ValueError("Invalid price")
 
-        returns = self.log_returns
-        returns = returns[np.isfinite(returns)]
-
-        if len(returns) < 60:
-            raise RuntimeError("Insufficient returns")
-
         def ewma_variance(lam):
-            weights = lam ** np.arange(len(returns))[::-1]
-            return np.average(returns ** 2, weights=weights)
+            weights = lam ** np.arange(len(self.log_returns))[::-1]
+            return np.average(self.log_returns ** 2, weights=weights)
 
-        # Blended volatility
         short_var = ewma_variance(0.94)
         long_var = ewma_variance(0.99)
 
@@ -392,35 +425,23 @@ class WinEstimator:
             0.35 * long_var
         )
 
-        # Fit Student's t
-        raw_df, _, _ = stats.t.fit(returns, floc=0)
-
-        if not np.isfinite(raw_df):
+        if not np.isfinite(self.df):
             raise RuntimeError("Invalid fitted df")
 
-        df = np.clip(raw_df, 4.0, 30.0)
-
-        # Required logarithmic return
+        df = np.clip(self.df, 4.0, 30.0)
         threshold = np.log(strike / spot)
 
-        # Fractional minute support
         steps = int(np.ceil(minutes))
-
         durations = np.ones(steps)
         durations[-1] = minutes - (steps - 1)
 
-        # Monte Carlo
-        rng = np.random.default_rng(seed)
+        rng = np.random.default_rng(seed) if seed is not None else self._rng
 
         z = rng.standard_t(
             df,
             size=(n_sims, steps)
         )
-
-        # Normalize variance
         z *= np.sqrt((df - 2) / df)
-
-        # Scale each time step
         z *= volatility * np.sqrt(durations)
 
         total_log_ret = z.sum(axis=1)
@@ -429,13 +450,15 @@ class WinEstimator:
             np.mean(total_log_ret >= threshold)
         )
         return probability
-    
+
     def prob_above_jump_diffusion(
         self,
         minutes_to_close, strike, spot,
         jump_threshold=3.5
     ):
         self.refresh_volatility()
+        if self.log_returns is None or self.vol_1m is None:
+            raise RuntimeError("Volatility or returns unavailable")
 
         minutes = float(minutes_to_close)
         strike = float(strike)
@@ -453,32 +476,23 @@ class WinEstimator:
         if len(returns) < 120:
             raise RuntimeError("Insufficient historical returns")
 
-        # Required log return
         threshold = np.log(strike / spot)
-
-        # Robust volatility estimate
         median = np.median(returns)
-
         mad = np.median(
             np.abs(returns - median)
         )
-
         robust_sigma = mad * 1.4826
 
         if robust_sigma <= 0:
             raise RuntimeError("Invalid robust volatility")
 
-        # Identify potential jumps
         jump_mask = (
             np.abs(returns - median)
             > jump_threshold * robust_sigma
         )
-
         jump_returns = returns[jump_mask]
 
-        # Estimate ordinary volatility using non-jump returns
         lam = 0.94
-
         weights = lam ** np.arange(len(returns))[::-1]
 
         normal_returns = returns[~jump_mask]
@@ -497,29 +511,19 @@ class WinEstimator:
         if not np.isfinite(sigma) or sigma <= 0:
             raise RuntimeError("Invalid diffusion volatility")
 
-        # Zero continuous log drift
         mu = 0.0
-
-        # Estimate jump parameters
         jump_lambda = len(jump_returns) / len(returns)
 
         if len(jump_returns) >= 5:
             jump_mu = np.mean(jump_returns)
             jump_sigma = np.std(jump_returns, ddof=1)
         else:
-            # Too few observations to estimate jumps reliably
             jump_lambda = 0.0
             jump_mu = 0.0
             jump_sigma = 0.0
-
-            # Restore total volatility when jumps are disabled
             sigma = self.vol_1m
 
-        # Expected number of jumps
         expected_jumps = jump_lambda * minutes
-
-        # Include enough terms to capture virtually all
-        # of the Poisson probability mass
         max_jumps = int(
             stats.poisson.ppf(
                 1 - 1e-12,
@@ -528,22 +532,17 @@ class WinEstimator:
         )
 
         k = np.arange(max_jumps + 1)
-
-        # Probability of exactly k jumps
         jump_probs = stats.poisson.pmf(
             k,
             expected_jumps
         )
 
-        # Conditional return distribution
         means = mu * minutes + k * jump_mu
-
         variances = (
             sigma ** 2 * minutes
             + k * jump_sigma ** 2
         )
 
-        # Probability of exceeding strike given k jumps
         conditional_probs = stats.norm.sf(
             (threshold - means) / np.sqrt(variances)
         )
@@ -556,25 +555,25 @@ class WinEstimator:
 
     def mix_prob(self, strike, close_time, benchmark, spot, minutes_to_close):
         try:
-            up_log = self.prob_above_lognormal(minutes_to_close,strike,spot)
-            up_emp =  self.prob_above_empirical(minutes_to_close,strike,spot)
-            up_t = self.prob_above_t_mc(minutes_to_close,strike,spot)
-            up_wha = self.prob_above_settlement(strike,close_time,benchmark)
+            up_log = self.prob_above_lognormal(minutes_to_close, strike, spot)
+            up_emp = self.prob_above_empirical(minutes_to_close, strike, spot)
+            up_t = self.prob_above_t_mc(minutes_to_close, strike, spot)
+            up_wha = self.prob_above_settlement(strike, close_time, benchmark)
             up_vag = self.prob_historical(minutes_to_close, strike, spot)
             up_meow = self.prob_above_t_mc_v2(minutes_to_close, strike, spot)
             jump = self.prob_above_jump_diffusion(minutes_to_close, strike, spot)
             up_mix = 0.1428 * (up_log) + 0.1428 * (up_emp) + 0.1428 * (up_t) + 0.1428 * (up_wha) + 0.1428 * (up_meow) + 0.1428 * (up_vag) + 0.1428 * (jump)
             up_mix = float(up_mix)
 
-            #kalshi = self.dada.feed.yes_ask_dollars_str
-            #            if kalshi is not None:
-             #               data = {'Lognormal': up_log, 'Empirical': up_emp, 'AbliterationT': up_t, 'WateverThisIs': up_wha, 'Historical': up_vag, 'AblT2': up_meow, 'Jump': jump, 'Mix': up_mix}
-            #                self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, ['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'])
-            
-
-            if self.enable_brier_recording == True:
-                data = {'Lognormal': up_log, 'Empirical': up_emp, 'AbliterationT': up_t, 'WateverThisIs': up_wha, 'Historical': up_vag, 'AblT2': up_meow, 'Jump': jump, 'Mix': up_mix}
-                self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, ['Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'])
+            kalshi = self.dada.feed.yes_ask_dollars_str
+            if kalshi is not None:
+                kalshi_val = float(kalshi)
+                data = {
+                    'Mix': up_mix,
+                    'Kalshi': kalshi_val,
+                }
+                methods = ['Mix', 'Kalshi']
+                self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, methods)
         except Exception as exc:
             print(str(exc))
             return None
@@ -596,23 +595,28 @@ class WinEstimator:
             try:
                 match e:
                     case 'Lognormal':
-                        estimate = self.prob_above_lognormal(minutes_remaining,strike,spot)
+                        estimate = self.prob_above_lognormal(minutes_remaining, strike, spot)
                     case 'Empirical':
-                        estimate = self.prob_above_empirical(minutes_remaining,strike,spot)
+                        estimate = self.prob_above_empirical(minutes_remaining, strike, spot)
                     case 'AbliterationT':
-                        estimate = self.prob_above_t_mc(minutes_remaining,strike,spot)
+                        estimate = self.prob_above_t_mc(minutes_remaining, strike, spot)
                     case 'WateverThisIs':
                         estimate = self.prob_above_settlement(
                             strike, close_time, benchmark
                         )
                     case 'Historical':
-                        estimate = self.prob_historical(minutes_remaining,strike,spot)
+                        estimate = self.prob_historical(minutes_remaining, strike, spot)
                     case 'AblT2':
-                        estimate = self.prob_above_t_mc_v2(minutes_remaining,strike,spot)
+                        estimate = self.prob_above_t_mc_v2(minutes_remaining, strike, spot)
                     case 'Jump':
-                        estimate = self.prob_above_jump_diffusion(minutes_remaining,strike,spot)
+                        estimate = self.prob_above_jump_diffusion(minutes_remaining, strike, spot)
                     case 'Mix':
-                        estimate = self.mix_prob(strike,close_time,benchmark,spot,minutes_remaining)
+                        estimate = self.mix_prob(strike, close_time, benchmark, spot, minutes_remaining)
+                    case _:
+                        raise ValueError(f"Unknown estimation method: {e}")
+
+                if estimate is None:
+                    return None
 
                 total += estimate
             except Exception as exc:
@@ -621,50 +625,8 @@ class WinEstimator:
 
             count += 1
 
-        average = total/float(count)
-
-        kalshi = self.dada.feed.yes_ask_dollars_str
-        if kalshi is not None:
-            val = float(kalshi)
-            data = {'Ensemble': average, 'Kalshi': val}
-            self.brier_recorder.append_to_list(data, self.dada.feed.current_market_ticker, ['Ensemble','Kalshi'])
-        
-        
-        return average
-
-    def get_estimate(self, params):
-        estimation_method = params['estimation_method']
-        strike = params['strike']
-        close_time = params['close_time']
-        benchmark = params['benchmark']
-        spot = params['spot']
-        minutes_remaining = params['minutes_remaining']
-
-        try:
-            match estimation_method:
-                case 'Lognormal':
-                    estimate = self.prob_above_lognormal(minutes_remaining,strike,spot)
-                case 'Empirical':
-                    estimate = self.prob_above_empirical(minutes_remaining,strike,spot)
-                case 'AbliterationT':
-                    estimate = self.prob_above_t_mc(minutes_remaining,strike,spot)
-                case 'WateverThisIs':
-                    estimate = self.prob_above_settlement(
-                        strike, close_time, benchmark
-                    )
-                case 'Historical':
-                    estimate = self.prob_historical(minutes_remaining,strike,spot)
-                case 'AblT2':
-                    estimate = self.prob_above_t_mc_v2(minutes_remaining,strike,spot)
-                case 'Jump':
-                    estimate = self.prob_above_jump_diffusion(minutes_remaining,strike,spot)
-                case 'Mix':
-                    estimate = self.mix_prob(strike,close_time,benchmark,spot,minutes_remaining)
-        except Exception as exc:
-            print(str(exc))
+        if count == 0:
             return None
-        
-        return estimate
 
-                
-
+        average = total / float(count)
+        return average

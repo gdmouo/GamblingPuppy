@@ -144,13 +144,11 @@ class AppUI:
 
         ttk.Label(row, text='Market wait time').pack(side='left')
         self.market_wait_time = ttk.Entry(row, width=7)
-        self.market_wait_time.insert(0, '12')
         self.market_wait_time.pack(side='left', padx=5)
 
         #row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text='Edge min:').pack(side='left')
         self.edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.edge_min_entry.set(0)
         self.edge_min_entry.pack(side='left', padx=5)
         
         #row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
@@ -255,16 +253,16 @@ class AppUI:
         )
         self.extension_d_checkbox.pack(side='left')
 
-        row = ttk.Frame(right); row.pack(fill='x')
-        ttk.Label(row, text='   Take profit').pack(side='left')
-        self.tp_entry = ttk.Entry(row, width=7)
-        self.tp_entry.insert(0, '50')
-        self.tp_entry.pack(side='left', padx=5)
+        #row = ttk.Frame(right); row.pack(fill='x')
+        #ttk.Label(row, text='   Take profit').pack(side='left')
+        #self.tp_entry = ttk.Entry(row, width=7)
+        #self.tp_entry.insert(0, '50')
+        #self.tp_entry.pack(side='left', padx=5)
 
-        ttk.Label(row, text='Stop loss').pack(side='left')
-        self.sl_entry = ttk.Entry(row, width=7)
-        self.sl_entry.insert(0, '50')
-        self.sl_entry.pack(side='left', padx=5)
+        #ttk.Label(row, text='Stop loss').pack(side='left')
+        #self.sl_entry = ttk.Entry(row, width=7)
+        #self.sl_entry.insert(0, '50')
+        #self.sl_entry.pack(side='left', padx=5)
 
         row = ttk.Frame(right); row.pack(fill='x')
         self.extension_e_bool = tk.BooleanVar(value=False)
@@ -275,7 +273,41 @@ class AppUI:
             command=None
         )
         self.extension_e_checkbox.pack(side='left')
-        
+
+        row = ttk.Frame(right); row.pack(fill='x')
+        self.extension_f_bool = tk.BooleanVar(value=False)
+        self.extension_f_checkbox = ttk.Checkbutton(
+            row,
+            text="Consider brier scores",
+            variable=self.extension_f_bool,
+            command=None
+        )
+        self.extension_f_checkbox.pack(side='left')
+
+        row = ttk.Frame(right); row.pack(fill='x')
+        self.extension_g_bool = tk.BooleanVar(value=False)
+        self.extension_g_checkbox = ttk.Checkbutton(
+            row,
+            text="Add spread to limit",
+            variable=self.extension_g_bool,
+            command=None
+        )
+        self.extension_g_checkbox.pack(side='left')
+
+        row = ttk.Frame(right); row.pack(fill='x')
+        self.extension_h_bool = tk.BooleanVar(value=False)
+        self.extension_h_checkbox = ttk.Checkbutton(
+            row,
+            text="Disable purchasing when _ minutes left",
+            variable=self.extension_h_bool,
+            command=None
+        )
+        self.extension_h_checkbox.pack(side='left')
+
+        row = ttk.Frame(right); row.pack(fill='x')
+        ttk.Label(row, text='   Minutes').pack(side='left')
+        self.disable_when = ttk.Entry(row, width=7)
+        self.disable_when.pack(side='left', padx=5)
 
     def browse_pem(self):
         path = filedialog.askopenfilename(
@@ -289,6 +321,7 @@ class AppUI:
     def reenable_all_ui_buttons(self):
         self.kelly_fraction_combo.configure(state='normal')
         self.constant_bankroll.configure(state='normal')
+        self.disable_when.configure(state='normal')
         self.minimum_balance.configure(state='normal')
         self.estimation_method_combo.configure(state='normal')
         self.market_wait_time.configure(state='normal')
@@ -298,8 +331,9 @@ class AppUI:
         self.extension_c_checkbox.state(["!disabled"])
         self.extension_d_checkbox.state(["!disabled"])
         self.extension_e_checkbox.state(["!disabled"])
-        self.tp_entry.configure(state='normal')
-        self.sl_entry.configure(state='normal')
+        self.extension_f_checkbox.state(["!disabled"])
+        self.extension_g_checkbox.state(["!disabled"])
+        self.extension_h_checkbox.state(["!disabled"])
         self.enable_m_a_checkbox.state(["!disabled"])
         self.enable_m_b_checkbox.state(["!disabled"])
         self.enable_m_c_checkbox.state(["!disabled"])
@@ -310,6 +344,7 @@ class AppUI:
     def disable_all_ui_buttons(self):
         self.kelly_fraction_combo.configure(state='disabled')
         self.constant_bankroll.configure(state='disabled')
+        self.disable_when.configure(state='disabled')
         self.minimum_balance.configure(state='disabled')
         self.minimum_balance.configure(state='disabled')
         self.estimation_method_combo.configure(state='disabled')
@@ -320,8 +355,9 @@ class AppUI:
         self.extension_c_checkbox.state(["disabled"])
         self.extension_d_checkbox.state(["disabled"])
         self.extension_e_checkbox.state(["disabled"])
-        self.tp_entry.configure(state='disabled')
-        self.sl_entry.configure(state='disabled')
+        self.extension_f_checkbox.state(["disabled"])
+        self.extension_g_checkbox.state(["disabled"])
+        self.extension_h_checkbox.state(["disabled"])
         self.enable_m_a_checkbox.state(["disabled"])
         self.enable_m_b_checkbox.state(["disabled"])
         self.enable_m_c_checkbox.state(["disabled"])

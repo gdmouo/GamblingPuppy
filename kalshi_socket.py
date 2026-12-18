@@ -59,6 +59,7 @@ class KalshiSocket:
         self.crypto_benchmark = None
         self.market_ticker = None
         self.series_ticker = series_ticker
+        self.private_key = None
 
         stream = threading.Thread(target=self.stream_market, daemon=True)
         stream.start()
@@ -117,12 +118,16 @@ class KalshiSocket:
                 key_id = self.key_id
                 private_key_path = self.private_key_path
                 ws_url = self.ws_url
-        
-                with open(private_key_path, 'rb') as f:
-                    private_key = serialization.load_pem_private_key(
-                        f.read(),
-                        password=None
-                    )
+
+                if (self.private_key == None):
+                    with open(private_key_path, 'rb') as f:
+                        private_key = serialization.load_pem_private_key(
+                            f.read(),
+                            password=None
+                        )
+                    self.private_key = private_key
+
+                private_key = self.private_key
                 ws_headers = create_headers(key_id, private_key, "GET", "/trade-api/ws/v2")
                 indices = [get_cf_index(self.series_ticker)]
                 # ping_timeout=20 ensures dead/silent connections are detected and closed

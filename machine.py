@@ -1,4 +1,3 @@
-from decimal import Decimal
 from gambling_puppy import (GamblingPuppy)
 from feed import (Feed)
 

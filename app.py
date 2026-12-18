@@ -20,7 +20,7 @@ class App:
         self.machines = {}
         self.login_details = None
         self.machine_settings = None
-       # self.market_settings = {market: {} for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']}
+        self.market_settings = {market: {} for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']}
         self.memory = Memory(FILE)
         self.kalshi_api = None
         self.balance = 0
@@ -67,23 +67,29 @@ class App:
                 0, constant_bankroll
             )
 
+            disable_when=machine_settings.get("disable_when", "")
+            ui.disable_when.delete(0, tk.END)
+            ui.disable_when.insert(
+                0, disable_when
+            )
+
             edge_minimum=machine_settings.get("edge_minimum", "")
             ui.edge_min_entry.delete(0, tk.END)
             ui.edge_min_entry.insert(
                 0, edge_minimum
             )
 
-            tp=machine_settings.get("take_profit", "")
-            ui.tp_entry.delete(0, tk.END)
-            ui.tp_entry.insert(
-                0, tp
-            )
+            #tp=machine_settings.get("take_profit", "")
+            #ui.tp_entry.delete(0, tk.END)
+            #ui.tp_entry.insert(
+            #    0, tp
+            #)
 
-            sl=machine_settings.get("stop_loss", "")
-            ui.sl_entry.delete(0, tk.END)
-            ui.sl_entry.insert(
-                0, sl
-            )
+            #sl=machine_settings.get("stop_loss", "")
+            #ui.sl_entry.delete(0, tk.END)
+            #ui.sl_entry.insert(
+            #    0, sl
+            #)
 
             market_cap=machine_settings.get("market_cap", "")
             ui.market_cap.delete(0, tk.END)
@@ -119,13 +125,22 @@ class App:
             extension_e=extensions.get("extension_e", False)
             ui.extension_e_bool.set(extension_e)
 
-            #for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
-            #    self.market_settings[market] = data[f"{market}_settings"]
+            extension_f=extensions.get("extension_f", False)
+            ui.extension_f_bool.set(extension_f)
 
-            #ui.enable_m_a.set(self.market_settings["KXBTC15M"].get("market_enabled", False))
-            #ui.enable_m_b.set(self.market_settings["KXETH15M"].get("market_enabled", False))
-            #ui.enable_m_c.set(self.market_settings["KXSOL15M"].get("market_enabled", False))
-            #ui.enable_m_d.set(self.market_settings["KXXRP15M"].get("market_enabled", False))
+            extension_g=extensions.get("extension_g", False)
+            ui.extension_g_bool.set(extension_g)
+
+            extension_h=extensions.get("extension_h", False)
+            ui.extension_h_bool.set(extension_h)
+
+            for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
+                self.market_settings[market] = data[f"{market}_settings"]
+
+            ui.enable_m_a.set(self.market_settings["KXBTC15M"].get("market_enabled", False))
+            ui.enable_m_b.set(self.market_settings["KXETH15M"].get("market_enabled", False))
+            ui.enable_m_c.set(self.market_settings["KXSOL15M"].get("market_enabled", False))
+            ui.enable_m_d.set(self.market_settings["KXXRP15M"].get("market_enabled", False))
 
         except Exception:
             print("w")
@@ -143,12 +158,11 @@ class App:
             machine_settings = {
                 "balance_minimum": str(ui.minimum_balance.get().strip()),
                 "constant_bankroll": str(ui.constant_bankroll.get().strip()),
+                "disable_when": str(ui.disable_when.get().strip()),
                 "wait_time": str(ui.market_wait_time.get()),
                 "kelly_fraction": ui.kelly_fraction.get(),
                 "edge_minimum": str(ui.edge_min_entry.get()),
                 "time_in_force": ui.time_in_force.get(),
-                "stop_loss": str(ui.sl_entry.get().strip()),
-                "take_profit": str(ui.tp_entry.get().strip()),
                 "estimation_method": ui.estimation_method.get(),
                 "market_cap": str(ui.market_cap.get().strip())
             }
@@ -159,29 +173,32 @@ class App:
                 "extension_b": ui.extension_b_bool.get(),
                 "extension_c": ui.extension_c_bool.get(),
                 "extension_d": ui.extension_d_bool.get(),
-                "extension_e": ui.extension_e_bool.get()
+                "extension_e": ui.extension_e_bool.get(),
+                "extension_f": ui.extension_f_bool.get(),
+                "extension_g": ui.extension_g_bool.get(),
+                "extension_h": ui.extension_h_bool.get()
             }
             self.extensions = extensions
             data["extensions"] = self.extensions
-           # btc_settings = {
-            #    "market_enabled": ui.enable_m_a.get()
-           # }
-           # eth_settings = {
-           #     "market_enabled": ui.enable_m_b.get()
-           # }
-           # sol_settings = {
-           #     "market_enabled": ui.enable_m_c.get()
-            #}
-           # xrp_settings = {
-           #     "market_enabled": ui.enable_m_d.get()
-           # }
-           # self.market_settings["KXBTC15M"] = btc_settings
-          #  self.market_settings["KXETH15M"] = eth_settings
-          #  self.market_settings["KXSOL15M"] = sol_settings
-           # self.market_settings["KXXRP15M"] = xrp_settings
+            btc_settings = {
+                "market_enabled": ui.enable_m_a.get()
+            }
+            eth_settings = {
+                "market_enabled": ui.enable_m_b.get()
+            }
+            sol_settings = {
+                "market_enabled": ui.enable_m_c.get()
+            }
+            xrp_settings = {
+               "market_enabled": ui.enable_m_d.get()
+            }
+            self.market_settings["KXBTC15M"] = btc_settings
+            self.market_settings["KXETH15M"] = eth_settings
+            self.market_settings["KXSOL15M"] = sol_settings
+            self.market_settings["KXXRP15M"] = xrp_settings
 
-           # for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
-           #     data[f"{market}_settings"] = self.market_settings[market]
+            for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
+                data[f"{market}_settings"] = self.market_settings[market]
 
             self.memory.save_to_file(data)
         except Exception as exc:
@@ -315,12 +332,21 @@ class App:
 
     def refresh_balance(self, api):
         self.portfolio = api.get('/portfolio/balance')
-
         balance = self.portfolio['balance'] / 100
         if not balance:
             raise Exception('Balance cannot be retrieved')
-        self.ui.balance_label.config(text=f'Available balance: ${balance:.2f}')
-        self.ui.last_updated_label.config(text=f'Last updated (UTC): {dt.datetime.now(dt.timezone.utc)}')
+        
+        line =f'Available balance: ${balance:.2f}'
+        time = f'Last updated (UTC): {dt.datetime.now(dt.timezone.utc)}'
+
+        if self.ui.balance_label.cget("text") != line:
+            self.root.after(
+                0,
+                lambda t=line,a=time: (
+                    self.ui.balance_label.config(text=f"{t}"),
+                    self.ui.last_updated_label.config(text=f"{a}")
+                ),
+            )
         self.balance = balance
 
 

@@ -4,6 +4,8 @@ import datetime as dt
 import logging
 import threading
 
+MAX_LINES = 200  # or 300-500 depending on how much history you want
+
 class GamblingPuppyUI:
     def __init__(self, root, panel, series_ticker, dada):
         self.panel = panel
@@ -12,20 +14,19 @@ class GamblingPuppyUI:
         self.dada = dada
         self.refresh_ui_thread = threading.Event()
         self.refresh_ui_running = False
+        self._yes_chance = None
+        self._vol_1m = None
         self.build_ui()
-
-        self.start_refresh_ui(2.5)
 
     def build_ui(self):
         self.build_last_order_view_ui()
         self.build_machine_text_box_ui()
 
     def build_machine_text_box_ui(self):
-        
         frame = ttk.LabelFrame(self.panel, text='Machine', padding=10)
-        frame.pack(fill='x', pady=7)
-        row = ttk.Frame(frame); row.pack(fill='x')
-        self.app_text = tk.Text(row, height=70)
+        frame.pack(fill='both', pady=7)
+        row = ttk.Frame(frame); row.pack(fill='both')
+        self.app_text = tk.Text(row, height=12)
         self.app_text.pack(fill='both', expand=True)
 
     def build_last_order_view_ui(self):
@@ -66,60 +67,20 @@ class GamblingPuppyUI:
         self.force_sell_button.pack(side='right')
         self.force_sell_button.configure(state='disabled')
 
-    def clear_program_order_display(self):
-        self.side.config(text="")
-        self.count.config(text="")
-        self.limit.config(text="")
-        self.force_sell_button.configure(state='disabled')
-
     def write_to_machine(self, text):
-        self.app_text.configure(state='normal')
-        self.app_text.insert(1.0, f'[{dt.datetime.now(dt.timezone.utc).strftime("%H:%M:%S")}] {text}\n')
-        self.app_text.configure(state='disabled')
+        line = f'[{dt.datetime.now(dt.timezone.utc).strftime("%H:%M:%S")}] {text}\n'
 
-    def refresh_ui_loop(self, interval):
-        try:
-            self.refresh_ui()
-        except Exception as exc:
-            logging.warning('%s metadata: %s', 'Idk', exc)
+        def _update():
+            self.app_text.configure(state='normal')
+            self.app_text.insert('1.0', line)
 
-        while not self.refresh_ui_thread.wait(interval):
-            try:
-                self.refresh_ui()
-            except Exception:
-                continue
-            continue
+            line_count = int(self.app_text.index('end-1c').split('.')[0])
+            if line_count > MAX_LINES:
+                self.app_text.delete(f'{MAX_LINES + 1}.0', 'end')
+
+            self.app_text.configure(state='disabled')
+
+        #_update()
+        self.root.after(0,lambda:_update())
+
         
-    def refresh_ui(self):
-        dada = self.dada
-        if not dada:
-            raise Exception()
-        
-        self.yes_chance.config(text=f'{dada.yes_estimate}')
-        self.vol_1m.config(text=f'{dada.vol_1m}')
-
-        if dada.last_order is not None:
-            last_order = dada.last_order
-            self.side.config(text=f'{last_order['side']}')
-            self.limit.config(text=f'{last_order['limit']}')
-            self.count.config(text=f'{last_order['count']}')
-            current_state = self.force_sell_button['state'] 
-            if current_state == 'disabled':
-                self.force_sell_button.configure(state='normal')
-        else:
-            if current_state == 'normal':
-                self.force_sell_button.configure(state='disabled')
-        
-    def start_refresh_ui(self, interval):
-        self.refresh_ui_running = True
-
-        def worker():
-            try:
-                self.refresh_ui_loop(interval)
-            except Exception as exc:
-                logging.warning('%s metadata: %s', 'Idk', exc)        
-            finally:
-                self.refresh_ui_thread.set()
-                self.refresh_ui_running = False
-
-        threading.Thread(target=worker, daemon=True).start()

@@ -44,9 +44,9 @@ class Feed:
         self.kalshi_api = dada.dada.kalshi_api
         self.portfolio = None
 
-        self.start_refresh_cbs_data(0.1)
-        self.start_refresh_ks_data(0.1)
-        self.start_refresh_api_data(1)
+        self.start_refresh_cbs_data()
+        self.start_refresh_ks_data()
+        self.start_refresh_api_data()
 
     def refresh_cbs_data_loop(self, interval):
         try:
@@ -71,11 +71,16 @@ class Feed:
         spot = data['price']
 
         if spot:
-            
             self.current_spot_str = spot
-            self.ui.current_value.config(text=f'{self.current_spot_str}')
-
-    def start_refresh_cbs_data(self, interval):
+            if self.ui.current_value.cget("text") != spot:
+                self.root.after(
+                    0,
+                    lambda s=spot: (
+                        self.ui.current_value.config(text=f'{s}')
+                    ),
+                )
+   
+    def start_refresh_cbs_data(self, interval=0.1):
         self.refresh_cbs_data_running = True
 
         def worker():
@@ -117,6 +122,14 @@ class Feed:
 
             if avg_60s_data:
                 self.avg_60s_data_str = avg_60s_data
+                if self.ui._avg_60s_data != avg_60s_data:
+                    self.ui._avg_60s_data = avg_60s_data
+                    self.root.after(
+                        0,
+                        lambda s=avg_60s_data: (
+                            self.ui.current_avg_60s.config(text=f'{s}')
+                        ),
+                    )
         except Exception as exc: 
             self.avg_60s_data_str = None
             logging.warning('%s metadata: %s', 'Idk', exc)
@@ -126,12 +139,20 @@ class Feed:
 
             if last_60s_windowed_average_15min:
                 self.benchmark_60s_str = last_60s_windowed_average_15min
+                if self.ui._last_60s_windowed_average_15min != last_60s_windowed_average_15min:
+                    self.ui._last_60s_windowed_average_15min = last_60s_windowed_average_15min
+                    self.root.after(
+                        0,
+                        lambda s=last_60s_windowed_average_15min: (
+                            self.ui.benchmark_60s.config(text=f'{s}')
+                        ),
+                    )
         except Exception as exc:
             self.benchmark_60s_str = None
 
         data = self.kalshi_socket.market_ticker
 
-    def start_refresh_ks_data(self, interval):
+    def start_refresh_ks_data(self, interval=0.1):
         self.refresh_socket_data_running = True
 
         def worker():
@@ -169,6 +190,14 @@ class Feed:
             market_data = markets[0]
             market_ticker = market_data['ticker']
             self.current_market_ticker = market_ticker
+            if self.ui._market_ticker != market_ticker:
+                self.ui._market_ticker = market_ticker
+                self.root.after(
+                    0,
+                    lambda s=market_ticker: (
+                        self.ui.market_ticker.config(text=f'{s}')
+                    ),
+                )
         except Exception as exc:
             print(str(exc))
             self.current_market_ticker = None
@@ -177,22 +206,54 @@ class Feed:
             try:
                 strike_str = market_data.get("floor_strike", None)
                 self.strike_str = strike_str
+                if self.ui._strike != strike_str:
+                    self.ui._strike = strike_str
+                    self.root.after(
+                        0,
+                        lambda s=strike_str: (
+                            self.ui.strike.config(text=f'{s}')
+                        ),
+                    )
             except Exception as exc:
                 print(str(exc))
             try:
                 close_time_str = market_data.get("close_time", None)
                 self.close_time_str = close_time_str
+                if self.ui._close_time != close_time_str:
+                    self.ui._close_time = close_time_str
+                    self.root.after(
+                        0,
+                        lambda s=close_time_str: (
+                            self.ui.close_time.config(text=f'{s}')
+                        ),
+                    )
             except Exception as exc:
                 print(str(exc))
             try:
                 yes_ask_dollars = market_data.get("yes_ask_dollars", None)
                 self.yes_ask_dollars_str = yes_ask_dollars
+                if self.ui._yes_ask != yes_ask_dollars:
+                    self.ui._yes_ask = yes_ask_dollars
+                    self.root.after(
+                        0,
+                        lambda s=yes_ask_dollars: (
+                            self.ui.yes_ask_dollars.config(text=f'{s}')
+                        ),
+                    )
                 yes_bid_dollars = market_data.get("yes_bid_dollars", None)
                 self.yes_bid_dollars_str = yes_bid_dollars
+                if self.ui._yes_bid != yes_bid_dollars:
+                    self.ui._yes_bid = yes_bid_dollars
+                    self.root.after(
+                        0,
+                        lambda s=yes_bid_dollars: (
+                            self.ui.yes_bid_dollars.config(text=f'{s}')
+                        ),
+                    )
             except Exception as exc:
                 print(str(exc))
         
-    def start_refresh_api_data(self, interval):
+    def start_refresh_api_data(self, interval=2):
         self.refresh_api_data_running = True
 
         def worker():
