@@ -268,5 +268,41 @@
         "minutes_left": "1.9433936166666668",
         "estimation_method": "Mix",
         "edge": "0.08387964772132704"
+    },
+    {
+        "count": "1.11",
+        "side": "yes",
+        "limit": "0.74",
+        "market_ticker": "KXETH15M-26DEC180945-45",
+        "minutes_left": "13.217283766666666",
+        "estimation_method": "Mix",
+        "edge": "0.06227921616529075"
+    },
+    {
+        "count": "2.55",
+        "side": "no",
+        "limit": "0.14",
+        "market_ticker": "KXETH15M-26DEC181030-30",
+        "minutes_left": "7.208228816666666",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.06642479765512416"
+    },
+    {
+        "count": "0.96",
+        "side": "no",
+        "limit": "0.59",
+        "market_ticker": "KXETH15M-26DEC181045-45",
+        "minutes_left": "13.74367665",
+        "estimation_method": "Historical",
+        "edge": "0.15567527272727266"
+    },
+    {
+        "count": "0.94",
+        "side": "no",
+        "limit": "0.59",
+        "market_ticker": "KXETH15M-26DEC181115-15",
+        "minutes_left": "13.805436633333333",
+        "estimation_method": "Historical",
+        "edge": "0.1571415483870967"
     }
 ]

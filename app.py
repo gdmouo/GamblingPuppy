@@ -79,31 +79,53 @@ class App:
                 0, edge_minimum
             )
 
-            #tp=machine_settings.get("take_profit", "")
-            #ui.tp_entry.delete(0, tk.END)
-            #ui.tp_entry.insert(
-            #    0, tp
-            #)
+            btc_market_cap=machine_settings.get("KXBTC15M_market_cap", "")
+            ui.btc_market_cap.delete(0, tk.END)
+            ui.btc_market_cap.insert(
+                0, btc_market_cap
+            )
 
-            #sl=machine_settings.get("stop_loss", "")
-            #ui.sl_entry.delete(0, tk.END)
-            #ui.sl_entry.insert(
-            #    0, sl
-            #)
+            eth_market_cap=machine_settings.get("KXETH15M_market_cap", "")
+            ui.eth_market_cap.delete(0, tk.END)
+            ui.eth_market_cap.insert(
+                0, eth_market_cap
+            )
 
-            market_cap=machine_settings.get("market_cap", "")
-            ui.market_cap.delete(0, tk.END)
-            ui.market_cap.insert(
-                0, market_cap
+            sol_market_cap=machine_settings.get("KXSOL15M_market_cap", "")
+            ui.sol_market_cap.delete(0, tk.END)
+            ui.sol_market_cap.insert(
+                0, sol_market_cap
+            )
+
+            xrp_market_cap=machine_settings.get("KXXRP15M_market_cap", "")
+            ui.xrp_market_cap.delete(0, tk.END)
+            ui.xrp_market_cap.insert(
+                0, xrp_market_cap
             )
 
             kelly_fraction = machine_settings.get("kelly_fraction","")
             if kelly_fraction in ("QUARTER_KELLY","HALF_KELLY","FULL_KELLY"):
                 ui.kelly_fraction.set(kelly_fraction)
 
-            estimation_method = machine_settings.get("estimation_method","")
-            if estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
-                ui.estimation_method.set(estimation_method)
+            #estimation_method = machine_settings.get("estimation_method","")
+            #if estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+            #    ui.estimation_method.set(estimation_method)
+
+            btc_estimation_method = machine_settings.get("KXBTC15M_estimation_method","")
+            if btc_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+                ui.btc_estimation_method.set(btc_estimation_method)
+
+            eth_estimation_method = machine_settings.get("KXETH15M_estimation_method","")
+            if eth_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+                ui.eth_estimation_method.set(eth_estimation_method)
+
+            sol_estimation_method = machine_settings.get("KXSOL15M_estimation_method","")
+            if sol_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+                ui.sol_estimation_method.set(sol_estimation_method)
+
+            xrp_estimation_method = machine_settings.get("KXXRP15M_estimation_method","")
+            if xrp_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+                ui.xrp_estimation_method.set(xrp_estimation_method)
                 
             if env in ("Demo","Production"):
                 ui.environment.set(env)
@@ -163,8 +185,16 @@ class App:
                 "kelly_fraction": ui.kelly_fraction.get(),
                 "edge_minimum": str(ui.edge_min_entry.get()),
                 "time_in_force": ui.time_in_force.get(),
-                "estimation_method": ui.estimation_method.get(),
-                "market_cap": str(ui.market_cap.get().strip())
+               # "estimation_method": ui.estimation_method.get(),
+                #"market_cap": str(ui.market_cap.get().strip()),
+                "KXBTC15M_market_cap": str(ui.btc_market_cap.get().strip()),
+                "KXETH15M_market_cap": str(ui.eth_market_cap.get().strip()),
+                "KXSOL15M_market_cap": str(ui.sol_market_cap.get().strip()),
+                "KXXRP15M_market_cap": str(ui.xrp_market_cap.get().strip()),
+                "KXBTC15M_estimation_method": ui.btc_estimation_method.get(),
+                "KXETH15M_estimation_method": ui.eth_estimation_method.get(),
+                "KXSOL15M_estimation_method": ui.sol_estimation_method.get(),
+                "KXXRP15M_estimation_method": ui.xrp_estimation_method.get(),
             }
             self.machine_settings = machine_settings
             data["machine_settings"] = self.machine_settings

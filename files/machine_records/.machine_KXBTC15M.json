@@ -232,5 +232,32 @@
         "minutes_left": "3.5463171166666667",
         "estimation_method": "Mix",
         "edge": "0.06362572319070167"
+    },
+    {
+        "count": "1.19",
+        "side": "yes",
+        "limit": "0.72",
+        "market_ticker": "KXBTC15M-26DEC180945-45",
+        "minutes_left": "13.431115733333334",
+        "estimation_method": "Mix",
+        "edge": "0.07401441406713061"
+    },
+    {
+        "count": "2.16",
+        "side": "no",
+        "limit": "0.23",
+        "market_ticker": "KXBTC15M-26DEC181015-15",
+        "minutes_left": "5.379204233333334",
+        "estimation_method": "Mix",
+        "edge": "0.07559895923488191"
+    },
+    {
+        "count": "0.89",
+        "side": "no",
+        "limit": "0.64",
+        "market_ticker": "KXBTC15M-26DEC181045-45",
+        "minutes_left": "13.734846783333333",
+        "estimation_method": "Historical",
+        "edge": "0.08143074774774772"
     }
 ]

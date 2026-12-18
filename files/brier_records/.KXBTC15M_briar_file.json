@@ -408,5 +408,25 @@
         "estimation_method": "Kalshi",
         "brier_value": "0.1374245823293172687862810809",
         "market": "KXBTC15M-26DEC180900-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.05179727849025656346840404302",
+        "market": "KXBTC15M-26DEC180945-45"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.07329695138888888501712178396",
+        "market": "KXBTC15M-26DEC180945-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.6981462810004061260707482895",
+        "market": "KXBTC15M-26DEC181000-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.7840677032967033090823761501",
+        "market": "KXBTC15M-26DEC181000-00"
     }
 ]

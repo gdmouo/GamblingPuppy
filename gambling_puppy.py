@@ -91,8 +91,8 @@ class GamblingPuppy:
         kelly_fraction = params['kelly_fraction']
         edge_minimum = params['edge_minimum']
         time_in_force = params['time_in_force']
-        estimation_method = params['estimation_method']
-        market_cap = float(params['market_cap'])
+        estimation_method = params[f'{self.series_ticker}_estimation_method']
+        market_cap = float(params[f'{self.series_ticker}_market_cap'])
         interval = self.interval
 
         while not self.loop_thread.wait(interval):
@@ -417,7 +417,7 @@ class GamblingPuppy:
                 limit = limit + spread
             return count, limit, wager, 'no', estimated_no_edge
 
-        raise Exception()
+        raise Exception("Waiting for edge")
 
     # ------------------------------------------------------------------ #
 
