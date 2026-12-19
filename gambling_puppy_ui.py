@@ -16,6 +16,9 @@ class GamblingPuppyUI:
         self.refresh_ui_running = False
         self._yes_chance = None
         self._vol_1m = None
+        self._side = None
+        self._count = None
+        self._limit = None
         self.build_ui()
 
     def build_ui(self):
@@ -80,7 +83,6 @@ class GamblingPuppyUI:
 
             self.app_text.configure(state='disabled')
 
-        #_update()
         self.root.after(0,lambda:_update())
 
         

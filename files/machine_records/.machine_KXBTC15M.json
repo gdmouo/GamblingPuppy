@@ -259,5 +259,201 @@
         "minutes_left": "13.734846783333333",
         "estimation_method": "Historical",
         "edge": "0.08143074774774772"
+    },
+    {
+        "count": "2.02",
+        "side": "no",
+        "limit": "0.44",
+        "market_ticker": "KXBTC15M-26DEC181130-30",
+        "minutes_left": "14.907346316666667",
+        "estimation_method": "Historical",
+        "edge": "0.12107829411764726"
+    },
+    {
+        "count": "1.18",
+        "side": "no",
+        "limit": "0.71",
+        "market_ticker": "KXBTC15M-26DEC181145-45",
+        "minutes_left": "13.208038516666667",
+        "estimation_method": "Historical",
+        "edge": "0.1185110091743119"
+    },
+    {
+        "count": "1.37",
+        "side": "no",
+        "limit": "0.70",
+        "market_ticker": "KXBTC15M-26DEC181200-00",
+        "minutes_left": "13.047566283333333",
+        "estimation_method": "Historical",
+        "edge": "0.11312223809523814"
+    },
+    {
+        "count": "2.74",
+        "side": "no",
+        "limit": "0.21",
+        "market_ticker": "KXBTC15M-26DEC181230-30",
+        "minutes_left": "6.248182083333333",
+        "estimation_method": "Historical",
+        "edge": "0.11711460674157304"
+    },
+    {
+        "count": "1.84",
+        "side": "no",
+        "limit": "0.29",
+        "market_ticker": "KXBTC15M-26DEC181245-45",
+        "minutes_left": "12.150399466666666",
+        "estimation_method": "Historical",
+        "edge": "0.0909512911392405",
+        "volatility": "0.0010183044811850062"
+    },
+    {
+        "count": "1.78",
+        "side": "yes",
+        "limit": "0.33",
+        "market_ticker": "KXBTC15M-26DEC181300-00",
+        "minutes_left": "2.2706305",
+        "estimation_method": "Historical",
+        "edge": "0.09906845454545449",
+        "volatility": "0.001029203669553668"
+    },
+    {
+        "count": "1.66",
+        "side": "no",
+        "limit": "0.42",
+        "market_ticker": "KXBTC15M-26DEC181330-30",
+        "minutes_left": "14.42884395",
+        "estimation_method": "Historical",
+        "edge": "0.12730256410256408",
+        "volatility": "0.0008968710785618148"
+    },
+    {
+        "count": "5.92",
+        "side": "yes",
+        "limit": "0.10",
+        "market_ticker": "KXBTC15M-26DEC181345-45",
+        "minutes_left": "3.7051586999999997",
+        "estimation_method": "Ensemble",
+        "edge": "0.11118969356220515",
+        "volatility": "0.000785547527757818"
+    },
+    {
+        "count": "6.14",
+        "side": "no",
+        "limit": "0.15",
+        "market_ticker": "KXBTC15M-26DEC181415-15",
+        "minutes_left": "1.1606936666666667",
+        "estimation_method": "Ensemble",
+        "edge": "0.10127090568920394",
+        "volatility": "0.0006390146214821506"
+    },
+    {
+        "count": "2.41",
+        "side": "no",
+        "limit": "0.50",
+        "market_ticker": "KXBTC15M-26DEC181445-45",
+        "minutes_left": "14.672598266666666",
+        "estimation_method": "Ensemble",
+        "edge": "0.1519284876033058",
+        "volatility": "0.0005946954098733037"
+    },
+    {
+        "count": "13.26",
+        "side": "no",
+        "limit": "0.07",
+        "market_ticker": "KXBTC15M-26DEC181500-00",
+        "minutes_left": "1.08660425",
+        "estimation_method": "Ensemble",
+        "edge": "0.08111785948075978",
+        "volatility": "0.0010580118769919797"
+    },
+    {
+        "count": "2.15",
+        "side": "no",
+        "limit": "0.48",
+        "market_ticker": "KXBTC15M-26DEC181530-30",
+        "minutes_left": "14.229002783333334",
+        "estimation_method": "Ensemble",
+        "edge": "0.13142897938144332",
+        "volatility": "0.0007775059639028049"
+    },
+    {
+        "count": "2.95",
+        "side": "no",
+        "limit": "0.58",
+        "market_ticker": "KXBTC15M-26DEC181545-45",
+        "minutes_left": "13.875287250000001",
+        "estimation_method": "Ensemble",
+        "edge": "0.11712871428571425",
+        "volatility": "0.0005622966532954957"
+    },
+    {
+        "count": "0.95",
+        "side": "no",
+        "limit": "0.97",
+        "market_ticker": "KXBTC15M-26DEC181545-45",
+        "minutes_left": "2.8191922166666665",
+        "estimation_method": "Ensemble",
+        "edge": "None",
+        "volatility": "0.0004943919823995234"
+    },
+    {
+        "count": "3.52",
+        "side": "no",
+        "limit": "0.55",
+        "market_ticker": "KXBTC15M-26DEC181615-15",
+        "minutes_left": "13.777092699999999",
+        "estimation_method": "Ensemble",
+        "edge": "0.11302437113402064",
+        "volatility": "0.0005216593062892853"
+    },
+    {
+        "count": "0.52",
+        "side": "no",
+        "limit": "0.87",
+        "market_ticker": "KXBTC15M-26DEC181615-15",
+        "minutes_left": "8.290087116666667",
+        "estimation_method": "Ensemble",
+        "edge": "None",
+        "volatility": "0.0005435988214699556"
+    },
+    {
+        "count": "2.36",
+        "side": "no",
+        "limit": "0.23",
+        "market_ticker": "KXBTC15M-26DEC181645-45",
+        "minutes_left": "12.534389299999999",
+        "estimation_method": "Ensemble",
+        "edge": "0.03443479546841868",
+        "volatility": "0.0005452215438211614"
+    },
+    {
+        "count": "0.36",
+        "side": "no",
+        "limit": "0.12",
+        "market_ticker": "KXBTC15M-26DEC181645-45",
+        "minutes_left": "6.388063833333334",
+        "estimation_method": "Ensemble",
+        "edge": "None",
+        "volatility": "0.000523275863884105"
+    },
+    {
+        "count": "2.67",
+        "side": "no",
+        "limit": "0.43",
+        "market_ticker": "KXBTC15M-26DEC181700-00",
+        "minutes_left": "14.76594835",
+        "estimation_method": "Ensemble",
+        "edge": "0.09277100884955741",
+        "volatility": "0.0007813594280706938"
+    },
+    {
+        "count": "0.67",
+        "side": "no",
+        "limit": "0.29",
+        "market_ticker": "KXBTC15M-26DEC181700-00",
+        "minutes_left": "14.427225183333332",
+        "estimation_method": "Ensemble",
+        "edge": "None",
+        "volatility": "0.0007813594280706938"
     }
 ]

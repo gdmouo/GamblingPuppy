@@ -8,7 +8,7 @@ class AppUI:
         self.root.title('Crypto 15M Market Kalshi Bot')
         self.root.state('zoomed')
         self.root.minsize(680, 450) 
-        self.machine_panels = {}
+        self.machine_panels = []
         
         self.build_ui()
 
@@ -144,6 +144,11 @@ class AppUI:
         self.btc_market_cap.insert(0, '0.04')
         self.btc_market_cap.pack(side='left', padx=5)
 
+        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Edge min:').pack(side='left')
+        self.btc_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.btc_edge_min_entry.pack(side='left', padx=5)
+
         row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
         self.enable_m_b = tk.BooleanVar(value=True)
         self.enable_m_b_checkbox = ttk.Checkbutton(
@@ -173,6 +178,11 @@ class AppUI:
         self.eth_market_cap = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
         self.eth_market_cap.insert(0, '0.04')
         self.eth_market_cap.pack(side='left', padx=5)
+
+        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Edge min:').pack(side='left')
+        self.eth_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.eth_edge_min_entry.pack(side='left', padx=5)
 
         row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
         self.enable_m_c = tk.BooleanVar(value=True)
@@ -204,6 +214,11 @@ class AppUI:
         self.sol_market_cap.insert(0, '0.04')
         self.sol_market_cap.pack(side='left', padx=5)
 
+        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Edge min:').pack(side='left')
+        self.sol_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.sol_edge_min_entry.pack(side='left', padx=5)
+
         row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
         self.enable_m_d = tk.BooleanVar(value=True)
         self.enable_m_d_checkbox = ttk.Checkbutton(
@@ -234,15 +249,15 @@ class AppUI:
         self.xrp_market_cap.insert(0, '0.04')
         self.xrp_market_cap.pack(side='left', padx=5)
 
+        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Edge min:').pack(side='left')
+        self.xrp_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.xrp_edge_min_entry.pack(side='left', padx=5)
+
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text='Market wait time').pack(side='left')
         self.market_wait_time = ttk.Entry(row, width=7)
         self.market_wait_time.pack(side='left', padx=5)
-
-        row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Edge min:').pack(side='left')
-        self.edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.edge_min_entry.pack(side='left', padx=5)
 
         #row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         #ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
@@ -404,7 +419,10 @@ class AppUI:
         self.sol_estimation_method_combo.configure(state='normal')
         self.xrp_estimation_method_combo.configure(state='normal')
         self.market_wait_time.configure(state='normal')
-        self.edge_min_entry.configure(state='normal')
+        self.btc_edge_min_entry.configure(state='normal')
+        self.eth_edge_min_entry.configure(state='normal')
+        self.sol_edge_min_entry.configure(state='normal')
+        self.xrp_edge_min_entry.configure(state='normal')
         self.extension_a_checkbox.state(["!disabled"])
         self.extension_b_checkbox.state(["!disabled"])
         self.extension_c_checkbox.state(["!disabled"])
@@ -437,7 +455,10 @@ class AppUI:
         self.sol_estimation_method_combo.configure(state='disabled')
         self.xrp_estimation_method_combo.configure(state='disabled')
         self.market_wait_time.configure(state='disabled')
-        self.edge_min_entry.configure(state='disabled')
+        self.btc_edge_min_entry.configure(state='disabled')
+        self.eth_edge_min_entry.configure(state='disabled')
+        self.sol_edge_min_entry.configure(state='disabled')
+        self.xrp_edge_min_entry.configure(state='disabled')
         self.extension_a_checkbox.state(["disabled"])
         self.extension_b_checkbox.state(["disabled"])
         self.extension_c_checkbox.state(["disabled"])

@@ -11,9 +11,9 @@ from brier_recorder import (BrierRecorder)
 SECONDS_IN_DAY = 86400
 SECONDS_IN_HOUR = 3600
 HOURS_IN_YEAR = 8760
-DEFAULT_MC_SIMS = 25_000
-VOL_REFRESH_SECONDS = 60.0
-HIST_CACHE_SECONDS = 30.0
+DEFAULT_MC_SIMS = 250_000
+VOL_REFRESH_SECONDS = 15.0
+HIST_CACHE_SECONDS = 5.0
 
 class WinEstimator:
     def __init__(self, series, dada):

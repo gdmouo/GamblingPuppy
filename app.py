@@ -73,10 +73,28 @@ class App:
                 0, disable_when
             )
 
-            edge_minimum=machine_settings.get("edge_minimum", "")
-            ui.edge_min_entry.delete(0, tk.END)
-            ui.edge_min_entry.insert(
-                0, edge_minimum
+            btc_edge_minimum=machine_settings.get("KXBTC15M_edge_minimum", "")
+            ui.btc_edge_min_entry.delete(0, tk.END)
+            ui.btc_edge_min_entry.insert(
+                0, btc_edge_minimum
+            )
+
+            eth_edge_minimum=machine_settings.get("KXETH15M_edge_minimum", "")
+            ui.eth_edge_min_entry.delete(0, tk.END)
+            ui.eth_edge_min_entry.insert(
+                0, eth_edge_minimum
+            )
+
+            sol_edge_minimum=machine_settings.get("KXSOL15M_edge_minimum", "")
+            ui.sol_edge_min_entry.delete(0, tk.END)
+            ui.sol_edge_min_entry.insert(
+                0, sol_edge_minimum
+            )
+
+            xrp_edge_minimum=machine_settings.get("KXXRP15M_edge_minimum", "")
+            ui.xrp_edge_min_entry.delete(0, tk.END)
+            ui.xrp_edge_min_entry.insert(
+                0, xrp_edge_minimum
             )
 
             btc_market_cap=machine_settings.get("KXBTC15M_market_cap", "")
@@ -164,8 +182,8 @@ class App:
             ui.enable_m_c.set(self.market_settings["KXSOL15M"].get("market_enabled", False))
             ui.enable_m_d.set(self.market_settings["KXXRP15M"].get("market_enabled", False))
 
-        except Exception:
-            print("w")
+        except Exception as exc:
+            print(str(exc))
 
     def save_memory(self):
         try:
@@ -183,7 +201,10 @@ class App:
                 "disable_when": str(ui.disable_when.get().strip()),
                 "wait_time": str(ui.market_wait_time.get()),
                 "kelly_fraction": ui.kelly_fraction.get(),
-                "edge_minimum": str(ui.edge_min_entry.get()),
+                "KXBTC15M_edge_minimum": str(ui.btc_edge_min_entry.get()),
+                "KXETH15M_edge_minimum": str(ui.eth_edge_min_entry.get()),
+                "KXSOL15M_edge_minimum": str(ui.sol_edge_min_entry.get()),
+                "KXXRP15M_edge_minimum": str(ui.xrp_edge_min_entry.get()),
                 "time_in_force": ui.time_in_force.get(),
                # "estimation_method": ui.estimation_method.get(),
                 #"market_cap": str(ui.market_cap.get().strip()),

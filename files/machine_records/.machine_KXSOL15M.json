@@ -7,5 +7,122 @@
         "minutes_left": "3.0352273000000003",
         "estimation_method": "Mix",
         "edge": "0.06630711728245098"
+    },
+    {
+        "count": "2.62",
+        "side": "yes",
+        "limit": "0.16",
+        "market_ticker": "KXSOL15M-26DEC181145-45",
+        "minutes_left": "3.256403533333333",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.09358147681859696"
+    },
+    {
+        "count": "2.08",
+        "side": "yes",
+        "limit": "0.22",
+        "market_ticker": "KXSOL15M-26DEC181200-00",
+        "minutes_left": "9.128253566666666",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.08095757338436188"
+    },
+    {
+        "count": "5.49",
+        "side": "yes",
+        "limit": "0.08",
+        "market_ticker": "KXSOL15M-26DEC181215-15",
+        "minutes_left": "3.041964133333333",
+        "estimation_method": "Ensemble_2",
+        "edge": "0.09630069076937807"
+    },
+    {
+        "count": "7.47",
+        "side": "yes",
+        "limit": "0.08",
+        "market_ticker": "KXSOL15M-26DEC181300-00",
+        "minutes_left": "0.63693335",
+        "estimation_method": "Lognormal",
+        "edge": "0.1739396594416322",
+        "volatility": "0.0009727955606544345"
+    },
+    {
+        "count": "2.44",
+        "side": "no",
+        "limit": "0.24",
+        "market_ticker": "KXSOL15M-26DEC181315-15",
+        "minutes_left": "1.8086305833333334",
+        "estimation_method": "Lognormal",
+        "edge": "0.16371549163653742",
+        "volatility": "0.0008220619697160548"
+    },
+    {
+        "count": "1.10",
+        "side": "no",
+        "limit": "0.49",
+        "market_ticker": "KXSOL15M-26DEC181345-45",
+        "minutes_left": "6.524931333333333",
+        "estimation_method": "Ensemble",
+        "edge": "0.1166416240786241",
+        "volatility": "0.0008568632236062579"
+    },
+    {
+        "count": "7.68",
+        "side": "yes",
+        "limit": "0.11",
+        "market_ticker": "KXSOL15M-26DEC181400-00",
+        "minutes_left": "2.0016468",
+        "estimation_method": "Ensemble",
+        "edge": "0.10750175122366283",
+        "volatility": "0.0007830526309781222"
+    },
+    {
+        "count": "1.92",
+        "side": "yes",
+        "limit": "0.48",
+        "market_ticker": "KXSOL15M-26DEC181515-15",
+        "minutes_left": "4.856584083333333",
+        "estimation_method": "Ensemble",
+        "edge": "0.08008237984496136",
+        "volatility": "0.0008870276264445512"
+    },
+    {
+        "count": "3.55",
+        "side": "no",
+        "limit": "0.48",
+        "market_ticker": "KXSOL15M-26DEC181630-30",
+        "minutes_left": "14.853785433333334",
+        "estimation_method": "Ensemble",
+        "edge": "0.10000708945686904",
+        "volatility": "0.0006326291328035712"
+    },
+    {
+        "count": "0.55",
+        "side": "no",
+        "limit": "0.23",
+        "market_ticker": "KXSOL15M-26DEC181630-30",
+        "minutes_left": "9.118663083333333",
+        "estimation_method": "Ensemble",
+        "edge": "None",
+        "volatility": "0.0006100946934489491"
+    },
+    {
+        "count": "6.72",
+        "side": "no",
+        "limit": "0.08",
+        "market_ticker": "KXSOL15M-26DEC181645-45",
+        "minutes_left": "8.781830533333334",
+        "estimation_method": "Ensemble",
+        "edge": "0.036936177677699744",
+        "volatility": "0.0006293203557893599"
+    },
+    {
+        "count": "0.72",
+        "side": "no",
+        "limit": "0.02",
+        "market_ticker": "KXSOL15M-26DEC181645-45",
+        "minutes_left": "6.974447",
+        "estimation_method": "Ensemble",
+        "edge": "None",
+        "volatility": "0.0006101487225244315"
     }
 ]

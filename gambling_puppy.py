@@ -89,7 +89,7 @@ class GamblingPuppy:
         constant_bankroll = params['constant_bankroll']
         wait_time = Decimal(params['wait_time'])
         kelly_fraction = params['kelly_fraction']
-        edge_minimum = params['edge_minimum']
+        edge_minimum = params[f'{self.series_ticker}_edge_minimum']
         time_in_force = params['time_in_force']
         estimation_method = params[f'{self.series_ticker}_estimation_method']
         market_cap = float(params[f'{self.series_ticker}_market_cap'])
@@ -103,7 +103,7 @@ class GamblingPuppy:
             self.ui.write_to_machine(f'{intent}')
 
             try:
-                self.update_last_order_ui()
+                #self.update_last_order_ui()
                 market_ticker = self.feed.current_market_ticker
                 close_time_str = self.feed.close_time_str
 
@@ -162,7 +162,6 @@ class GamblingPuppy:
                         f'Count: {count}; limit: {limit}; wager: {wager}; side: {side}'
                     )
 
-                    # FIX: only validate/order when there's actually a bet
                     if side != 'none':
                         self.verify_bet(wager, balance, balance_minimum, limit, count)
                         self.ui.write_to_machine('Bet validated.')
@@ -177,7 +176,7 @@ class GamblingPuppy:
                             )
                 else:
                     count, limit, side = self.get_executable_bid(
-                        yes_ask, yes_bid, yes_estimate, edge_minimum
+                        yes_ask, yes_bid, yes_estimate, edge_minimum, minutes_remaining
                     )
                     if not self.extensions['extension_b']:
                         fill_count = self.make_order(
@@ -194,6 +193,7 @@ class GamblingPuppy:
                 self.ui.write_to_machine(str(exc))
                 self.highest_bid = None
                 self.clear_program_order_display()
+                self.last_order = None
                 intent = 'buy' if intent == 'sell' else 'sell'
                 continue
             except Exception as exc:
@@ -202,8 +202,11 @@ class GamblingPuppy:
 
     def clear_program_order_display(self):
         self.ui.side.config(text="")
+        self.ui._side = None
         self.ui.count.config(text="")
+        self.ui._count = None
         self.ui.limit.config(text="")
+        self.ui._limit = None
         self.ui.force_sell_button.configure(state='disabled')
 
     def update_last_order_ui(self):
@@ -211,7 +214,8 @@ class GamblingPuppy:
             last_order = self.last_order
             
             side = last_order["side"]
-            if self.ui.side.cget("text") != f"{side}":
+            if self.ui._side != f"{side}":
+                self.ui._side = side
                 self.root.after(
                     0,
                     lambda s=side: (
@@ -220,7 +224,8 @@ class GamblingPuppy:
                 )
 
             limit = last_order["limit"]
-            if self.ui.limit.cget("text") != f"{limit}":
+            if self.ui._limit != f"{limit}":
+                self.ui._limit = limit
                 self.root.after(
                     0,
                     lambda s=limit: (
@@ -229,7 +234,8 @@ class GamblingPuppy:
                 )
 
             count = last_order["count"]
-            if self.ui.count.cget("text") != f"{count}":
+            if self.ui._count != f"{count}":
+                self.ui._count = count
                 self.root.after(
                     0,
                     lambda s=count: (
@@ -237,23 +243,14 @@ class GamblingPuppy:
                     ),
                 )
 
-            current_state = self.ui.force_sell_button['state'] 
-            if current_state == 'disabled':
-                self.root.after(
-                    0,
-                    lambda s='normal': (
-                        self.ui.force_sell_button.configure(state=s)
-                    ),
-                )
-        else:
-            current_state = self.ui.force_sell_button['state'] 
-            if current_state == 'normal':
-                self.root.after(
-                    0,
-                    lambda s='disabled': (
-                        self.ui.force_sell_button.configure(state=s)
-                    ),
-                )
+            self.ui.force_sell_button.configure(state='normal')
+            #current_state = self.ui.force_sell_button['state'] 
+            #if current_state == 'disabled':
+            #    self.ui.force_sell_button.configure(state='normal')
+            #else:
+            #    current_state = self.ui.force_sell_button['state'] 
+            #    if current_state == 'normal':
+            #        self.ui.force_sell_button.configure(state='disabled')
 
     # ------------------------------------------------------------------ #
 
@@ -284,13 +281,14 @@ class GamblingPuppy:
 
     # ------------------------------------------------------------------ #
 
-    def get_executable_bid(self, yes_ask, yes_bid, yes_estimate, edge_minimum):
-        if self.extensions['extension_d'] == False:
-            raise Exception('Selling disabled')
-
+    def get_executable_bid(self, yes_ask, yes_bid, yes_estimate, edge_minimum, minutes_remaining):
         if self.last_order is None:
             last_order = self.machine_memory.get_file_data(True)
             self.last_order = last_order[-1]
+            self.update_last_order_ui()
+
+        if self.extensions['extension_d'] == False:
+            raise Exception('Selling disabled')
 
         last_order = self.last_order
         side = last_order['side']
@@ -311,15 +309,11 @@ class GamblingPuppy:
         estimated_fee = BASE_FEE_MULTIPLIER * float(yes_ask) * (1 - float(yes_ask))
         estimated_fee = Decimal(estimated_fee)
 
-        if self.extensions['extension_g']:
-            yes_edge = yes_estimate - (yes_bid + estimated_fee + spread)
-            no_edge = no_estimate - (no_bid + estimated_fee + spread)
-        else:
-            yes_edge = yes_estimate - (yes_bid + estimated_fee + spread)
-            no_edge = no_estimate - (no_bid + estimated_fee + spread)
+        yes_edge = yes_estimate - (yes_bid + estimated_fee)
+        no_edge = no_estimate - (no_bid + estimated_fee)
 
         if side == 'yes':
-            if yes_edge < -edge_min:
+            if yes_edge < -(edge_min * Decimal(2)):
                 if self.extensions['extension_g']:
                     limit = yes_bid - spread
                 else:
@@ -329,9 +323,26 @@ class GamblingPuppy:
                 limit = Decimal(limit).quantize(Decimal('0.01'))
                 return count, limit, side
             else:
-                raise Exception('Holding')
+                if self.extensions['extension_e']:
+                    bid = Decimal(str(last_order['limit']))
+                    take_profit = minutes_remaining/MARKET_DURATION
+                    tp_value = bid + (bid * (Decimal(take_profit)))
+                    sl_value = bid - (bid * (Decimal(take_profit)))
+                    if self.extensions['extension_g']:
+                        limit = yes_bid - spread
+                    else:
+                        limit = yes_bid
+                    if (limit < Decimal(0.01)):
+                        raise Exception("Liquidity error.")
+                    limit = Decimal(limit).quantize(Decimal('0.01'))
+                    if limit >= tp_value or limit <= sl_value:
+                        return count, limit, side
+                    else:
+                        raise Exception('Holding')
+                else:
+                    raise Exception('Holding')
         else:
-            if no_edge < -edge_min:
+            if no_edge < -(edge_min * Decimal(2)):
                 if self.extensions['extension_g']:
                     limit = no_bid - spread
                 else:
@@ -341,7 +352,24 @@ class GamblingPuppy:
                 limit = Decimal(limit).quantize(Decimal('0.01'))
                 return count, limit, side
             else:
-                raise Exception('Holding')
+                if self.extensions['extension_e']:
+                    bid = Decimal(str(last_order['limit']))
+                    take_profit = minutes_remaining/MARKET_DURATION
+                    tp_value = bid + (bid * (Decimal(take_profit)))
+                    sl_value = bid - (bid * (Decimal(take_profit)))
+                    if self.extensions['extension_g']:
+                        limit = no_bid - Decimal(spread)
+                    else:
+                        limit = no_bid
+                    if (limit < Decimal(0.01)):
+                        raise Exception("Liquidity error.")
+                    limit = Decimal(limit).quantize(Decimal('0.01'))
+                    if limit >= tp_value or limit <= sl_value:
+                        return count, limit, side
+                    else:
+                        raise Exception('Holding')
+                else:
+                    raise Exception('Holding')
 
     # ------------------------------------------------------------------ #
 
@@ -360,16 +388,15 @@ class GamblingPuppy:
 
         spread = float(yes_ask) - float(yes_bid)
 
-        estimated_fee = BASE_FEE_MULTIPLIER * float(yes_ask) * (1 - float(yes_ask))
-        self.ui.write_to_machine(f'spread: {spread}')  
-        self.ui.write_to_machine(f'fee: {estimated_fee}')
+        estimated_yes_fee = BASE_FEE_MULTIPLIER * float(yes_ask) * (1 - float(yes_ask))
+        estimated_no_fee = BASE_FEE_MULTIPLIER * float(no_ask) * (1 - float(no_ask))
 
         if self.extensions['extension_g']:
-            estimated_yes_edge = float(yes_estimate) - (yes_ask + estimated_fee + spread)
-            estimated_no_edge = no_estimate - (no_ask + estimated_fee + spread)
+            estimated_yes_edge = float(yes_estimate) - (yes_ask + estimated_yes_fee + spread)
+            estimated_no_edge = no_estimate - (no_ask + estimated_no_fee + spread)
         else:
-            estimated_yes_edge = float(yes_estimate) - (yes_ask + estimated_fee + spread)
-            estimated_no_edge = no_estimate - (no_ask + estimated_fee + spread)
+            estimated_yes_edge = float(yes_estimate) - (yes_ask + estimated_yes_fee)
+            estimated_no_edge = no_estimate - (no_ask + estimated_no_fee)
 
         edge_min_val = float(edge_minimum)
 
@@ -388,14 +415,25 @@ class GamblingPuppy:
             self.ui.write_to_machine(f'Updated edge_min:{edge_min_val}')
 
         if estimated_yes_edge >= edge_min_val and estimated_yes_edge >= estimated_no_edge:
-            kelly_wager = self.calculate_kelly_criterion(
-                yes_estimate, yes_ask, estimated_fee + spread
-            ) * multiplier * bankroll
+            if self.extensions['extension_g']:
+                kelly_wager = self.calculate_kelly_criterion(
+                    yes_estimate, yes_ask, estimated_yes_fee + spread
+                ) * multiplier * bankroll
+            else:
+                kelly_wager = self.calculate_kelly_criterion(
+                    yes_estimate, yes_ask, estimated_yes_fee
+                ) * multiplier * bankroll
             wager = min(kelly_wager, bankroll * market_cap)
             if self.extensions['extension_c']:
-                count = Decimal(float(wager) / (yes_ask + estimated_fee + spread))  # FIX: integer contracts
+                if self.extensions['extension_g']:
+                    count = Decimal(float(wager) / (yes_ask + estimated_yes_fee + spread))  # FIX: integer contracts
+                else:
+                    count = Decimal(float(wager) / (yes_ask + estimated_yes_fee))  # FIX: integer contracts
             else:
-                count = int(float(wager) / (yes_ask + estimated_fee + spread))  # FIX: integer contracts
+                if self.extensions['extension_g']:
+                    count = int(float(wager) / (yes_ask + estimated_yes_fee + spread))  # FIX: integer contracts
+                else:
+                    count = int(float(wager) / (yes_ask + estimated_yes_fee)) 
             limit = Decimal(str(yes_ask)).quantize(Decimal('0.01'))
             spread = Decimal(spread).quantize(Decimal('0.01'))
             if self.extensions['extension_g']:
@@ -403,14 +441,25 @@ class GamblingPuppy:
             return count, limit, wager, 'yes', estimated_yes_edge
 
         elif estimated_no_edge >= edge_min_val and estimated_no_edge >= estimated_yes_edge:
-            kelly_wager = self.calculate_kelly_criterion(
-                no_estimate, no_ask, estimated_fee + spread
-            ) * multiplier * bankroll
+            if self.extensions['extension_g']:
+                kelly_wager = self.calculate_kelly_criterion(
+                    no_estimate, no_ask, estimated_no_fee + spread
+                ) * multiplier * bankroll
+            else:
+                kelly_wager = self.calculate_kelly_criterion(
+                    no_estimate, no_ask, estimated_no_fee
+                ) * multiplier * bankroll
             wager = min(kelly_wager, bankroll * market_cap)
             if self.extensions['extension_c']:
-                count = Decimal(float(wager) / (no_ask + estimated_fee + spread))
+                if self.extensions['extension_g']:
+                    count = Decimal(float(wager) / (no_ask + estimated_no_fee + spread))
+                else:
+                    count = Decimal(float(wager) / (no_ask + estimated_no_fee))
             else:
-                count = int(float(wager) / (no_ask + estimated_fee + spread))
+                if self.extensions['extension_g']:
+                    count = int(float(wager) / (no_ask + estimated_no_fee + spread))
+                else:
+                    count = int(float(wager) / (no_ask + estimated_no_fee))
             limit = Decimal(str(no_ask)).quantize(Decimal('0.01'))  # FIX: was 0.0001
             spread = Decimal(spread).quantize(Decimal('0.01'))
             if self.extensions['extension_g']:
@@ -465,24 +514,25 @@ class GamblingPuppy:
     # ------------------------------------------------------------------ #
 
     def force_sell(self):
+        if self.last_order is None: 
+            return
+        
         kalshi_api = self.dada.dada.kalshi_api
         time_in_force = self.params['time_in_force']
         market_ticker = self.feed.current_market_ticker
-        yes_ask = float(self.feed.yes_ask_dollars_str)
-        yes_bid = float(self.feed.yes_bid_dollars_str)
-        edge_minimum = float(self.params['edge_minimum'])
 
-        if not market_ticker or yes_ask is None or yes_bid is None:
-            return
-
-        self.check_positions(kalshi_api, market_ticker, 'sell')
-        count, limit, side = self.get_executable_bid(yes_ask, yes_bid, yes_ask, edge_minimum)
+        count = Decimal(self.last_order['count'])
+        limit = Decimal(self.last_order['limit'])
+        side = self.last_order['side']
 
         fill_count = self.make_order(
-            kalshi_api, side, limit, market_ticker, count, 'sell',
-            True, time_in_force, None, self.dada.dada.portfolio  # FIX: reduce=True
+            kalshi_api, side, limit, market_ticker, count,
+            'sell', True, time_in_force, None,
+            self.dada.dada.portfolio
         )
-        self.check_receipt(fill_count, count, side, limit, market_ticker, 'sell',0,'force')
+        self.check_receipt(
+            fill_count, count, side, limit, market_ticker, 'sell', 0, 'none'
+        )
 
     # ------------------------------------------------------------------ #
 
@@ -499,12 +549,17 @@ class GamblingPuppy:
                     fc = Decimal(new_count)
                 else:
                     fc = int(new_count)
+
+                if self.vol_1m is not None:
+                    vol = str(self.vol_1m)
+                else:
+                    vol = ""
         
                 self.last_order = {
                     'count': str(fc), 'side': side,
                     'limit': str(limit), 'market_ticker': market_ticker,
                     'minutes_left': str(minutes_left), 'estimation_method': estimation_method,
-                    'edge': str(edge)
+                    'edge': str(edge), 'volatility': vol,
                 }
                 self.machine_memory.append_file(self.last_order)
 
@@ -518,17 +573,22 @@ class GamblingPuppy:
         else:
             fc = int(fill_count)
 
-        if self.last_order is not None:
+        if self.last_order is not None and side == 'buy':
             if market_ticker == self.last_order['market_ticker']:
                 self.repeated_market_order = 2
             else:
                 self.repeated_market_order = 1
 
+        if self.vol_1m is not None:
+            vol = str(self.vol_1m)
+        else:
+            vol = ""
+
         self.last_order = {
             'count': str(fc), 'side': side,
             'limit': str(limit), 'market_ticker': market_ticker,
             'minutes_left': str(minutes_left), 'estimation_method': estimation_method,
-            'edge': str(edge)
+            'edge': str(edge), 'volatility': vol,
         }
 
         self.machine_memory.append_file(self.last_order)
@@ -574,8 +634,8 @@ class GamblingPuppy:
 
             if (estimation_method == 'Ensemble'):
                 est = ['Mix']
-                if vol_1m <= Decimal('0.0006'):
-                    est = ['AbliterationT', 'WateverThisIs','AblT2']
+                #if vol_1m <= Decimal('0.0006'):
+                #    est = ['AbliterationT', 'WateverThisIs','AblT2','Empirical']
                 
                 if abs(Decimal(str(yes_bid)) - Decimal('0.5')) <= Decimal('0.10'):
                     est = ['Historical']

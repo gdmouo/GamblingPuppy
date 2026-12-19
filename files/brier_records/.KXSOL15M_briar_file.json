@@ -8,5 +8,85 @@
         "estimation_method": "Kalshi",
         "brier_value": "0.05111956521739130305417491052",
         "market": "KXSOL15M-26DEC172045-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.001868725918653232714032965993",
+        "market": "KXSOL15M-26DEC181330-30"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.001424499999999999575519036794",
+        "market": "KXSOL15M-26DEC181330-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.04580041948175725738113929422",
+        "market": "KXSOL15M-26DEC181400-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.03682158904109588956209511664",
+        "market": "KXSOL15M-26DEC181400-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.02036386079712447554199632254",
+        "market": "KXSOL15M-26DEC181445-45"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.01686631428571428968931554350",
+        "market": "KXSOL15M-26DEC181445-45"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01950877142305823637689763544",
+        "market": "KXSOL15M-26DEC181500-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.02238624999999999997654846594",
+        "market": "KXSOL15M-26DEC181500-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.07069677032031534766222417537",
+        "market": "KXSOL15M-26DEC181515-15"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.06402226027397260370432733337",
+        "market": "KXSOL15M-26DEC181515-15"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.2501260882801551222493089072",
+        "market": "KXSOL15M-26DEC181530-30"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.2547131578947368481328976886",
+        "market": "KXSOL15M-26DEC181530-30"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.5337514582573936644204084593",
+        "market": "KXSOL15M-26DEC181600-00"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.4916045980392156868189588220",
+        "market": "KXSOL15M-26DEC181600-00"
+    },
+    {
+        "estimation_method": "Mix",
+        "brier_value": "0.01677983861251580048774516375",
+        "market": "KXSOL15M-26DEC181615-15"
+    },
+    {
+        "estimation_method": "Kalshi",
+        "brier_value": "0.03157012781954887169025281132",
+        "market": "KXSOL15M-26DEC181615-15"
     }
 ]
