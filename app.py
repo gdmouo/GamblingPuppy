@@ -73,6 +73,12 @@ class App:
                 0, disable_when
             )
 
+            minimum_price=machine_settings.get("minimum_price", "")
+            ui.minimum_price.delete(0, tk.END)
+            ui.minimum_price.insert(
+                0, minimum_price
+            )
+
             btc_edge_minimum=machine_settings.get("KXBTC15M_edge_minimum", "")
             ui.btc_edge_min_entry.delete(0, tk.END)
             ui.btc_edge_min_entry.insert(
@@ -125,24 +131,20 @@ class App:
             if kelly_fraction in ("QUARTER_KELLY","HALF_KELLY","FULL_KELLY"):
                 ui.kelly_fraction.set(kelly_fraction)
 
-            #estimation_method = machine_settings.get("estimation_method","")
-            #if estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
-            #    ui.estimation_method.set(estimation_method)
-
             btc_estimation_method = machine_settings.get("KXBTC15M_estimation_method","")
-            if btc_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+            if btc_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
                 ui.btc_estimation_method.set(btc_estimation_method)
 
             eth_estimation_method = machine_settings.get("KXETH15M_estimation_method","")
-            if eth_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+            if eth_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
                 ui.eth_estimation_method.set(eth_estimation_method)
 
             sol_estimation_method = machine_settings.get("KXSOL15M_estimation_method","")
-            if sol_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+            if sol_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
                 ui.sol_estimation_method.set(sol_estimation_method)
 
             xrp_estimation_method = machine_settings.get("KXXRP15M_estimation_method","")
-            if xrp_estimation_method in ('Ensemble','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix','Ensemble_2'):
+            if xrp_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
                 ui.xrp_estimation_method.set(xrp_estimation_method)
                 
             if env in ("Demo","Production"):
@@ -174,6 +176,9 @@ class App:
             extension_h=extensions.get("extension_h", False)
             ui.extension_h_bool.set(extension_h)
 
+            extension_i=extensions.get("extension_i", False)
+            ui.extension_i_bool.set(extension_i)
+
             for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
                 self.market_settings[market] = data[f"{market}_settings"]
 
@@ -199,6 +204,7 @@ class App:
                 "balance_minimum": str(ui.minimum_balance.get().strip()),
                 "constant_bankroll": str(ui.constant_bankroll.get().strip()),
                 "disable_when": str(ui.disable_when.get().strip()),
+                "minimum_price": str(ui.minimum_price.get().strip()),
                 "wait_time": str(ui.market_wait_time.get()),
                 "kelly_fraction": ui.kelly_fraction.get(),
                 "KXBTC15M_edge_minimum": str(ui.btc_edge_min_entry.get()),
@@ -227,7 +233,8 @@ class App:
                 "extension_e": ui.extension_e_bool.get(),
                 "extension_f": ui.extension_f_bool.get(),
                 "extension_g": ui.extension_g_bool.get(),
-                "extension_h": ui.extension_h_bool.get()
+                "extension_h": ui.extension_h_bool.get(),
+                "extension_i": ui.extension_i_bool.get()
             }
             self.extensions = extensions
             data["extensions"] = self.extensions

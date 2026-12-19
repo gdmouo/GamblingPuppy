@@ -41,10 +41,6 @@ class GamblingPuppyUI:
         self.yes_chance = ttk.Label(row, text='')
         self.yes_chance.pack(side='left')
 
-        row = ttk.Frame(frame); row.pack(fill='x', pady=5)
-        self.last_updated_label = ttk.Label(row, text='Last updated: -')
-        self.last_updated_label.pack(side='left')
-
         row = ttk.Frame(frame); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text='1M vol: ').pack(side='left')
         self.vol_1m = ttk.Label(row, text='')
@@ -83,6 +79,7 @@ class GamblingPuppyUI:
 
             self.app_text.configure(state='disabled')
 
+        #_update()
         self.root.after(0,lambda:_update())
 
         

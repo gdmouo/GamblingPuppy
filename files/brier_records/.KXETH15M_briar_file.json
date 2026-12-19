@@ -1,522 +1,557 @@
 [
     {
-        "estimation_method": "Mix",
-        "brier_value": "0.1520065325712524070426807637",
-        "market": "KXETH15M-26DEC171600-00"
+        "estimation_method": "Lognormal",
+        "brier_value": "0.2947858314439945656451730532",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.1188963636363636348270876977",
-        "market": "KXETH15M-26DEC171600-00"
+        "estimation_method": "Empirical",
+        "brier_value": "0.2976876683796381297556153934",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
-        "estimation_method": "Mix",
-        "brier_value": "0.03725350838427679586069323397",
-        "market": "KXETH15M-26DEC171615-15"
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2949189485014285716319089929",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.02477906493506493201370768452",
-        "market": "KXETH15M-26DEC171615-15"
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2720164677832382920155862471",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
-        "estimation_method": "Mix",
-        "brier_value": "0.03224896683457058607390591169",
-        "market": "KXETH15M-26DEC171630-30"
+        "estimation_method": "Historical",
+        "brier_value": "0.3095202884628352475016809406",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.001266656250000000230490106166",
-        "market": "KXETH15M-26DEC171630-30"
+        "estimation_method": "AblT2",
+        "brier_value": "0.2853004705619999957347399925",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
-        "estimation_method": "Mix",
-        "brier_value": "0.01859641023110688570954397260",
-        "market": "KXETH15M-26DEC171700-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.007342038461538461157518398188",
-        "market": "KXETH15M-26DEC171700-00"
+        "estimation_method": "Jump",
+        "brier_value": "0.29478583144399457055348121",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.09468237314731256953882203118",
-        "market": "KXETH15M-26DEC171715-15"
+        "brier_value": "0.2888745146303397703936640734",
+        "market": "KXETH15M-26DEC191100-00"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.1125863122171945759658209614",
-        "market": "KXETH15M-26DEC171715-15"
+        "brier_value": "0.2683020089285714220684892630",
+        "market": "KXETH15M-26DEC191100-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1505262317710099838460682274",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.06466965089985148319732831316",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1001234060085773201087070081",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1263509871032995362941750499",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.2735998664962883450386301077",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1364767795254432984602588097",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1038417829106790336077042339",
+        "market": "KXETH15M-26DEC191300-00"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.000006204234134415398807047345468",
-        "market": "KXETH15M-26DEC171730-30"
+        "brier_value": "0.1277361361342652197578811827",
+        "market": "KXETH15M-26DEC191300-00"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.00001138461538461538508936444512",
-        "market": "KXETH15M-26DEC171730-30"
+        "brier_value": "0.09867544329896907133622333527",
+        "market": "KXETH15M-26DEC191300-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.03414561168487991950596277103",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.004037561701174851030165896153",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.01319724754362790695244675115",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.03056200300113703060923692186",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1195849502739723175529816741",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.03081451729618604680199329230",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01535416104419355317363658695",
+        "market": "KXETH15M-26DEC191315-15"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.1501107250441937323588803007",
-        "market": "KXETH15M-26DEC171745-45"
+        "brier_value": "0.02754665260575477979483881544",
+        "market": "KXETH15M-26DEC191315-15"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.09482443786982247924427009982",
-        "market": "KXETH15M-26DEC171745-45"
+        "brier_value": "0.02760172093023255982163072226",
+        "market": "KXETH15M-26DEC191315-15"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.08528130225732540451529264255",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.07182904951388433642626690866",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.04619733896998726335239022845",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.08817335909519517769335910904",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.1415475561172748511619869422",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.08244114007785987008610493936",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.08487536161383594001949029701",
+        "market": "KXETH15M-26DEC191330-30"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.2103752765594465700786791590",
-        "market": "KXETH15M-26DEC171800-00"
+        "brier_value": "0.08180777704755505408220442293",
+        "market": "KXETH15M-26DEC191330-30"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.2444787244897959228106988044",
-        "market": "KXETH15M-26DEC171800-00"
+        "brier_value": "0.05712657324840764542078456611",
+        "market": "KXETH15M-26DEC191330-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.008243485234187321051780812912",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.004163550752947739043452627890",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.002305127055448275677534193867",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.005968747323392151524411527102",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "Historical",
+        "brier_value": "0.01942435176441020609860992693",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.006882274352827585863981107459",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.004554828171648525967463124295",
+        "market": "KXETH15M-26DEC191400-00"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.004703803720290497856185158422",
-        "market": "KXETH15M-26DEC171815-15"
+        "brier_value": "0.006203447367558145740646429147",
+        "market": "KXETH15M-26DEC191400-00"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.009894471910112359583864434219",
-        "market": "KXETH15M-26DEC171815-15"
+        "brier_value": "0.0006259310344827592731638983888",
+        "market": "KXETH15M-26DEC191400-00"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01704688113132616813466659332",
+        "market": "KXETH15M-26DEC191430-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.0247604061057551958784191496",
+        "market": "KXETH15M-26DEC191430-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.005309955743127271976993595422",
+        "market": "KXETH15M-26DEC191430-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.007381741141013777289835081329",
+        "market": "KXETH15M-26DEC191430-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01983709883636363554878711698",
+        "market": "KXETH15M-26DEC191430-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01613007194338525607799773349",
+        "market": "KXETH15M-26DEC191430-30"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.02203257401440882679107014615",
-        "market": "KXETH15M-26DEC171830-30"
+        "brier_value": "0.01382430750968544495943104169",
+        "market": "KXETH15M-26DEC191430-30"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.04093168421052631582861789183",
-        "market": "KXETH15M-26DEC171830-30"
+        "brier_value": "0.002713109090909089910972149738",
+        "market": "KXETH15M-26DEC191430-30"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.01190843581231367080846822959",
+        "market": "KXETH15M-26DEC191445-45"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.004533622049278936876284279993",
+        "market": "KXETH15M-26DEC191445-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.007502055062068965470883629486",
+        "market": "KXETH15M-26DEC191445-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.0006956585426414197844944098790",
+        "market": "KXETH15M-26DEC191445-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01406768264827586249015024724",
+        "market": "KXETH15M-26DEC191445-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002610518537698895179330272931",
+        "market": "KXETH15M-26DEC191445-45"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.012370661044724204944656050",
-        "market": "KXETH15M-26DEC171845-45"
+        "brier_value": "0.005183671800073109150619717821",
+        "market": "KXETH15M-26DEC191445-45"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.02482540782122904928223141025",
-        "market": "KXETH15M-26DEC171845-45"
+        "brier_value": "0.001082896551724137861268450724",
+        "market": "KXETH15M-26DEC191445-45"
+    },
+    {
+        "estimation_method": "Lognormal",
+        "brier_value": "0.1963402456806838723767511725",
+        "market": "KXETH15M-26DEC191530-30"
+    },
+    {
+        "estimation_method": "Empirical",
+        "brier_value": "0.1586095440232783005119042209",
+        "market": "KXETH15M-26DEC191530-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.1464955107018867934030889464",
+        "market": "KXETH15M-26DEC191530-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.1576373900257071026432011218",
+        "market": "KXETH15M-26DEC191530-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.1370035525635220136415777564",
+        "market": "KXETH15M-26DEC191530-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.1644419077253614839266567301",
+        "market": "KXETH15M-26DEC191530-30"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.2408578292878576790120702312",
-        "market": "KXETH15M-26DEC171900-00"
+        "brier_value": "0.1562330503702729535871416523",
+        "market": "KXETH15M-26DEC191530-30"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.1552367608695652134626981152",
-        "market": "KXETH15M-26DEC171900-00"
+        "brier_value": "0.1580868364779874213870776201",
+        "market": "KXETH15M-26DEC191530-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.02066917356521739080982491066",
+        "market": "KXETH15M-26DEC191600-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.05789807643399790300116756434",
+        "market": "KXETH15M-26DEC191600-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.06590751104347826309800518135",
+        "market": "KXETH15M-26DEC191600-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.06955621330257067087899523357",
+        "market": "KXETH15M-26DEC191600-00"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.0006226935545033901927767355858",
-        "market": "KXETH15M-26DEC171915-15"
+        "brier_value": "0.05015157196894022497465803022",
+        "market": "KXETH15M-26DEC191600-00"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.00009787610619469043934961631619",
-        "market": "KXETH15M-26DEC171915-15"
+        "brier_value": "0.05465266304347826575541539601",
+        "market": "KXETH15M-26DEC191600-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.00005401547826086961042613626451",
+        "market": "KXETH15M-26DEC191615-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.0000140821598708068535094330825",
+        "market": "KXETH15M-26DEC191615-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.0002160707652173912973526564259",
+        "market": "KXETH15M-26DEC191615-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002811611853248898421067620695",
+        "market": "KXETH15M-26DEC191615-15"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.3128984306809500353371673621",
-        "market": "KXETH15M-26DEC171930-30"
+        "brier_value": "0.0003558626098107320404267115428",
+        "market": "KXETH15M-26DEC191615-15"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.3663065477707006414484599706",
-        "market": "KXETH15M-26DEC171930-30"
+        "brier_value": "0.0003204456521739134582382746432",
+        "market": "KXETH15M-26DEC191615-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.4985547399912087960833742748",
+        "market": "KXETH15M-26DEC191630-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.4422561629766713402614000534",
+        "market": "KXETH15M-26DEC191630-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.4395302317362637368486997010",
+        "market": "KXETH15M-26DEC191630-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.5026164037289298426345378162",
+        "market": "KXETH15M-26DEC191630-30"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.1218001301286507247678080725",
-        "market": "KXETH15M-26DEC171945-45"
+        "brier_value": "0.4692694305061533258596352110",
+        "market": "KXETH15M-26DEC191630-30"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.1386104790419161632086210234",
-        "market": "KXETH15M-26DEC171945-45"
+        "brier_value": "0.5932835164835164790460668055",
+        "market": "KXETH15M-26DEC191630-30"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.03005155664347826071347386880",
+        "market": "KXETH15M-26DEC191645-45"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.04152468906437707348197860465",
+        "market": "KXETH15M-26DEC191645-45"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.04045317001739130389801086039",
+        "market": "KXETH15M-26DEC191645-45"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.0390787701630499860956932235",
+        "market": "KXETH15M-26DEC191645-45"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.2099668349830692375231146136",
-        "market": "KXETH15M-26DEC172000-00"
+        "brier_value": "0.03724769769827260760504225577",
+        "market": "KXETH15M-26DEC191645-45"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.1724676687116564398703802985",
-        "market": "KXETH15M-26DEC172000-00"
+        "brier_value": "0.04095197826086956789316395130",
+        "market": "KXETH15M-26DEC191645-45"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.2987504666197802220798913425",
+        "market": "KXETH15M-26DEC191700-00"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.2767592718623102503035174679",
+        "market": "KXETH15M-26DEC191700-00"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.2717102979164835138356692990",
+        "market": "KXETH15M-26DEC191700-00"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.2577069862547119975592053737",
+        "market": "KXETH15M-26DEC191700-00"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.1073213753312153387660997056",
-        "market": "KXETH15M-26DEC172030-30"
+        "brier_value": "0.2750872656496093236468873266",
+        "market": "KXETH15M-26DEC191700-00"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.08631141463414633354370096915",
-        "market": "KXETH15M-26DEC172030-30"
+        "brier_value": "0.2922390439560439379603230108",
+        "market": "KXETH15M-26DEC191700-00"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.001686639346236559169328156647",
+        "market": "KXETH15M-26DEC191715-15"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.002359822051418372156904234329",
+        "market": "KXETH15M-26DEC191715-15"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.003196402924731182782133704538",
+        "market": "KXETH15M-26DEC191715-15"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.002280691121974988670847539565",
+        "market": "KXETH15M-26DEC191715-15"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.06436308481578715808842163037",
-        "market": "KXETH15M-26DEC172045-45"
+        "brier_value": "0.002320920104266721861127243537",
+        "market": "KXETH15M-26DEC191715-15"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.04807902439024390567854686166",
-        "market": "KXETH15M-26DEC172045-45"
+        "brier_value": "0.0008004301075268817788056043159",
+        "market": "KXETH15M-26DEC191715-15"
+    },
+    {
+        "estimation_method": "AbliterationT",
+        "brier_value": "0.004661703826086956131283385409",
+        "market": "KXETH15M-26DEC191730-30"
+    },
+    {
+        "estimation_method": "WateverThisIs",
+        "brier_value": "0.008793278118563497948509724060",
+        "market": "KXETH15M-26DEC191730-30"
+    },
+    {
+        "estimation_method": "AblT2",
+        "brier_value": "0.01121496930434782664496766629",
+        "market": "KXETH15M-26DEC191730-30"
+    },
+    {
+        "estimation_method": "Jump",
+        "brier_value": "0.01581235653041011515820640154",
+        "market": "KXETH15M-26DEC191730-30"
     },
     {
         "estimation_method": "Mix",
-        "brier_value": "0.1293252648049575980469687443",
-        "market": "KXETH15M-26DEC172100-00"
+        "brier_value": "0.009617253024323236963174980316",
+        "market": "KXETH15M-26DEC191730-30"
     },
     {
         "estimation_method": "Kalshi",
-        "brier_value": "0.1671235818181818245381223847",
-        "market": "KXETH15M-26DEC172100-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.03567644816661602293910087619",
-        "market": "KXETH15M-26DEC172115-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.05485147169811320846973957109",
-        "market": "KXETH15M-26DEC172115-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.004162578853358329277203182453",
-        "market": "KXETH15M-26DEC172130-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.008078509803921569201111992779",
-        "market": "KXETH15M-26DEC172130-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.007650314068202320288686361660",
-        "market": "KXETH15M-26DEC172145-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.01083021052631578913319149136",
-        "market": "KXETH15M-26DEC172145-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.07166828544223935042463182341",
-        "market": "KXETH15M-26DEC172200-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.04376660576923076965204762760",
-        "market": "KXETH15M-26DEC172200-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.2278723147060071131740995494",
-        "market": "KXETH15M-26DEC172215-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.2922168379629629599116332619",
-        "market": "KXETH15M-26DEC172215-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.1125417227469377585481689538",
-        "market": "KXETH15M-26DEC172230-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.08434741395348836616551877414",
-        "market": "KXETH15M-26DEC172230-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.06478815674801426933781191811",
-        "market": "KXETH15M-26DEC172245-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.02338095238095238299307660731",
-        "market": "KXETH15M-26DEC172245-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.04679587364201314149474414538",
-        "market": "KXETH15M-26DEC172300-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.02212488499999999957458030056",
-        "market": "KXETH15M-26DEC172300-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.0002286613128269140276706922081",
-        "market": "KXETH15M-26DEC180545-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.0002766623376623372454244051731",
-        "market": "KXETH15M-26DEC180545-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.0005382053628302341080241793832",
-        "market": "KXETH15M-26DEC180600-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.000009067796610169507633066255576",
-        "market": "KXETH15M-26DEC180600-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.1327591653898216586979747132",
-        "market": "KXETH15M-26DEC180615-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.04387857627118644074829778947",
-        "market": "KXETH15M-26DEC180615-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.2700634296919366691517818997",
-        "market": "KXETH15M-26DEC180630-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.2078551016949152636557729597",
-        "market": "KXETH15M-26DEC180630-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.2612359510773600115718668344",
-        "market": "KXETH15M-26DEC180645-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.1999525901639344156618739972",
-        "market": "KXETH15M-26DEC180645-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.04642784182707372890896381898",
-        "market": "KXETH15M-26DEC180700-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.05947308196721311944037113297",
-        "market": "KXETH15M-26DEC180700-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.246969074074940304570703142",
-        "market": "KXETH15M-26DEC180715-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.2862256833333333217697240043",
-        "market": "KXETH15M-26DEC180715-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.01503483455267787136643472072",
-        "market": "KXETH15M-26DEC180730-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.01949993333333333532597850243",
-        "market": "KXETH15M-26DEC180730-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.01506577691546677658036739864",
-        "market": "KXETH15M-26DEC180745-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.01735121311475409781533193339",
-        "market": "KXETH15M-26DEC180745-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.0001591004593188054990212053947",
-        "market": "KXETH15M-26DEC180800-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.00004568831168831169305248481157",
-        "market": "KXETH15M-26DEC180800-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.4277690453457597494255559188",
-        "market": "KXETH15M-26DEC180815-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.5604031558441558495309418888",
-        "market": "KXETH15M-26DEC180815-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.09377444212706530754590017005",
-        "market": "KXETH15M-26DEC180830-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.1056706666666666583285512121",
-        "market": "KXETH15M-26DEC180830-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.02437152729549274512532561844",
-        "market": "KXETH15M-26DEC180845-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.02971509580838323476151416048",
-        "market": "KXETH15M-26DEC180845-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.3121599308701071100928784094",
-        "market": "KXETH15M-26DEC180900-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.2699572452830188732386610844",
-        "market": "KXETH15M-26DEC180900-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.1139044765628399473691324450",
-        "market": "KXETH15M-26DEC180945-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.1108885057471264367264808797",
-        "market": "KXETH15M-26DEC180945-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.01054085333871173879184853434",
-        "market": "KXETH15M-26DEC181000-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.008078197802197803883701481232",
-        "market": "KXETH15M-26DEC181000-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.02676162112765728707873918153",
-        "market": "KXETH15M-26DEC181400-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.01915275280898876460981617311",
-        "market": "KXETH15M-26DEC181400-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.4776575988715329271055607196",
-        "market": "KXETH15M-26DEC181415-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.7643973733333333256428941224",
-        "market": "KXETH15M-26DEC181415-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.09975792010895353755903817569",
-        "market": "KXETH15M-26DEC181430-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.07688943076923076836449757426",
-        "market": "KXETH15M-26DEC181430-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.03144174732529411957454554699",
-        "market": "KXETH15M-26DEC181445-45"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.01825300000000000185714638123",
-        "market": "KXETH15M-26DEC181445-45"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.04888864194132418312044413917",
-        "market": "KXETH15M-26DEC181500-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.03818410743801652912801114082",
-        "market": "KXETH15M-26DEC181500-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.3197200476640566846983940204",
-        "market": "KXETH15M-26DEC181515-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.3502786422764227581691353735",
-        "market": "KXETH15M-26DEC181515-15"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.1083004753351608997884167485",
-        "market": "KXETH15M-26DEC181530-30"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.08533273743016759237734535022",
-        "market": "KXETH15M-26DEC181530-30"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.5802102524283987813637205260",
-        "market": "KXETH15M-26DEC181600-00"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.5707803571428571323447846780",
-        "market": "KXETH15M-26DEC181600-00"
-    },
-    {
-        "estimation_method": "Mix",
-        "brier_value": "0.05428915972374276374392699014",
-        "market": "KXETH15M-26DEC181615-15"
-    },
-    {
-        "estimation_method": "Kalshi",
-        "brier_value": "0.04041583431952662781587095556",
-        "market": "KXETH15M-26DEC181615-15"
+        "brier_value": "0.001994228260869565195070994513",
+        "market": "KXETH15M-26DEC191730-30"
     }
 ]

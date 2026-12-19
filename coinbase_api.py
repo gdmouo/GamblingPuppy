@@ -150,9 +150,6 @@ class CoinbaseAPI:
 
         ordered = sorted(candles.values(), key=lambda c: c[0])
 
-        #if len(ordered) < 30:
-        #    raise RuntimeError("Not enough historical candles")
-
         entries = []
         for candle in ordered:
             timestamp = candle[0]

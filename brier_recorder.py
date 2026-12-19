@@ -11,10 +11,40 @@ else:
 class BrierRecorder:
     def __init__(self, series, estimation_methods,dada):
         self.prediction_entries = {e: [] for e in estimation_methods}
+        self.brier_scores = {e: [] for e in estimation_methods}
+        self.last_ticker_updated = {e: None for e in estimation_methods}
+        self.last_score_updated = {e: 0 for e in estimation_methods}
         self.current_market = ""
+        
         self.dada = dada
         self.file = project_dir / f"files/brier_records/.{series}_briar_file.json"
-        self.last_pair = self.get_recent_saved_pair()
+        self.get_saved_brier_scores()
+
+    def get_saved_brier_scores(self):
+        if self.file.exists() and self.file.stat().st_size > 0:
+            with open(self.file, "r", encoding="utf-8") as file:
+                data = json.load(file)
+        else:
+            data = []  # Start with an empty list if missing or empty
+
+        for d in data:
+            estimation_method = d['estimation_method']
+            brier_value = float(d['brier_value'])
+            self.brier_scores[estimation_method].append(brier_value)
+
+    def get_brier_average(self, estimation_method):
+        if self.last_ticker_updated[estimation_method] is not None:
+            if self.last_ticker_updated[estimation_method] == self.current_market:
+                return self.last_score_updated[estimation_method]
+        else:
+            self.last_ticker_updated[estimation_method] = self.current_market
+
+        list = self.brier_scores[estimation_method]
+        total = sum(list)
+        count = len(list)
+        average = total/count
+        self.last_score_updated[estimation_method] = average
+        return average
 
     def append_to_list(self, predictions, market_ticker, estimation_methods):
         if self.current_market != "" and market_ticker != self.current_market:
@@ -51,18 +81,7 @@ class BrierRecorder:
             print(str(exc))
             return False
 
-        self.last_pair = results
-
         return True
-
-    def get_recent_saved_pair(self):
-        if self.file.exists() and self.file.stat().st_size > 0:
-            with open(self.file, "r", encoding="utf-8") as file:
-                data = json.load(file)
-        else:
-            return None
-
-        return data[-2:]
 
     def save_result(self, value, market_ticker, estimation_method):
         result = {

@@ -17,6 +17,7 @@ class MonitorUI:
         self._close_time = None
         self._yes_ask = None
         self._yes_bid = None
+        self._spot = None
         self.build_ui()
 
     def build_ui(self):
