@@ -2,19 +2,21 @@ import asyncio
 import threading
 import json
 import websockets
+import logging
+from config import (MARKET_DATA, MARKETS)
 
 COINBASE_WS_URL = "wss://ws-feed.exchange.coinbase.com"
 
 def get_coin_tag(ticker):
-    match ticker:
-        case "KXBTC15M":
-            return "BTC-USD"
-        case "KXETH15M":
-            return "ETH-USD"
-        case "KXSOL15M":
-            return "SOL-USD"
-        case "KXXRP15M":
-            return "XRP-USD"
+    if ticker not in MARKETS:
+        raise Exception("Invalid market")
+
+    data = MARKET_DATA.get(ticker, None)
+
+    if data is None:
+        raise Exception("Invalid market")
+
+    return f"{data['coinbase_tag']}-USD"
         
 class CoinbaseSocket:
     def __init__(self, series_ticker):
@@ -75,8 +77,10 @@ class CoinbaseSocket:
 
             except (websockets.ConnectionClosed, OSError, asyncio.TimeoutError) as e:
                 print(f"Connection dropped ({e}). Reconnecting in {backoff}s...")
+                logging.warning('%s metadata: %s', 'Idk', e)
             except Exception as e:
                 print(f"Unexpected error ({e}). Reconnecting in {backoff}s...")
+                logging.warning('%s metadata: %s', 'Idk', e)
 
             await asyncio.sleep(backoff)
             backoff = min(backoff * 2, max_backoff)  # Exponential backoff

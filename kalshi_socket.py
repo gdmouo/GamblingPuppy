@@ -3,24 +3,26 @@ import threading
 import base64
 import json
 import time
+import logging
 import websockets
 from cryptography.hazmat.primitives import serialization, hashes
 from cryptography.hazmat.primitives.asymmetric import padding
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+from config import (MARKET_DATA, MARKETS)
 
 WS_PROD_URL = "wss://external-api-ws.kalshi.com/trade-api/ws/v2"
 WS_DEMO_URL = "wss://external-api-ws.demo.kalshi.co/trade-api/ws/v2"
 
 def get_cf_index(ticker):
-    match ticker:
-        case "KXBTC15M":
-            return "BRTI"
-        case "KXETH15M":
-            return "ETHUSD_RTI"
-        case "KXSOL15M":
-            return "SOLUSD_RTI"
-        case "KXXRP15M":
-            return "XRPUSD_RTI"
+    if ticker not in MARKETS:
+        raise Exception("Invalid market")
+
+    data = MARKET_DATA.get(ticker, None)
+
+    if data is None:
+        raise Exception("Invalid market")
+
+    return f"{data['cf_tag']}"
 
 def sign_text(private_key, text: str) -> str:
     """Sign message with the key's algorithm: Ed25519, or RSA-PSS for RSA keys"""
@@ -52,7 +54,7 @@ def create_headers(key_id, private_key, method: str, path: str) -> dict:
     }
 
 class KalshiSocket:
-    def __init__(self, series_ticker, login_details):
+    def __init__(self, series_ticker, login_details, current_market_ticker):
         self.key_id = login_details['api_key']
         self.private_key_path = login_details['private_path']
         self.ws_url = WS_PROD_URL if login_details['env'] == "Production" else WS_DEMO_URL
@@ -60,6 +62,8 @@ class KalshiSocket:
         self.market_ticker = None
         self.series_ticker = series_ticker
         self.private_key = None
+        self.ws = None
+        self.current_market_ticker = current_market_ticker
 
         stream = threading.Thread(target=self.stream_market, daemon=True)
         stream.start()
@@ -69,17 +73,19 @@ class KalshiSocket:
             asyncio.run(self.connect())
         except Exception as exc:
             print(str(exc))
- 
-    async def subscribe_to_ticker(self, websocket):
-        subscription = {
-            "id": 1,
-            "cmd": "subscribe",
-            "params": {
-                "channels": ["ticker"]
-            }
-        }
-        await websocket.send(json.dumps(subscription))
 
+    def add_market(self, ticker):
+        try:
+            asyncio.run(self.add_market_subscription(self.ws,ticker))
+        except Exception as exc:
+            print(str(exc))
+
+    def delete_market(self, ticker):
+        try:
+            asyncio.run(self.delete_market_subscription(self.ws,ticker))
+        except Exception as exc:
+            print(str(exc))
+ 
     async def subscribe_to_benchmarks(self, websocket, index_ids):
         subscription = {
             "id": 1,
@@ -87,6 +93,44 @@ class KalshiSocket:
             "params": {
                 "channels": ["cfbenchmarks_value"],
                 "index_ids": index_ids
+            }
+        }
+        await websocket.send(json.dumps(subscription))
+
+    async def subscribe_to_tickers(self, websocket, market_ticker):
+        subscription = {
+            "id": 2,
+            "cmd": "subscribe",
+            "params": {
+                "channels": ["ticker"],
+                "market_tickers": [market_ticker]
+            }
+        }
+        await websocket.send(json.dumps(subscription))
+
+    async def add_market_subscription(self, websocket, market_ticker):
+        if market_ticker == self.current_market_ticker:
+            return
+        self.current_market_ticker = market_ticker
+        subscription = {
+            "id": 3,
+            "cmd": "update_subscription",
+            "params": {
+                "sid": 2,
+                "action": "add_markets",
+                "market_tickers": [market_ticker]
+            }
+        }
+        await websocket.send(json.dumps(subscription))
+
+    async def delete_market_subscription(self, websocket, market_ticker):
+        subscription = {
+            "id": 4,
+            "cmd": "update_subscription",
+            "params": {
+                "sid": 2,
+                "action": "delete_markets",
+                "market_tickers": [market_ticker]
             }
         }
         await websocket.send(json.dumps(subscription))
@@ -130,24 +174,28 @@ class KalshiSocket:
                 private_key = self.private_key
                 ws_headers = create_headers(key_id, private_key, "GET", "/trade-api/ws/v2")
                 indices = [get_cf_index(self.series_ticker)]
-                # ping_timeout=20 ensures dead/silent connections are detected and closed
+
                 async with websockets.connect(
                     ws_url, 
                     additional_headers=ws_headers,
                     ping_interval=20,
                     ping_timeout=20
                 ) as ws:
+                    self.ws = ws
                     print("Connected to Kalshi WebSocket")
-                    backoff = 1  # Reset backoff once connected
+                    backoff = 1
 
                     await self.subscribe_to_benchmarks(ws, indices)
-                    # Listen for incoming messages
+                    await self.subscribe_to_tickers(ws, self.current_market_ticker)
+
                     async for message in ws:
                         await self.process_message(message)
 
             except (websockets.ConnectionClosed, OSError, asyncio.TimeoutError) as e:
+                logging.warning('%s metadata: %s', 'Idk', e)
                 print(f"Connection dropped ({e}). Reconnecting in {backoff}s...")
             except Exception as e:
+                logging.warning('%s metadata: %s', 'Idk', e)
                 print(f"Unexpected error ({e}). Reconnecting in {backoff}s...")
 
             await asyncio.sleep(backoff)

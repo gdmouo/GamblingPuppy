@@ -1,10 +1,17 @@
 import threading
 from tkinter import messagebox
 import logging
+import time
+from datetime import datetime, timezone
 from feed_ui import (MonitorUI)
 from coinbase_socket import (CoinbaseSocket)
 from kalshi_socket import (KalshiSocket)
-from kraken_socket import (KrakenSocket)
+
+CBS_INTERVAL = 0.1
+KS_INTERVAL = 0.1
+API_INTERVAL = 2
+UI_INTERVAL = 0.2
+WIN_RATE_INTERVAL = 10
 
 class Feed:
     def __init__(self, root, panel, series_ticker, login_details, dada):
@@ -13,8 +20,16 @@ class Feed:
         self.root = root
         self.ui = MonitorUI(root,panel,series_ticker,self)
 
-        self.kalshi_socket = KalshiSocket(series_ticker,login_details)
-        #self.kraken_socket = KrakenSocket(series_ticker)
+        self.dada = dada
+        self.kalshi_api = dada.dada.kalshi_api
+        self.portfolio = None
+
+        markets = self.kalshi_api.markets(self.series_ticker)['markets']
+        market_data = markets[0]
+        market_ticker = market_data['ticker']
+        self.current_market_ticker = market_ticker
+
+        self.kalshi_socket = KalshiSocket(series_ticker,login_details,self.current_market_ticker)
         self.coinbase_socket = CoinbaseSocket(series_ticker)
         self.refresh_cbs_data_thread = threading.Event()
         self.refresh_cbs_data_running = False
@@ -30,14 +45,24 @@ class Feed:
         self.refresh_ui_thread = threading.Event()
         self.refresh_ui_running = False
 
+        self.refresh_win_rate_thread = threading.Event()
+        self.refresh_win_rate_running = False
+
         self.current_spot_str = None
         self.avg_60s_data_str = None
         self.yes_bid_dollars_str = None
         self.yes_ask_dollars_str = None
-        self.current_market_ticker = None
         self.benchmark_60s_str = None
         self.minutes_remaining_dec = None
         self.benchmark_data = None
+        self.win_awaiting_update = True
+
+        self.win_rate = None
+   
+        self._cbs_lock = threading.Lock()
+        self._kbs_lock = threading.Lock()
+        self._api_lock = threading.Lock()
+        self._ui_lock = threading.Lock()
 
         self.yes_estimate_float = None
 
@@ -45,14 +70,27 @@ class Feed:
         self.strike_str = None
         self.market_obi_str = None
 
-        self.dada = dada
-        self.kalshi_api = dada.dada.kalshi_api
-        self.portfolio = None
+        self.current_market = None
 
         self.start_refresh_cbs_data()
         self.start_refresh_ks_data()
         self.start_refresh_api_data()
         self.start_refresh_ui()
+        self.start_refresh_win_rate()
+
+    def start_refresh_cbs_data(self, interval=CBS_INTERVAL):
+        self.refresh_cbs_data_running = True
+
+        def worker():
+            try:
+                self.refresh_cbs_data_loop(interval)
+            except Exception as exc:
+                logging.warning('%s metadata: %s', 'Idk', exc)        
+            finally:
+                self.refresh_cbs_data_thread.set()
+                self.refresh_cbs_data_running = False
+
+        threading.Thread(target=worker, daemon=True).start()
 
     def refresh_cbs_data_loop(self, interval):
         try:
@@ -68,29 +106,29 @@ class Feed:
             continue
 
     def refresh_cbs_data(self):
-      #  if not self.coinbase_socket:
-        #    return
-        data = self.coinbase_socket.market_ticker
-       # data = self.kraken_socket.market_ticker
-       # if not data:
-       #     return
+        with self._cbs_lock:
+            if not self.coinbase_socket:
+                return
+            data = self.coinbase_socket.market_ticker
+            if not data:
+                return
 
-        spot = data['price']
+            spot = data['price']
 
-        if spot:
-            self.current_spot_str = spot
-   
-    def start_refresh_cbs_data(self, interval=0.1):
-        self.refresh_cbs_data_running = True
+            if spot:
+                self.current_spot_str = spot
+
+    def start_refresh_ks_data(self, interval=KS_INTERVAL):
+        self.refresh_socket_data_running = True
 
         def worker():
             try:
-                self.refresh_cbs_data_loop(interval)
-            except Exception as exc:
+                self.refresh_ks_data_loop(interval)
+            except Exception as exc: 
                 logging.warning('%s metadata: %s', 'Idk', exc)        
             finally:
-                self.refresh_cbs_data_thread.set()
-                self.refresh_cbs_data_running = False
+                self.refresh_ks_data_thread.set()
+                self.refresh_ks_data_running = False
 
         threading.Thread(target=worker, daemon=True).start()
 
@@ -109,44 +147,60 @@ class Feed:
             continue
     
     def refresh_ks_data(self):
-        if not self.kalshi_socket:
-            return
-        data = self.kalshi_socket.crypto_benchmark
-        if not data:
-            return
+        with self._kbs_lock:
+            if not self.kalshi_socket:
+                return
+            data = self.kalshi_socket.crypto_benchmark
+            if not data:
+                return
 
-        self.benchmark_data = data
+            self.benchmark_data = data
 
-        try:
-            avg_60s_data = data["avg_60s_data"]['value']
+            try:
+                avg_60s_data = data["avg_60s_data"]['value']
 
-            if avg_60s_data:
-                self.avg_60s_data_str = avg_60s_data
-        except Exception as exc: 
-            self.avg_60s_data_str = None
-            logging.warning('%s metadata: %s', 'Idk', exc)
+                if avg_60s_data:
+                    self.avg_60s_data_str = avg_60s_data
+            except Exception as exc: 
+                self.avg_60s_data_str = None
+                logging.warning('%s metadata: %s', 'Idk', exc)
 
-        try:
-            last_60s_windowed_average_15min = data["last_60s_windowed_average_15min"]['value']
+            try:
+                last_60s_windowed_average_15min = data["last_60s_windowed_average_15min"]['value']
 
-            if last_60s_windowed_average_15min:
-                self.benchmark_60s_str = last_60s_windowed_average_15min
-        except Exception as exc:
-            self.benchmark_60s_str = None
+                if last_60s_windowed_average_15min:
+                    self.benchmark_60s_str = last_60s_windowed_average_15min
+            except Exception as exc:
+                self.benchmark_60s_str = None
 
-        data = self.kalshi_socket.market_ticker
+            data = self.kalshi_socket.market_ticker
 
-    def start_refresh_ks_data(self, interval=0.1):
-        self.refresh_socket_data_running = True
+            if data is not None:
+                try:
+                    if self.current_market_ticker != data["market_ticker"]:
+                        print(self.current_market_ticker)
+                        print(data["market_ticker"])
+                        raise Exception("Market error")
+                    yes_ask_dollars = data.get("yes_ask_dollars", None)
+                    self.yes_ask_dollars_str = yes_ask_dollars
+                    yes_bid_dollars = data.get("yes_bid_dollars", None)
+                    self.yes_bid_dollars_str = yes_bid_dollars
+                except Exception as exc:
+                    self.yes_ask_dollars_str = None
+                    self.yes_bid_dollars_str = None
+                    print(str(exc))
+
+    def start_refresh_api_data(self, interval=API_INTERVAL):
+        self.refresh_api_data_running = True
 
         def worker():
             try:
-                self.refresh_ks_data_loop(interval)
-            except Exception as exc: 
-                logging.warning('%s metadata: %s', 'Idk', exc)        
+                self.refresh_api_data_loop(interval)
+            except Exception as exc:
+                messagebox.showinfo('Error:', str(exc))          
             finally:
-                self.refresh_ks_data_thread.set()
-                self.refresh_ks_data_running = False
+                self.refresh_api_data_thread.set()
+                self.refresh_api_data_running = False
 
         threading.Thread(target=worker, daemon=True).start()
 
@@ -166,121 +220,248 @@ class Feed:
             continue
         
     def refresh_api_data(self, kalshi_api):
-        if not kalshi_api:
-            return
+        with self._api_lock:
+            if not kalshi_api:
+                print("No kalshi api")
+                return
 
-        try:
-            markets = kalshi_api.markets(self.series_ticker)['markets']
-            market_data = markets[0]
-            market_ticker = market_data['ticker']
-            self.current_market_ticker = market_ticker
-        except Exception as exc:
-            print(str(exc))
-            self.current_market_ticker = None
-
-        if market_data:
+            estimator = self.dada.gambling_puppy.estimator
             try:
-                strike_str = market_data.get("floor_strike", None)
-                self.strike_str = strike_str
-            except Exception as exc:
-                print(str(exc))
-            try:
-                close_time_str = market_data.get("close_time", None)
-                self.close_time_str = close_time_str
-            except Exception as exc:
-                print(str(exc))
-            try:
-                yes_ask_dollars = market_data.get("yes_ask_dollars", None)
-                self.yes_ask_dollars_str = yes_ask_dollars
-                yes_bid_dollars = market_data.get("yes_bid_dollars", None)
-                self.yes_bid_dollars_str = yes_bid_dollars
-            except Exception as exc:
-                print(str(exc))
-        
-    def start_refresh_api_data(self, interval=2):
-        self.refresh_api_data_running = True
-
-        def worker():
-            try:
-                self.refresh_api_data_loop(interval)
-            except Exception as exc:
-                messagebox.showinfo('Error:', str(exc))          
-            finally:
-                self.refresh_api_data_thread.set()
-                self.refresh_api_data_running = False
-
-        threading.Thread(target=worker, daemon=True).start()
-
-    def refresh_ui_loop(self, interval):
-            try:
-                self.refresh_ui()
+                estimator.refresh_volatility()
+                estimator.refresh_drift(self.minutes_remaining_dec,self.strike_str,self.current_spot_str)
             except Exception as exc:
                 logging.warning('%s metadata: %s', 'Idk', exc)
             
-            while not self.refresh_ui_thread.wait(interval):
+            if self.current_market is None:
                 try:
-                    self.root.after(
-                        0,
-                        lambda: self.refresh_ui()
+                    markets = kalshi_api.markets(self.series_ticker)['markets']
+                    market_data = markets[0]
+                    market_ticker = market_data['ticker']
+                    close_time_str = market_data.get("close_time", None)
+                    close_time = datetime.fromisoformat(
+                        close_time_str.replace('Z', '+00:00')
                     )
+
+                    strike_str = market_data.get("floor_strike", None)
+
+                    if market_ticker is None or close_time_str is None or strike_str is None:
+                        raise Exception("Market data incomplete.")
+
+                    t = threading.Thread(target=self.kalshi_socket.add_market,
+                        args=(market_ticker,),
+                        daemon=True,
+                    )
+                    t.start()
+
+                    self.current_market_ticker = market_ticker
+                    self.close_time_str = close_time_str
+                    self.strike_str = strike_str
+                    self.current_market = {"ticker": market_ticker, "close_time": close_time, "strike": strike_str}
+                    self.win_awaiting_update = True
                 except Exception as exc:
-                    logging.warning('%s metadata: %s', 'Idk', exc)
-                    continue
+                    self.current_market_ticker = None
+                    self.close_time_str = None
+                    self.strike_str = None
+                    print(str(exc))
+            else:
+                close_time = self.current_market["close_time"]
+                current_time = datetime.now(timezone.utc)
+                minutes_remaining = max(
+                    0, (close_time - current_time).total_seconds() / 60
+                )
+                self.minutes_remaining_dec = minutes_remaining
+                if minutes_remaining <= 0:
+                    t = threading.Thread(target=self.kalshi_socket.delete_market,
+                        args=(self.current_market["ticker"],),
+                        daemon=True,
+                    )
+                    t.start()
+                    self.current_market = None
+
+    def refresh_ui_loop(self, interval):
+        try:
+            self.refresh_ui()
+        except Exception as exc:
+            logging.warning('%s metadata: %s', 'Idk', exc)
+        
+        while not self.refresh_ui_thread.wait(interval):
+            try:
+                self.root.after(
+                    0,
+                    lambda: self.refresh_ui()
+                )
+            except Exception as exc:
+                logging.warning('%s metadata: %s', 'Idk', exc)
                 continue
+            continue
     
     def refresh_ui(self):
-        if self.ui._spot != self.current_spot_str:
-            self.ui._spot = self.current_spot_str
-            self.ui.current_value.config(text=f'{self.current_spot_str}')
-            
-        if self.ui._avg_60s_data != self.avg_60s_data_str:
-            self.ui._avg_60s_data = self.avg_60s_data_str
-            self.ui.current_avg_60s.config(text=f'{self.avg_60s_data_str}')
+        with self._ui_lock:
+            if self.ui._spot != self.current_spot_str:
+                self.ui._spot = self.current_spot_str
+                self.ui.current_value.config(text=f'{self.current_spot_str}')
+                
+            if self.ui._avg_60s_data != self.avg_60s_data_str:
+                self.ui._avg_60s_data = self.avg_60s_data_str
+                self.ui.current_avg_60s.config(text=f'{self.avg_60s_data_str}')
 
-        if self.ui._last_60s_windowed_average_15min != self.benchmark_60s_str:
-            self.ui._last_60s_windowed_average_15min = self.benchmark_60s_str
-            self.ui.benchmark_60s.config(text=f'{self.benchmark_60s_str}')
+            if self.ui._last_60s_windowed_average_15min != self.benchmark_60s_str:
+                self.ui._last_60s_windowed_average_15min = self.benchmark_60s_str
+                self.ui.benchmark_60s.config(text=f'{self.benchmark_60s_str}')
 
-        if self.ui._market_ticker != self.current_market_ticker:
-            self.ui._market_ticker = self.current_market_ticker
-            self.ui.market_ticker.config(text=f'{self.current_market_ticker}')
+            if self.ui._market_ticker != self.current_market_ticker:
+                self.ui._market_ticker = self.current_market_ticker
+                self.ui.market_ticker.config(text=f'{self.current_market_ticker}')
 
-        if self.ui._strike != self.strike_str:
-            self.ui._strike = self.strike_str
-            self.ui.strike.config(text=f'{self.strike_str}')
+            if self.ui._strike != self.strike_str:
+                self.ui._strike = self.strike_str
+                self.ui.strike.config(text=f'{self.strike_str}')
 
-        if self.ui._close_time != self.close_time_str:
-            self.ui._close_time = self.close_time_str
-            self.ui.close_time.config(text=f'{self.close_time_str}')
+            if self.ui._close_time != self.close_time_str:
+                self.ui._close_time = self.close_time_str
+                self.ui.close_time.config(text=f'{self.close_time_str}')
 
-        if self.ui._yes_ask != self.yes_ask_dollars_str:
-            self.ui._yes_ask = self.yes_ask_dollars_str
-            self.ui.yes_ask_dollars.config(text=f'{self.yes_ask_dollars_str}')
+            if self.ui._yes_ask != self.yes_ask_dollars_str:
+                self.ui._yes_ask = self.yes_ask_dollars_str
+                self.ui.yes_ask_dollars.config(text=f'{self.yes_ask_dollars_str}')
 
-        if self.ui._yes_bid != self.yes_bid_dollars_str:
-            self.ui._yes_bid = self.yes_bid_dollars_str
-            self.ui.yes_bid_dollars.config(text=f'{self.yes_bid_dollars_str}')
+            if self.ui._yes_bid != self.yes_bid_dollars_str:
+                self.ui._yes_bid = self.yes_bid_dollars_str
+                self.ui.yes_bid_dollars.config(text=f'{self.yes_bid_dollars_str}')
 
-        if self.dada.gambling_puppy.ui._vol_1m != self.dada.gambling_puppy.vol_1m:
-            self.dada.gambling_puppy.ui._vol_1m = self.dada.gambling_puppy.vol_1m
-            self.dada.gambling_puppy.ui.vol_1m.config(text=f'{self.dada.gambling_puppy.vol_1m}')
+            if self.dada.gambling_puppy.ui._yes_chance != self.dada.gambling_puppy.yes_estimate:
+                self.dada.gambling_puppy.ui._yes_chance = self.dada.gambling_puppy.yes_estimate
+                self.dada.gambling_puppy.ui.yes_chance.config(text=f'{self.dada.gambling_puppy.yes_estimate}')
 
-        if self.dada.gambling_puppy.ui._yes_chance != self.dada.gambling_puppy.yes_estimate:
-            self.dada.gambling_puppy.ui._yes_chance = self.dada.gambling_puppy.yes_estimate
-            self.dada.gambling_puppy.ui.yes_chance.config(text=f'{self.dada.gambling_puppy.yes_estimate}')
+            if self.dada.gambling_puppy.last_order is not None:
+                last_order = self.dada.gambling_puppy.last_order
+                side = last_order["side"]
+                if self.dada.gambling_puppy.ui._side != side:
+                    self.dada.gambling_puppy.ui._side = side
+                    self.dada.gambling_puppy.ui.side.config(text=f'{side}')
+                limit = last_order["limit"]
+                if self.dada.gambling_puppy.ui._limit != limit:
+                    self.dada.gambling_puppy.ui._limit = limit
+                    self.dada.gambling_puppy.ui.limit.config(text=f'{limit}')
+                count = last_order["count"]
+                if self.dada.gambling_puppy.ui._count != count:
+                    self.dada.gambling_puppy.ui._count = count
+                    self.dada.gambling_puppy.ui.count.config(text=f'{count}')
+            else:
+                if self.dada.gambling_puppy.ui._side != None:
+                    self.dada.gambling_puppy.ui._side = None
+                    self.dada.gambling_puppy.ui.side.config(text=f'{None}')
+                if self.dada.gambling_puppy.ui._limit != None:
+                    self.dada.gambling_puppy.ui._limit = None
+                    self.dada.gambling_puppy.ui.limit.config(text=f'{None}')
+                if self.dada.gambling_puppy.ui._count != None:
+                    self.dada.gambling_puppy.ui._count = None
+                    self.dada.gambling_puppy.ui.count.config(text=f'{None}')
 
-        
- 
-    def start_refresh_ui(self, interval=0.2):
+            if self.dada.gambling_puppy.ui._vol_1m != self.dada.gambling_puppy.estimator.vol_1m:
+                self.dada.gambling_puppy.ui._vol_1m = self.dada.gambling_puppy.estimator.vol_1m
+                self.dada.gambling_puppy.ui.vol_1m.config(text=f'{self.dada.gambling_puppy.estimator.vol_1m}')
+
+            if self.dada.gambling_puppy.ui._drift != self.dada.gambling_puppy.estimator.drift:
+                self.dada.gambling_puppy.ui._drift = self.dada.gambling_puppy.estimator.drift
+                self.dada.gambling_puppy.ui.drift.config(text=f'{self.dada.gambling_puppy.estimator.drift}')
+
+            if self.dada.gambling_puppy.ui._win_rate != self.win_rate:
+                self.dada.gambling_puppy.ui._win_rate = self.win_rate
+                self.dada.gambling_puppy.ui.win_rate.config(text=f'{self.win_rate}')
+
+    def start_refresh_ui(self, interval=UI_INTERVAL):
         self.refresh_ui_running = True
 
         def worker():
             try:
                 self.refresh_ui_loop(interval)
             except Exception as exc: 
-                logging.warning('%s metadata: %s', 'Idk', exc)        
+                logging.warning('%s metadata: %s', 'Idk', exc)     
             finally:
                 self.refresh_ui_thread.set()
                 self.refresh_ui_running = False
 
         threading.Thread(target=worker, daemon=True).start()
+
+    def refresh_win_rate(self):
+        if self.win_awaiting_update == False:
+            return
+        
+        self.win_awaiting_update = False
+        
+        try:
+            orders = self.dada.gambling_puppy.machine_memory.get_file_data(True)
+        except Exception as exc:
+            logging.warning('%s metadata: %s', 'Idk', exc)  
+
+        if len(orders) <= 1:
+            self._win_rate_refreshed_at = time.monotonic()
+            return
+
+        order_count = 0
+        win_count = 0
+
+        print("JF")
+
+        for order in orders:
+            try:
+                outcome = order.get("outcome",None)
+                if outcome is None:
+                    result = self.dada.kalshi_api.market(order['market_ticker']).get("result")
+                    if (result == "yes" or result == "no"):
+                        order_count += 1
+                        order.update({"outcome": str(result)})
+                        if order['side'] == result:
+                            win_count += 1
+                        self.dada.gambling_puppy.machine_memory.save_to_file(orders)
+                    else:
+                        if order['market_ticker'] != self.current_market_ticker:
+                            self.win_awaiting_update = True
+                            print("Jcd")
+                else:
+                    order_count += 1
+                    if order['side'] == outcome:
+                        win_count += 1
+            except Exception as exc:
+                logging.warning('%s metadata: %s', 'Idk', exc)  
+                return
+            
+            #result = self.dada.kalshi_api.market(order['market_ticker']).get("result")
+            #if (result == "yes" or result == "no"):
+             #   order_count += 1
+            #    if order['side'] == result:
+             #       win_count += 1
+
+        win_rate = win_count/order_count
+        self.win_rate = win_rate
+
+    def start_refresh_win_rate(self, interval=WIN_RATE_INTERVAL):
+        self.refresh_win_rate_running = True
+
+        def worker():
+            try:
+                self.refresh_win_rate_loop(interval)
+            except Exception as exc: 
+                logging.warning('%s metadata: %s', 'Idk', exc)     
+            finally:
+                self.refresh_win_rate_thread.set()
+                self.refresh_win_rate_running = False
+
+        threading.Thread(target=worker, daemon=True).start()
+
+    def refresh_win_rate_loop(self, interval):
+        try:
+            self.refresh_win_rate()
+        except Exception as exc:
+            logging.warning('%s metadata: %s', 'Idk', exc)
+
+        while not self.refresh_win_rate_thread.wait(interval):
+            try:
+                self.refresh_win_rate()
+            except Exception as exc:
+                logging.warning('%s metadata: %s', 'Idk', exc)
+                continue
+            continue
+
+

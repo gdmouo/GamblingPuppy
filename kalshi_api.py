@@ -7,7 +7,6 @@ from uuid import uuid4
 from urllib.parse import urlparse, urlencode
 from decimal import Decimal, ROUND_UP
 import datetime as dt
-from statistics import mean
 
 DEMO_URL = 'https://external-api.demo.kalshi.co/trade-api/v2'
 PRODUCTION_URL = 'https://external-api.kalshi.com/trade-api/v2'

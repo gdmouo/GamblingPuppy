@@ -4,10 +4,12 @@ import tkinter as tk
 import datetime as dt
 import tkinter as tk
 import logging
+from logging.handlers import RotatingFileHandler
 from app_ui import (AppUI)
 from machine import (Machine)
 from memory import (Memory)
 from kalshi_api import (KalshiAPI)
+from config import (MARKETS, ESTIMATION_METHODS)
 
 FILE = ".settings.json"
 REFRESH_BALANCE_INTERVAL = 5
@@ -20,7 +22,7 @@ class App:
         self.machines = {}
         self.login_details = None
         self.machine_settings = None
-        self.market_settings = {market: {} for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']}
+        self.market_settings = {market: {} for market in MARKETS}
         self.memory = Memory(FILE)
         self.kalshi_api = None
         self.balance = 0
@@ -29,6 +31,15 @@ class App:
         self.portfolio = None
         self.machines_running = False
         self.extensions = None
+        self.schedule = None
+
+        try:
+            self.memory.file.parent.mkdir(parents=True, exist_ok=True)
+            logging.basicConfig(handlers=[RotatingFileHandler(
+                self.memory.file.with_name('monitor.log'), maxBytes=500000, backupCount=2)],
+                format='%(asctime)s %(levelname)s %(message)s', level=logging.WARNING)
+        except OSError:
+            logging.basicConfig(level=logging.WARNING)
 
         self.load_memory()
 
@@ -79,73 +90,34 @@ class App:
                 0, minimum_price
             )
 
-            btc_edge_minimum=machine_settings.get("KXBTC15M_edge_minimum", "")
-            ui.btc_edge_min_entry.delete(0, tk.END)
-            ui.btc_edge_min_entry.insert(
-                0, btc_edge_minimum
-            )
+            for market in MARKETS:
+                self.market_settings[market] = data[f"{market}_settings"]
 
-            eth_edge_minimum=machine_settings.get("KXETH15M_edge_minimum", "")
-            ui.eth_edge_min_entry.delete(0, tk.END)
-            ui.eth_edge_min_entry.insert(
-                0, eth_edge_minimum
-            )
+            for m in MARKETS:
+                e = machine_settings.get(f"{m}_edge_minimum", "")
+                ui.machine_edge_min[m].delete(0, tk.END)
+                ui.machine_edge_min[m].insert(
+                    0, e
+                )
+                e = machine_settings.get(f"{m}_edge_maximum", "")
+                ui.machine_edge_max[m].delete(0, tk.END)
+                ui.machine_edge_max[m].insert(
+                    0, e
+                )
+                e = machine_settings.get(f"{m}_market_cap", "")
+                ui.machine_market_cap[m].delete(0, tk.END)
+                ui.machine_market_cap[m].insert(
+                    0, e
+                )
+                e = machine_settings.get(f"{m}_estimation_method","")
+                if e in [ESTIMATION_METHODS]:
+                    ui.machine_estimation_method[m].set(e)
 
-            sol_edge_minimum=machine_settings.get("KXSOL15M_edge_minimum", "")
-            ui.sol_edge_min_entry.delete(0, tk.END)
-            ui.sol_edge_min_entry.insert(
-                0, sol_edge_minimum
-            )
-
-            xrp_edge_minimum=machine_settings.get("KXXRP15M_edge_minimum", "")
-            ui.xrp_edge_min_entry.delete(0, tk.END)
-            ui.xrp_edge_min_entry.insert(
-                0, xrp_edge_minimum
-            )
-
-            btc_market_cap=machine_settings.get("KXBTC15M_market_cap", "")
-            ui.btc_market_cap.delete(0, tk.END)
-            ui.btc_market_cap.insert(
-                0, btc_market_cap
-            )
-
-            eth_market_cap=machine_settings.get("KXETH15M_market_cap", "")
-            ui.eth_market_cap.delete(0, tk.END)
-            ui.eth_market_cap.insert(
-                0, eth_market_cap
-            )
-
-            sol_market_cap=machine_settings.get("KXSOL15M_market_cap", "")
-            ui.sol_market_cap.delete(0, tk.END)
-            ui.sol_market_cap.insert(
-                0, sol_market_cap
-            )
-
-            xrp_market_cap=machine_settings.get("KXXRP15M_market_cap", "")
-            ui.xrp_market_cap.delete(0, tk.END)
-            ui.xrp_market_cap.insert(
-                0, xrp_market_cap
-            )
+                ui.machine_enabled[m].set(self.market_settings[m].get("market_enabled", False))
 
             kelly_fraction = machine_settings.get("kelly_fraction","")
             if kelly_fraction in ("QUARTER_KELLY","HALF_KELLY","FULL_KELLY"):
                 ui.kelly_fraction.set(kelly_fraction)
-
-            btc_estimation_method = machine_settings.get("KXBTC15M_estimation_method","")
-            if btc_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
-                ui.btc_estimation_method.set(btc_estimation_method)
-
-            eth_estimation_method = machine_settings.get("KXETH15M_estimation_method","")
-            if eth_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
-                ui.eth_estimation_method.set(eth_estimation_method)
-
-            sol_estimation_method = machine_settings.get("KXSOL15M_estimation_method","")
-            if sol_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
-                ui.sol_estimation_method.set(sol_estimation_method)
-
-            xrp_estimation_method = machine_settings.get("KXXRP15M_estimation_method","")
-            if xrp_estimation_method in ('Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix'):
-                ui.xrp_estimation_method.set(xrp_estimation_method)
                 
             if env in ("Demo","Production"):
                 ui.environment.set(env)
@@ -179,14 +151,27 @@ class App:
             extension_i=extensions.get("extension_i", False)
             ui.extension_i_bool.set(extension_i)
 
-            for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
-                self.market_settings[market] = data[f"{market}_settings"]
+            schedule = data["schedule"]
+            self.schedule = schedule
 
-            ui.enable_m_a.set(self.market_settings["KXBTC15M"].get("market_enabled", False))
-            ui.enable_m_b.set(self.market_settings["KXETH15M"].get("market_enabled", False))
-            ui.enable_m_c.set(self.market_settings["KXSOL15M"].get("market_enabled", False))
-            ui.enable_m_d.set(self.market_settings["KXXRP15M"].get("market_enabled", False))
+            regime_a=schedule.get("regime_a", False)
+            ui.regime_a_bool.set(regime_a)
 
+            regime_b=schedule.get("regime_b", False)
+            ui.regime_b_bool.set(regime_b)
+
+
+            regime_c=schedule.get("regime_c", False)
+            ui.regime_c_bool.set(regime_c)
+
+
+            regime_d=schedule.get("regime_d", False)
+            ui.regime_d_bool.set(regime_d)
+
+
+            regime_e=schedule.get("regime_e", False)
+            ui.regime_e_bool.set(regime_e)
+            
         except Exception as exc:
             print(str(exc))
 
@@ -207,24 +192,18 @@ class App:
                 "minimum_price": str(ui.minimum_price.get().strip()),
                 "wait_time": str(ui.market_wait_time.get()),
                 "kelly_fraction": ui.kelly_fraction.get(),
-                "KXBTC15M_edge_minimum": str(ui.btc_edge_min_entry.get()),
-                "KXETH15M_edge_minimum": str(ui.eth_edge_min_entry.get()),
-                "KXSOL15M_edge_minimum": str(ui.sol_edge_min_entry.get()),
-                "KXXRP15M_edge_minimum": str(ui.xrp_edge_min_entry.get()),
                 "time_in_force": ui.time_in_force.get(),
-               # "estimation_method": ui.estimation_method.get(),
-                #"market_cap": str(ui.market_cap.get().strip()),
-                "KXBTC15M_market_cap": str(ui.btc_market_cap.get().strip()),
-                "KXETH15M_market_cap": str(ui.eth_market_cap.get().strip()),
-                "KXSOL15M_market_cap": str(ui.sol_market_cap.get().strip()),
-                "KXXRP15M_market_cap": str(ui.xrp_market_cap.get().strip()),
-                "KXBTC15M_estimation_method": ui.btc_estimation_method.get(),
-                "KXETH15M_estimation_method": ui.eth_estimation_method.get(),
-                "KXSOL15M_estimation_method": ui.sol_estimation_method.get(),
-                "KXXRP15M_estimation_method": ui.xrp_estimation_method.get(),
             }
+            for m in MARKETS:
+                machine_settings.update({
+                    f"{m}_edge_minimum": str(ui.machine_edge_min[m].get()),
+                    f"{m}_edge_maximum": str(ui.machine_edge_max[m].get()),
+                    f"{m}_market_cap": str(ui.machine_market_cap[m].get().strip()),
+                    f"{m}_estimation_method": ui.machine_estimation_method[m].get(),
+                })
             self.machine_settings = machine_settings
             data["machine_settings"] = self.machine_settings
+
             extensions = {
                 "extension_a": ui.extension_a_bool.get(),
                 "extension_b": ui.extension_b_bool.get(),
@@ -238,24 +217,24 @@ class App:
             }
             self.extensions = extensions
             data["extensions"] = self.extensions
-            btc_settings = {
-                "market_enabled": ui.enable_m_a.get()
-            }
-            eth_settings = {
-                "market_enabled": ui.enable_m_b.get()
-            }
-            sol_settings = {
-                "market_enabled": ui.enable_m_c.get()
-            }
-            xrp_settings = {
-               "market_enabled": ui.enable_m_d.get()
-            }
-            self.market_settings["KXBTC15M"] = btc_settings
-            self.market_settings["KXETH15M"] = eth_settings
-            self.market_settings["KXSOL15M"] = sol_settings
-            self.market_settings["KXXRP15M"] = xrp_settings
 
-            for market in ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M']:
+            schedule = {
+                "regime_a": ui.regime_a_bool.get(),
+                "regime_b": ui.regime_b_bool.get(),
+                "regime_c": ui.regime_c_bool.get(),
+                "regime_d": ui.regime_d_bool.get(),
+                "regime_e": ui.regime_e_bool.get(),
+            }
+            self.schedule = schedule
+            data["schedule"] = self.schedule
+
+            for m in MARKETS:
+                s = {
+                    "market_enabled": ui.machine_enabled[m].get()
+                }
+                self.market_settings[m] = s
+
+            for market in MARKETS:
                 data[f"{market}_settings"] = self.market_settings[market]
 
             self.memory.save_to_file(data)
@@ -275,10 +254,10 @@ class App:
 
     def init_machines(self):
         ui = self.ui
-        self.machines.update({"KXBTC15M": Machine(self.root, ui.machine_panels[0], "KXBTC15M", self.login_details, self)})
-        self.machines.update({"KXETH15M": Machine(self.root, ui.machine_panels[1], "KXETH15M", self.login_details, self)})
-        self.machines.update({"KXSOL15M": Machine(self.root, ui.machine_panels[2], "KXSOL15M", self.login_details, self)})
-        self.machines.update({"KXXRP15M": Machine(self.root, ui.machine_panels[3],  "KXXRP15M", self.login_details, self)})
+        panel_index = 0
+        for market in MARKETS:
+            self.machines.update({market: Machine(self.root, ui.machine_panels[panel_index], market, self.login_details, self)})
+            panel_index+=1
 
     def connect_to_api(self):
         ui = self.ui
@@ -296,14 +275,13 @@ class App:
             return True
 
         def success(result):
-            if result == True:
-                print("a")
-            else:
-                print("aw")
+            if result == False:
+                print("error")
             if self.refresh_balance_running == False:
                 self.start_refresh_balance(5)
             ui.api_connection_label.config(text='Connected')
             ui.connect_button.configure(state='disabled')
+            ui.browse_button.configure(state='disabled')
 
         self.run_worker(job, success,
             lambda error: (self.ui.api_connection_label.config(text='Not connected'),
@@ -327,16 +305,12 @@ class App:
             self.ui.reenable_all_ui_buttons()
             return
 
-        enabled_machines = [
-            machine
-            for enabled, machine in (
-                (self.ui.enable_m_a, self.machines["KXBTC15M"]),
-                (self.ui.enable_m_b, self.machines["KXETH15M"]),
-                (self.ui.enable_m_c, self.machines["KXSOL15M"]),
-                (self.ui.enable_m_d, self.machines["KXXRP15M"]),
-            )
-            if enabled.get()
-        ]
+        enabled_machines = []
+
+        for m in MARKETS:
+            if self.market_settings[m].get("market_enabled", False):
+                enabled_machines.append(self.machines[m])
+
         if not enabled_machines:
             return
 
@@ -379,7 +353,7 @@ class App:
         try:
             self.refresh_balance(api)
         except Exception as exc:
-            logging.warning('%s metadata: %s', 'Idk', exc)
+            logging.warning('%s metadata: %s', exc)
 
         while not self.refresh_balance_thread.wait(interval):
             try:

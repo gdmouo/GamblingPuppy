@@ -1,23 +1,34 @@
 import tkinter as tk
 from tkinter import ttk, filedialog
 
-ESTIMATION_METHODS = ['Ensemble','Ensemble_2','Brier Weighted Mix','Lognormal','Empirical','AbliterationT', 'WateverThisIs','Historical','AblT2','Jump','Mix']
+from config import (MARKETS, ESTIMATION_METHODS)
 
 class AppUI:
     def __init__(self, root, app):
         self.root = root
         self.app = app
-        self.root.title('Crypto 15M Market Kalshi Bot')
+        self.root.title('Gamblin\'Kitty')
         self.root.state('zoomed')
         self.root.minsize(680, 450) 
         self.machine_panels = []
-        
+        self.frame = None
+        self.machine_enabled = {market: None for market in MARKETS}
+        self.machine_enabled_checkbox = {market: None for market in MARKETS}
+        self.machine_estimation_method = {market: None for market in MARKETS}
+        self.machine_estimation_method_combo = {market: None for market in MARKETS}
+        self.machine_market_cap = {market: None for market in MARKETS}
+        self.machine_edge_min = {market: None for market in MARKETS}
+        self.machine_edge_max = {market: None for market in MARKETS}
         self.build_ui()
 
     def build_ui(self):
         self.build_panels()
         self.build_auth()
-        self.build_machine_settings_ui()
+        self.build_settings_ui()
+        col_idx = 0
+        for m in MARKETS:
+            self.build_machine_ui(m, col_idx)
+            col_idx+=1
   
     def build_panels(self):
         self.main_frame = ttk.Frame(self.root)
@@ -81,18 +92,21 @@ class AppUI:
         self.minimum_balance = ttk.Entry(row, width=7)
         self.minimum_balance.pack(side='left', padx=5)
 
-    def build_machine_settings_ui(self):
+    def build_settings_ui(self):
         frame = ttk.Frame(self.settings_panel)
         frame.grid(row=0, column=1, sticky="nsew", padx=(5, 0), pady=6)
 
         frame.columnconfigure(0, weight=1, uniform="overview")
         frame.columnconfigure(1, weight=1, uniform="overview")
         frame.columnconfigure(2, weight=1, uniform="overview")
-        frame.columnconfigure(3, weight=1, uniform="overview")
+        frame.columnconfigure(3, weight=2, uniform="overview")
         frame.columnconfigure(4, weight=2, uniform="overview")
         frame.columnconfigure(5, weight=2, uniform="overview")
-
         frame.rowconfigure(0, weight=1)
+        self.frame = frame
+
+        leftleft = ttk.LabelFrame(frame, text="Schedule", padding=8)
+        leftleft.grid(row=0, column=3, sticky="nsew", padx=(0, 4))
 
         left = ttk.LabelFrame(frame, text="Machine settings", padding=8)
         left.grid(row=0, column=5, sticky="nsew", padx=(0, 4))
@@ -100,161 +114,9 @@ class AppUI:
         right = ttk.LabelFrame(frame, text="Extensions", padding=8)
         right.grid(row=0, column=4, sticky="nsew", padx=(4, 0))
 
-        btc = ttk.LabelFrame(frame, text="btc", padding=8)
-        btc.grid(row=0, column=0, sticky="nsew", padx=(4, 0))
-
-        eth = ttk.LabelFrame(frame, text="eth", padding=8)
-        eth.grid(row=0, column=1, sticky="nsew", padx=(4, 0))
-
-        sol = ttk.LabelFrame(frame, text="sol", padding=8)
-        sol.grid(row=0, column=2, sticky="nsew", padx=(4, 0))
-
-        xrp = ttk.LabelFrame(frame, text="xrp", padding=8)
-        xrp.grid(row=0, column=3, sticky="nsew", padx=(4, 0))
-
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         self.execute_loop_button = ttk.Button(row, text='Execute', command=self.app.execute_machines)
         self.execute_loop_button.pack(side='left')
-
-        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
-        self.enable_m_a = tk.BooleanVar(value=True)
-        self.enable_m_a_checkbox = ttk.Checkbutton(
-            row,
-            text="Enabled",
-            variable=self.enable_m_a,
-            command=None
-        )
-        self.enable_m_a_checkbox.pack(side='left')
-
-        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
-        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
-        self.btc_estimation_method = tk.StringVar(value='Mix')
-        self.btc_estimation_method_combo = ttk.Combobox(
-        row,
-        textvariable=self.btc_estimation_method,
-        values=ESTIMATION_METHODS,
-        state="readonly",
-        width=18
-        )
-        self.btc_estimation_method_combo.pack(side="left", padx=5)
-
-        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Market cap').pack(side='left')
-        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
-        self.btc_market_cap = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.btc_market_cap.insert(0, '0.04')
-        self.btc_market_cap.pack(side='left', padx=5)
-
-        row = ttk.Frame(btc); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Edge min:').pack(side='left')
-        self.btc_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.btc_edge_min_entry.pack(side='left', padx=5)
-
-        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
-        self.enable_m_b = tk.BooleanVar(value=True)
-        self.enable_m_b_checkbox = ttk.Checkbutton(
-            row,
-            text="Enabled",
-            variable=self.enable_m_b,
-            command=None
-        )
-        self.enable_m_b_checkbox.pack(side='left')
-
-        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
-        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
-        self.eth_estimation_method = tk.StringVar(value='Mix')
-        self.eth_estimation_method_combo = ttk.Combobox(
-        row,
-        textvariable=self.eth_estimation_method,
-        values=ESTIMATION_METHODS,
-        state="readonly",
-        width=18
-        )
-        self.eth_estimation_method_combo.pack(side="left", padx=5)
-
-        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Market cap').pack(side='left')
-        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
-        self.eth_market_cap = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.eth_market_cap.insert(0, '0.04')
-        self.eth_market_cap.pack(side='left', padx=5)
-
-        row = ttk.Frame(eth); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Edge min:').pack(side='left')
-        self.eth_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.eth_edge_min_entry.pack(side='left', padx=5)
-
-        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
-        self.enable_m_c = tk.BooleanVar(value=True)
-        self.enable_m_c_checkbox = ttk.Checkbutton(
-            row,
-            text="Enabled",
-            variable=self.enable_m_c,
-            command=None
-        )
-        self.enable_m_c_checkbox.pack(side='left')
-
-        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
-        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
-        self.sol_estimation_method = tk.StringVar(value='Mix')
-        self.sol_estimation_method_combo = ttk.Combobox(
-        row,
-        textvariable=self.sol_estimation_method,
-        values=ESTIMATION_METHODS,
-        state="readonly",
-        width=18
-        )
-        self.sol_estimation_method_combo.pack(side="left", padx=5)
-
-        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Market cap').pack(side='left')
-        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
-        self.sol_market_cap = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.sol_market_cap.insert(0, '0.04')
-        self.sol_market_cap.pack(side='left', padx=5)
-
-        row = ttk.Frame(sol); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Edge min:').pack(side='left')
-        self.sol_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.sol_edge_min_entry.pack(side='left', padx=5)
-
-        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
-        self.enable_m_d = tk.BooleanVar(value=True)
-        self.enable_m_d_checkbox = ttk.Checkbutton(
-            row,
-            text="Enabled",
-            variable=self.enable_m_d,
-            command=None
-        )
-        self.enable_m_d_checkbox.pack(side='left')
-
-        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
-        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
-        self.xrp_estimation_method = tk.StringVar(value='Mix')
-        self.xrp_estimation_method_combo = ttk.Combobox(
-        row,
-        textvariable=self.xrp_estimation_method,
-        values=ESTIMATION_METHODS,
-        state="readonly",
-        width=18
-        )
-        self.xrp_estimation_method_combo.pack(side="left", padx=5)
-
-        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Market cap').pack(side='left')
-        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
-        self.xrp_market_cap = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.xrp_market_cap.insert(0, '0.04')
-        self.xrp_market_cap.pack(side='left', padx=5)
-
-        row = ttk.Frame(xrp); row.pack(fill='x', pady=(6, 2))
-        ttk.Label(row, text='Edge min:').pack(side='left')
-        self.xrp_edge_min_entry = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
-        self.xrp_edge_min_entry.pack(side='left', padx=5)
 
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text='Market wait time').pack(side='left')
@@ -322,7 +184,7 @@ class AppUI:
         self.extension_c_bool = tk.BooleanVar(value=False)
         self.extension_c_checkbox = ttk.Checkbutton(
             row,
-            text="Use Decimal contracts",
+            text="Block purchase window 11-14.5 min",
             variable=self.extension_c_bool,
             command=None
         )
@@ -392,11 +254,105 @@ class AppUI:
         self.extension_i_bool = tk.BooleanVar(value=False)
         self.extension_i_checkbox = ttk.Checkbutton(
             row,
-            text="Consider count in edge",
+            text="Multiply market cap by win rate",
             variable=self.extension_i_bool,
             command=None
         )
         self.extension_i_checkbox.pack(side='left')
+
+        row = ttk.Frame(leftleft); row.pack(fill='x')
+        self.regime_a_bool = tk.BooleanVar(value=False)
+        self.regime_a_checkbox = ttk.Checkbutton(
+            row,
+            text="Asia (0-7 EST)",
+            variable=self.regime_a_bool,
+            command=None
+        )
+        self.regime_a_checkbox.pack(side='left')
+
+        row = ttk.Frame(leftleft); row.pack(fill='x')
+        self.regime_b_bool = tk.BooleanVar(value=False)
+        self.regime_b_checkbox = ttk.Checkbutton(
+            row,
+            text="EU / Pre-US (8-11 EST)",
+            variable=self.regime_b_bool,
+            command=None
+        )
+        self.regime_b_checkbox.pack(side='left')
+
+        row = ttk.Frame(leftleft); row.pack(fill='x')
+        self.regime_c_bool = tk.BooleanVar(value=False)
+        self.regime_c_checkbox = ttk.Checkbutton(
+            row,
+            text="US Open (12-16 EST)",
+            variable=self.regime_c_bool,
+            command=None
+        )
+        self.regime_c_checkbox.pack(side='left')
+
+        row = ttk.Frame(leftleft); row.pack(fill='x')
+        self.regime_d_bool = tk.BooleanVar(value=False)
+        self.regime_d_checkbox = ttk.Checkbutton(
+            row,
+            text="US Afternoon (17-20 EST)",
+            variable=self.regime_d_bool,
+            command=None
+        )
+        self.regime_d_checkbox.pack(side='left')
+
+        row = ttk.Frame(leftleft); row.pack(fill='x')
+        self.regime_e_bool = tk.BooleanVar(value=False)
+        self.regime_e_checkbox = ttk.Checkbutton(
+            row,
+            text="Late US (21-23 EST)",
+            variable=self.regime_e_bool,
+            command=None
+        )
+        self.regime_e_checkbox.pack(side='left')
+
+    def build_machine_ui(self, market, col_idx):
+        column = ttk.LabelFrame(self.frame, text=f"{market}", padding=8)
+        column.grid(row=0, column=col_idx, sticky="nsew", padx=(4, 0))
+
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        self.machine_enabled[market] = tk.BooleanVar(value=True)
+        self.machine_enabled_checkbox[market] = ttk.Checkbutton(
+            row,
+            text="Enabled",
+            variable=self.machine_enabled[market],
+            command=None
+        )
+        self.machine_enabled_checkbox[market].pack(side='left')
+
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        self.machine_estimation_method[market] = tk.StringVar(value='Historical')
+        self.machine_estimation_method_combo[market] = ttk.Combobox(
+        row,
+        textvariable=self.machine_estimation_method[market],
+        values=ESTIMATION_METHODS,
+        state="readonly",
+        width=18
+        )
+        self.machine_estimation_method_combo[market].pack(side="left", padx=5)
+
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Market cap').pack(side='left')
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        self.machine_market_cap[market] = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.machine_market_cap[market].insert(0, '0.04')
+        self.machine_market_cap[market].pack(side='left', padx=5)
+
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Edge min:').pack(side='left')
+        self.machine_edge_min[market] = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.machine_edge_min[market].pack(side='left', padx=5)
+
+        row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
+        ttk.Label(row, text='Edge max:').pack(side='left')
+        self.machine_edge_max[market] = ttk.Spinbox(row, from_=0, to=1, increment=0.01,width=7)
+        self.machine_edge_max[market].pack(side='left', padx=5)
 
     def browse_pem(self):
         path = filedialog.askopenfilename(
@@ -413,16 +369,7 @@ class AppUI:
         self.disable_when.configure(state='normal')
         self.minimum_price.configure(state='normal')
         self.minimum_balance.configure(state='normal')
-        #self.estimation_method_combo.configure(state='normal')
-        self.btc_estimation_method_combo.configure(state='normal')
-        self.eth_estimation_method_combo.configure(state='normal')
-        self.sol_estimation_method_combo.configure(state='normal')
-        self.xrp_estimation_method_combo.configure(state='normal')
         self.market_wait_time.configure(state='normal')
-        self.btc_edge_min_entry.configure(state='normal')
-        self.eth_edge_min_entry.configure(state='normal')
-        self.sol_edge_min_entry.configure(state='normal')
-        self.xrp_edge_min_entry.configure(state='normal')
         self.extension_a_checkbox.state(["!disabled"])
         self.extension_b_checkbox.state(["!disabled"])
         self.extension_c_checkbox.state(["!disabled"])
@@ -432,17 +379,27 @@ class AppUI:
         self.extension_g_checkbox.state(["!disabled"])
         self.extension_h_checkbox.state(["!disabled"])
         self.extension_i_checkbox.state(["!disabled"])
-        self.enable_m_a_checkbox.state(["!disabled"])
-        self.enable_m_b_checkbox.state(["!disabled"])
-        self.enable_m_c_checkbox.state(["!disabled"])
-        self.enable_m_d_checkbox.state(["!disabled"])
+        self.regime_a_checkbox.state(["!disabled"])
+        self.regime_b_checkbox.state(["!disabled"])
+        self.regime_c_checkbox.state(["!disabled"])
+        self.regime_d_checkbox.state(["!disabled"])
+        self.regime_e_checkbox.state(["!disabled"])
         self.time_in_force_combo.configure(state='normal')
-        self.btc_market_cap.configure(state='normal')
-        self.eth_market_cap.configure(state='normal')
-        self.sol_market_cap.configure(state='normal')
-        self.xrp_market_cap.configure(state='normal')
-        
-        #self.market_cap.configure(state='normal')
+
+        for m in self.machine_enabled_checkbox.values():
+            m.state(["!disabled"])
+
+        for m in self.machine_estimation_method_combo.values():
+            m.state(["!disabled"])
+
+        for m in self.machine_market_cap.values():
+            m.configure(state='normal')
+
+        for m in self.machine_edge_min.values():
+            m.configure(state='normal')
+
+        for m in self.machine_edge_max.values():
+            m.configure(state='normal')
 
     def disable_all_ui_buttons(self):
         self.kelly_fraction_combo.configure(state='disabled')
@@ -451,16 +408,7 @@ class AppUI:
         self.minimum_price.configure(state='disabled')
         self.minimum_balance.configure(state='disabled')
         self.minimum_balance.configure(state='disabled')
-        #self.estimation_method_combo.configure(state='disabled')
-        self.btc_estimation_method_combo.configure(state='disabled')
-        self.eth_estimation_method_combo.configure(state='disabled')
-        self.sol_estimation_method_combo.configure(state='disabled')
-        self.xrp_estimation_method_combo.configure(state='disabled')
         self.market_wait_time.configure(state='disabled')
-        self.btc_edge_min_entry.configure(state='disabled')
-        self.eth_edge_min_entry.configure(state='disabled')
-        self.sol_edge_min_entry.configure(state='disabled')
-        self.xrp_edge_min_entry.configure(state='disabled')
         self.extension_a_checkbox.state(["disabled"])
         self.extension_b_checkbox.state(["disabled"])
         self.extension_c_checkbox.state(["disabled"])
@@ -470,14 +418,25 @@ class AppUI:
         self.extension_g_checkbox.state(["disabled"])
         self.extension_h_checkbox.state(["disabled"])
         self.extension_i_checkbox.state(["disabled"])
-        self.enable_m_a_checkbox.state(["disabled"])
-        self.enable_m_b_checkbox.state(["disabled"])
-        self.enable_m_c_checkbox.state(["disabled"])
-        self.enable_m_d_checkbox.state(["disabled"])
+        self.regime_a_checkbox.state(["disabled"])
+        self.regime_b_checkbox.state(["disabled"])
+        self.regime_c_checkbox.state(["disabled"])
+        self.regime_d_checkbox.state(["disabled"])
+        self.regime_e_checkbox.state(["disabled"])
         self.time_in_force_combo.configure(state='disabled')
-        self.btc_market_cap.configure(state='disabled')
-        self.eth_market_cap.configure(state='disabled')
-        self.sol_market_cap.configure(state='disabled')
-        self.xrp_market_cap.configure(state='disabled')
-       # self.market_cap.configure(state='disabled')
+
+        for m in self.machine_enabled_checkbox.values():
+            m.state(["disabled"])
+
+        for m in self.machine_estimation_method_combo.values():
+            m.state(["disabled"])
+
+        for m in self.machine_market_cap.values():
+            m.configure(state='disabled')
+
+        for m in self.machine_edge_min.values():
+            m.configure(state='disabled')
+
+        for m in self.machine_edge_max.values():
+            m.configure(state='disabled')
 

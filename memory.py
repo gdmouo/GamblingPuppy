@@ -1,5 +1,6 @@
 import json
 import sys
+import threading
 from pathlib import Path
 
 if getattr(sys, "frozen", False):
@@ -12,10 +13,12 @@ files_dir = project_dir
 class Memory:
     def __init__(self, file):
         self.file = project_dir / f"files/{file}"
+        self._save_lock = threading.Lock()
 
     def save_to_file(self, item):
-        with open(self.file, "w", encoding="utf-8") as file:
-            json.dump(item, file, indent=4)   
+        with self._save_lock:
+            with open(self.file, "w", encoding="utf-8") as file:
+                json.dump(item, file, indent=4)   
 
     def get_file_data(self, is_list):
         if self.file.exists() and self.file.stat().st_size > 0:
