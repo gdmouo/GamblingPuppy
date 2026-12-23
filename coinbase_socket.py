@@ -53,7 +53,7 @@ class CoinbaseSocket:
             print("Coinbase error:", data)
 
     async def connect(self):
-        backoff = 1  # Start with a 1-second delay
+        backoff = 1 
         max_backoff = 60
         
         while True:
@@ -61,17 +61,16 @@ class CoinbaseSocket:
                 ws_url = self.ws_url
                 tag = get_coin_tag(self.series_ticker)
     
-                # ping_timeout=20 ensures dead/silent connections are detected and closed
                 async with websockets.connect(
                     ws_url,
                     ping_interval=20,
                     ping_timeout=30,
                 ) as ws:
                     print("Connected to Coinbase WebSocket")
-                    backoff = 1  # Reset backoff once connected
+                    backoff = 1 
 
                     await self.subscribe_to_ticker(ws, tag)
-                    # Listen for incoming messages
+
                     async for message in ws:
                         await self.process_message(message)
 
@@ -83,5 +82,5 @@ class CoinbaseSocket:
                 logging.warning('%s metadata: %s', 'Idk', e)
 
             await asyncio.sleep(backoff)
-            backoff = min(backoff * 2, max_backoff)  # Exponential backoff
+            backoff = min(backoff * 2, max_backoff)
 

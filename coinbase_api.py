@@ -160,55 +160,6 @@ class CoinbaseAPI:
             dtype=float
         )
 
-    def get_candles_lookbetween(self, start, end, granularity):
-        tag = self.tag
-        candles = {}
-
-        while start < end:
-            batch_end = min(start + 299 * granularity, end)
-
-            start_iso = datetime.fromtimestamp(
-                start, timezone.utc
-            ).isoformat()
-
-            end_iso = datetime.fromtimestamp(
-                batch_end, timezone.utc
-            ).isoformat()
-
-            response = self.session.get(
-                COINBASE_URL + f"/products/{tag}-USD/candles",
-                params={
-                    "granularity": granularity,
-                    "start": start_iso,
-                    "end": end_iso
-                },
-                timeout=15
-            )
-
-            response.raise_for_status()
-
-            for candle in response.json():
-                timestamp = candle[0]
-                if start <= timestamp < batch_end:
-                    candles[timestamp] = candle
-
-            start = batch_end
-
-        ordered = sorted(candles.values(), key=lambda c: c[0])
-
-        entries = []
-        for candle in ordered:
-            timestamp = candle[0]
-            close = candle[4]
-            entries.append(
-                {
-                    "time": str(timestamp),
-                    "close": str(close)
-                }
-            )
-        return entries
-
-
     def get_candle_lookahead(self, start_time, granularity, lookahead_seconds):
         tag = self.tag
         start = start_time + lookahead_seconds
@@ -304,31 +255,3 @@ class CoinbaseAPI:
                 }
             )
         return entries
-
-    def get_imbalance(self,depth=10):
-        url = f"{COINBASE_URL}/products/{self.tag}-USD/book"
-    
-        response = self.session.get(
-            url,
-            params={"level": 2},
-            timeout=10
-        )
-        response.raise_for_status()
-        book = response.json()
-
-        bids = book["bids"][:depth]
-        asks = book["asks"][:depth]
-
-        bid_volume = sum(float(b[1]) for b in bids)
-        ask_volume = sum(float(a[1]) for a in asks)
-
-        total = bid_volume + ask_volume
-
-        return {
-            "bid_volume": bid_volume,
-            "ask_volume": ask_volume,
-            "imbalance": (
-                (bid_volume - ask_volume) / total
-                if total else None
-            )
-        }

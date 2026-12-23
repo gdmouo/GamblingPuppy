@@ -9,7 +9,7 @@ from app_ui import (AppUI)
 from machine import (Machine)
 from memory import (Memory)
 from kalshi_api import (KalshiAPI)
-from config import (MARKETS, ESTIMATION_METHODS)
+from config import (MARKETS, ESTIMATION_METHODS, KELLY_FRACTIONS, TIME_IN_FORCE_OPTIONS, ENVIRONMENTS)
 
 FILE = ".settings.json"
 REFRESH_BALANCE_INTERVAL = 5
@@ -51,6 +51,7 @@ class App:
         try:
             ui = self.ui
             data = self.memory.get_file_data(False)
+
             self.login_details = data["login_details"]
             ui.api_key_entry.delete(0, tk.END)
             ui.api_key_entry.insert(0,self.login_details['api_key'])
@@ -110,16 +111,20 @@ class App:
                     0, e
                 )
                 e = machine_settings.get(f"{m}_estimation_method","")
-                if e in [ESTIMATION_METHODS]:
+                if e in ESTIMATION_METHODS:
                     ui.machine_estimation_method[m].set(e)
 
                 ui.machine_enabled[m].set(self.market_settings[m].get("market_enabled", False))
 
             kelly_fraction = machine_settings.get("kelly_fraction","")
-            if kelly_fraction in ("QUARTER_KELLY","HALF_KELLY","FULL_KELLY"):
+            if kelly_fraction in KELLY_FRACTIONS:
                 ui.kelly_fraction.set(kelly_fraction)
+
+            time_in_force = machine_settings.get("time_in_force","")
+            if time_in_force in TIME_IN_FORCE_OPTIONS:
+                ui.time_in_force.set(time_in_force)
                 
-            if env in ("Demo","Production"):
+            if env in ENVIRONMENTS:
                 ui.environment.set(env)
 
             extensions = data["extensions"]
@@ -160,14 +165,11 @@ class App:
             regime_b=schedule.get("regime_b", False)
             ui.regime_b_bool.set(regime_b)
 
-
             regime_c=schedule.get("regime_c", False)
             ui.regime_c_bool.set(regime_c)
 
-
             regime_d=schedule.get("regime_d", False)
             ui.regime_d_bool.set(regime_d)
-
 
             regime_e=schedule.get("regime_e", False)
             ui.regime_e_bool.set(regime_e)

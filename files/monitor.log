@@ -1211,3 +1211,2200 @@ IndexError: deque index out of range
 2026-12-22 11:19:19,749 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
 2026-12-22 11:19:21,486 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
 2026-12-22 11:19:21,826 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 11:30:10,673 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 11:30:10,674 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 11:30:10,674 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 11:30:10,896 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 11:30:10,897 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 11:30:10,897 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 11:30:12,975 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 11:30:13,463 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 11:30:15,045 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 11:30:15,590 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 11:50:55,703 WARNING Idk metadata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-22 12:00:32,988 WARNING Idk metadata: Market has closed
+2026-12-22 12:00:33,128 WARNING Idk metadata: Market has closed
+2026-12-22 12:00:35,140 WARNING Idk metadata: Market has closed
+2026-12-22 12:00:37,259 WARNING Idk metadata: Market has closed
+2026-12-22 13:40:45,274 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 13:40:45,274 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 13:40:45,274 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 13:40:45,401 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 13:40:45,401 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 13:40:45,401 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 13:40:47,475 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 13:40:47,518 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 13:40:49,539 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 13:40:49,726 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:06,003 WARNING Idk metadata: Market has closed
+2026-12-22 14:15:06,189 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:08,250 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:10,340 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:12,412 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:14,473 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:16,537 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:18,599 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:20,657 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:22,723 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:24,817 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:26,882 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:28,935 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:30,992 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:15:33,055 WARNING Idk metadata: Market has closed
+2026-12-22 14:30:13,890 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:15,961 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:18,061 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:20,121 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:22,194 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:24,272 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:26,362 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:28,427 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:30,495 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:32,560 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:34,619 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 14:30:36,686 WARNING Idk metadata: Market has closed
+2026-12-22 15:09:51,071 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:09:51,072 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:09:51,071 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:09:51,199 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:09:51,199 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:09:51,199 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:09:53,210 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:09:53,371 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:09:55,261 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:09:55,432 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:15:03,946 WARNING Idk metadata: Market has closed
+2026-12-22 15:15:04,592 WARNING Idk metadata: Market has closed
+2026-12-22 15:15:06,298 WARNING Idk metadata: Market has closed
+2026-12-22 15:35:13,687 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:35:13,688 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:35:13,687 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:35:13,841 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:35:13,841 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:35:13,841 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:35:15,866 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:35:16,092 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:35:17,941 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:35:18,159 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:36:02,902 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:36:02,903 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:36:02,903 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:36:03,014 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:36:03,014 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:36:03,026 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:36:05,091 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:36:05,215 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:36:07,216 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:36:07,281 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:37:32,769 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:37:32,769 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:37:32,769 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:37:32,940 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:37:32,941 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:37:32,946 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:37:35,017 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:37:35,374 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:37:37,166 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:37:37,430 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:38:33,231 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:38:33,232 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:38:33,232 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:38:33,382 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:38:33,382 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 15:38:33,382 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 15:38:35,400 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:38:35,580 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:38:37,461 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 15:38:37,650 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 18:30:31,397 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 18:30:33,473 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 18:30:35,548 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:12,083 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:14,148 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:16,277 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:18,422 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:18,423 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:20,513 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:21,012 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:22,640 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:23,033 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:24,757 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:25,602 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:26,851 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:27,605 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:28,896 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:30,102 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:30,949 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:32,125 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:33,022 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:34,874 WARNING Idk metadata: Market has closed
+2026-12-22 19:00:35,312 WARNING Idk metadata: Market has closed
+2026-12-22 21:45:30,014 WARNING Idk metadata: Market has closed
+2026-12-22 21:45:32,357 WARNING Idk metadata: Market has closed
+2026-12-22 21:45:34,364 WARNING Idk metadata: Market has closed
+2026-12-22 21:45:36,495 WARNING Idk metadata: Market has closed
+2026-12-22 22:05:16,527 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:05:16,527 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 22:05:16,527 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:05:16,669 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:05:16,669 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 22:05:16,676 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:05:18,731 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:05:18,875 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:05:20,800 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:05:20,941 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:11:32,687 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:34,782 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:36,928 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:39,596 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:41,668 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:44,102 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:47,077 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:49,181 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:51,590 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:54,345 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:56,494 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:11:59,199 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:15:02,243 WARNING Idk metadata: Market has closed
+2026-12-22 22:15:03,972 WARNING Idk metadata: Market has closed
+2026-12-22 22:15:05,502 WARNING Idk metadata: Market has closed
+2026-12-22 22:15:06,066 WARNING Idk metadata: Market has closed
+2026-12-22 22:21:09,898 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:21:09,899 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 22:21:09,899 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:21:10,273 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:21:10,274 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-22 22:21:10,274 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-22 22:21:12,080 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:21:12,426 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:21:14,162 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:21:14,491 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 22:30:03,385 WARNING Idk metadata: Market has closed
+2026-12-22 22:30:03,637 WARNING Idk metadata: Market has closed
+2026-12-22 22:30:06,452 WARNING Idk metadata: Market has closed
+2026-12-22 22:30:06,748 WARNING Idk metadata: Market has closed
+2026-12-22 22:31:34,060 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:36,098 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:38,154 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:40,198 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:42,254 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:44,335 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:46,380 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:48,445 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:50,502 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:52,635 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:54,878 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:56,954 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:31:59,179 WARNING Idk metadata: Invalid candle price
+2026-12-22 22:45:02,826 WARNING Idk metadata: Market has closed
+2026-12-22 22:45:03,612 WARNING Idk metadata: Market has closed
+2026-12-22 22:45:04,897 WARNING Idk metadata: Market has closed
+2026-12-22 22:45:05,731 WARNING Idk metadata: Market has closed
+2026-12-22 22:56:32,397 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:00:03,897 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:03,897 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:05,962 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:05,962 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:07,972 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:08,022 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:10,055 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:10,102 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:12,069 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:12,116 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:14,137 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:14,184 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:16,145 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:16,193 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:18,204 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:18,251 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:20,218 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:20,265 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:22,304 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:22,350 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:24,304 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:24,351 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:26,372 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:26,435 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:28,375 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:28,438 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:30,447 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:30,525 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:32,454 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:32,532 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:34,541 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:34,634 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:36,546 WARNING Idk metadata: Market has closed
+2026-12-22 23:00:38,615 WARNING Idk metadata: Market has closed
+2026-12-22 23:15:02,389 WARNING Idk metadata: Market has closed
+2026-12-22 23:15:03,345 WARNING Idk metadata: Market has closed
+2026-12-22 23:15:04,491 WARNING Idk metadata: Market has closed
+2026-12-22 23:15:05,419 WARNING Idk metadata: Market has closed
+2026-12-22 23:26:04,345 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:06,693 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:08,845 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:10,920 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:13,126 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:15,498 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:17,587 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:20,139 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:22,193 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:24,251 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:26,313 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:28,384 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:30,426 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:32,865 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:34,968 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:37,145 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:39,212 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:41,341 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:43,437 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:45,497 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:47,593 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:49,707 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:51,999 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:54,362 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:57,098 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:26:59,199 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:29:22,007 WARNING Idk metadata: no close frame received or sent
+2026-12-22 23:30:01,219 ERROR Fatal error on SSL protocol
+protocol: <asyncio.sslproto.SSLProtocol object at 0x00000174FEA38440>
+transport: <_ProactorSocketTransport closing fd=1676 write=<_OverlappedFuture finished result=294>>
+Traceback (most recent call last):
+  File "asyncio\sslproto.py", line 742, in _do_read
+  File "asyncio\sslproto.py", line 712, in _do_write
+IndexError: deque index out of range
+2026-12-22 23:30:01,382 WARNING Idk metadata: no close frame received or sent
+2026-12-22 23:30:02,705 WARNING Idk metadata: Market has closed
+2026-12-22 23:30:03,081 WARNING Idk metadata: Market has closed
+2026-12-22 23:30:04,950 WARNING Idk metadata: Market has closed
+2026-12-22 23:30:05,202 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:07,855 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:09,929 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:12,453 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:14,525 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:16,617 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:18,813 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:20,931 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:23,015 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:25,156 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:27,272 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:29,370 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:31,511 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-22 23:30:33,594 WARNING Idk metadata: Market has closed
+2026-12-22 23:36:40,251 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:43,078 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:45,304 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:47,792 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:50,135 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:52,209 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:54,546 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:56,669 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:36:58,924 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:06,437 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:08,506 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:10,730 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:12,800 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:14,881 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:16,929 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:19,796 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:21,905 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:24,308 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:26,493 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:29,072 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:31,621 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:33,662 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:36,130 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:38,288 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:40,733 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:43,845 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:46,164 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:48,436 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:50,538 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:52,646 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:54,893 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:56,966 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:41:59,044 WARNING Idk metadata: Invalid candle price
+2026-12-22 23:45:02,567 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:02,866 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:04,795 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:05,014 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:07,071 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:09,691 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:11,703 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:14,241 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:16,259 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:18,817 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:20,899 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:22,999 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:25,058 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:27,456 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:29,576 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:31,979 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:33,983 WARNING Idk metadata: Market has closed
+2026-12-22 23:45:36,125 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:02,151 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:03,893 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:04,239 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:06,061 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:06,391 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:08,368 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:08,993 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:10,906 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:11,411 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:12,945 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:13,819 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:15,322 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:15,950 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:17,342 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:18,615 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:19,811 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:20,674 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:21,905 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:22,797 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:24,148 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:24,996 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:25,248 ERROR Fatal error on SSL protocol
+protocol: <asyncio.sslproto.SSLProtocol object at 0x00000174FD92AF90>
+transport: <_ProactorSocketTransport closing fd=1760 write=<_OverlappedFuture finished result=294>>
+Traceback (most recent call last):
+  File "asyncio\sslproto.py", line 697, in _write_appdata
+  File "asyncio\sslproto.py", line 712, in _do_write
+IndexError: deque index out of range
+2026-12-23 00:00:25,657 WARNING Idk metadata: no close frame received or sent
+2026-12-23 00:00:26,335 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:27,885 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:28,450 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:29,904 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:30,545 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:32,976 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:33,475 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:34,985 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:35,504 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:37,077 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:37,892 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:39,900 WARNING Idk metadata: Market has closed
+2026-12-23 00:00:41,970 WARNING Idk metadata: Market has closed
+2026-12-23 00:15:02,343 WARNING Idk metadata: Market has closed
+2026-12-23 00:15:03,912 WARNING Idk metadata: Market has closed
+2026-12-23 00:15:05,264 WARNING Idk metadata: Market has closed
+2026-12-23 00:15:06,280 WARNING Idk metadata: Market has closed
+2026-12-23 00:30:02,966 WARNING Idk metadata: Market has closed
+2026-12-23 00:30:03,995 WARNING Idk metadata: Market has closed
+2026-12-23 00:30:05,094 WARNING Idk metadata: Market has closed
+2026-12-23 00:30:06,208 WARNING Idk metadata: Market has closed
+2026-12-23 00:45:03,369 WARNING Idk metadata: Market has closed
+2026-12-23 00:45:03,432 WARNING Idk metadata: Market has closed
+2026-12-23 00:45:05,457 WARNING Idk metadata: Market has closed
+2026-12-23 00:45:05,802 WARNING Idk metadata: Market has closed
+2026-12-23 00:51:45,280 WARNING Idk metadata: Invalid candle price
+2026-12-23 00:51:47,318 WARNING Idk metadata: Invalid candle price
+2026-12-23 00:51:49,520 WARNING Idk metadata: Invalid candle price
+2026-12-23 00:51:52,119 WARNING Idk metadata: Invalid candle price
+2026-12-23 00:51:54,215 WARNING Idk metadata: Invalid candle price
+2026-12-23 00:51:56,273 WARNING Idk metadata: Invalid candle price
+2026-12-23 00:51:58,669 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:00:02,049 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:03,773 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:04,465 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:06,094 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:06,530 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:08,099 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:08,648 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:10,266 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:10,798 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:12,300 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:13,143 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:14,945 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:15,227 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:17,024 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:17,664 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:19,109 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:19,721 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:21,182 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:22,215 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:23,716 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:24,217 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:25,767 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:26,271 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:28,236 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:28,330 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:30,312 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:30,422 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:32,678 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:32,804 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:34,954 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:35,034 WARNING Idk metadata: Market has closed
+2026-12-23 01:00:37,048 WARNING Idk metadata: Market has closed
+2026-12-23 01:02:39,820 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:41,911 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:44,177 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:46,225 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:48,265 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:50,304 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:52,368 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:54,507 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:56,559 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:02:58,811 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:15:02,621 WARNING Idk metadata: Market has closed
+2026-12-23 01:15:03,042 WARNING Idk metadata: Market has closed
+2026-12-23 01:15:04,856 WARNING Idk metadata: Market has closed
+2026-12-23 01:15:05,139 WARNING Idk metadata: Market has closed
+2026-12-23 01:21:26,718 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:29,046 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:32,204 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:34,332 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:36,700 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:39,428 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:41,612 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:44,739 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:47,847 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:49,912 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:53,412 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:55,765 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:21:57,802 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:22:00,109 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:30:03,469 WARNING Idk metadata: Market has closed
+2026-12-23 01:30:03,516 WARNING Idk metadata: Market has closed
+2026-12-23 01:30:06,043 WARNING Idk metadata: Market has closed
+2026-12-23 01:30:06,135 WARNING Idk metadata: Market has closed
+2026-12-23 01:31:14,157 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:16,211 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:18,317 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:20,405 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:22,555 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:24,705 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:26,855 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:28,895 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:31,054 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:33,304 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:35,367 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:37,506 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:39,656 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:41,806 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:43,899 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:46,108 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:48,254 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:50,337 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:52,383 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:54,485 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:56,757 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:31:58,907 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:45:02,474 WARNING Idk metadata: Market has closed
+2026-12-23 01:45:03,572 WARNING Idk metadata: Market has closed
+2026-12-23 01:45:04,601 WARNING Idk metadata: Market has closed
+2026-12-23 01:45:06,000 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:08,431 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:10,773 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:13,480 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:15,804 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:17,884 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:19,966 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:22,409 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:24,516 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:26,808 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:29,405 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:31,472 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 01:45:33,624 WARNING Idk metadata: Market has closed
+2026-12-23 01:46:17,575 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:19,691 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:21,741 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:23,893 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:25,969 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:28,030 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:30,068 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:32,116 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:34,163 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:36,207 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:38,288 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:40,321 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:42,385 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:44,473 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:46,556 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:48,670 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:50,922 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:53,074 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:55,125 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:57,287 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:46:59,422 WARNING Idk metadata: Invalid candle price
+2026-12-23 01:51:45,278 WARNING Idk metadata: no close frame received or sent
+2026-12-23 02:00:01,604 ERROR Fatal error on SSL protocol
+protocol: <asyncio.sslproto.SSLProtocol object at 0x00000174FEA38C20>
+transport: <_ProactorSocketTransport closing fd=1448>
+Traceback (most recent call last):
+  File "asyncio\sslproto.py", line 742, in _do_read
+  File "asyncio\sslproto.py", line 712, in _do_write
+IndexError: deque index out of range
+2026-12-23 02:00:01,792 WARNING Idk metadata: no close frame received or sent
+2026-12-23 02:00:02,673 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:02,847 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:04,798 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:05,083 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:06,967 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:07,280 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:09,678 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:09,942 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:11,692 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:11,955 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:13,772 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:14,039 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:15,773 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:16,040 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:17,916 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:18,119 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:19,918 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:20,124 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:22,004 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:22,192 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:24,015 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:24,204 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:26,116 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:26,271 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:28,120 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:28,277 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:30,212 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:30,353 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:32,226 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:32,405 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:34,330 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:34,471 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:36,346 WARNING Idk metadata: Market has closed
+2026-12-23 02:00:38,427 WARNING Idk metadata: Market has closed
+2026-12-23 02:08:11,629 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:11,629 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:12,389 WARNING Idk metadata: HTTPSConnectionPool(host='external-api.kalshi.com', port=443): Max retries exceeded with url: /trade-api/v2/portfolio/positions?ticker=KXBTC15M-26DEC230315-15&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='external-api.kalshi.com', port=443): Failed to resolve 'external-api.kalshi.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:13,644 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:13,644 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:14,396 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:14,397 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:15,649 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:15,649 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:16,402 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:16,402 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:17,659 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:17,659 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:18,414 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:18,414 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:19,674 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:19,674 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:20,425 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:20,425 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:21,686 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:21,687 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:21,824 WARNING Idk metadata: no close frame received or sent
+2026-12-23 02:08:22,436 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:22,436 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:22,830 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:22,938 WARNING Idk metadata: no close frame received or sent
+2026-12-23 02:08:23,314 WARNING Idk metadata: no close frame received or sent
+2026-12-23 02:08:23,691 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:23,691 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:23,955 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:24,330 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:24,440 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:24,441 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:24,832 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:25,697 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:25,698 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:25,963 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:26,340 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:26,454 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:26,454 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:27,707 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:27,707 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:28,469 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:28,469 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:28,843 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:29,726 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:29,726 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:29,972 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:30,352 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:30,482 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:30,483 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:31,739 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:31,739 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:32,492 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:32,492 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:33,389 WARNING Idk metadata: no close frame received or sent
+2026-12-23 02:08:33,755 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:33,755 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:34,393 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:34,506 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:34,506 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:35,767 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:35,767 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:36,406 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:36,517 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:36,518 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:36,845 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:37,783 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:37,783 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:37,984 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:38,362 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:38,523 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:38,524 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:39,795 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:39,795 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:40,424 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:40,424 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:40,533 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:40,533 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:41,324 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:41,799 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:41,799 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:42,429 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:42,540 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:42,540 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:43,340 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:43,812 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:43,812 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:44,441 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:44,553 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:44,553 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:45,348 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:45,820 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:45,820 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:46,447 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:46,560 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:46,560 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:47,358 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:47,830 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:47,830 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:48,427 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:48,460 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:48,573 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:48,573 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:49,370 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:49,843 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:49,843 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:50,467 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:50,580 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:50,580 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:51,376 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:51,851 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:51,851 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:52,475 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:52,588 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:52,588 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:52,852 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:53,382 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:53,857 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:53,857 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:53,994 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:54,371 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:08:54,482 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:54,593 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:54,593 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:55,394 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:55,871 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:55,871 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:56,490 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:56,602 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:56,602 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:57,404 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:57,878 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:57,878 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:58,505 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:58,615 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:58,616 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:59,406 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A07%3A00%2B00%3A00&end=2026-12-23T08%3A08%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:08:59,892 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:08:59,893 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:00,520 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:00,631 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:00,631 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:01,412 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:01,899 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:01,899 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:02,524 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:02,635 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:02,635 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:03,417 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:03,905 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:03,905 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:04,438 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:09:04,533 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:04,646 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:04,646 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:05,420 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:05,922 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:05,922 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:06,547 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:06,664 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:06,664 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:07,425 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:07,933 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:07,933 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:08,557 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:08,669 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:08,669 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:09,438 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:09,941 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:09,941 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:10,570 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:10,678 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:10,678 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:11,447 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:11,948 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:11,949 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:12,579 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:12,693 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:12,693 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:13,455 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:13,958 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:13,959 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:14,586 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:14,699 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:14,699 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:15,466 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:15,968 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:15,968 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:16,589 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:16,719 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:16,719 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:17,483 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:17,974 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:17,974 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:18,601 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:18,726 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:18,726 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:19,490 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:19,977 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:19,978 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:20,604 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:20,733 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:20,733 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:21,502 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:21,990 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:21,990 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:22,620 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:22,748 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:22,748 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:23,513 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:24,004 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:24,004 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:24,632 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:24,760 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:24,760 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:24,867 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:09:25,518 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:26,002 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:09:26,023 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:26,023 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:26,376 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:09:26,644 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:26,772 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:26,772 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:27,524 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:28,032 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:28,032 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:28,659 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:28,789 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:28,789 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:29,541 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:30,044 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:30,045 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:30,674 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:30,802 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:30,803 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:31,554 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:32,060 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:32,060 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:32,690 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:32,817 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:32,817 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:33,569 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:34,073 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:34,073 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:34,701 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:34,828 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:34,828 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:35,579 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:36,085 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:36,085 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:36,443 WARNING Idk metadata: [Errno 11001] getaddrinfo failed
+2026-12-23 02:09:36,710 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:36,837 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:36,837 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:37,591 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:38,094 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:38,094 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:38,717 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/XRP-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:38,842 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:38,842 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:39,594 WARNING Idk metadata: HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Max retries exceeded with url: /products/BTC-USD/candles?granularity=60&start=2026-12-23T08%3A08%3A00%2B00%3A00&end=2026-12-23T08%3A09%3A00%2B00%3A00 (Caused by NameResolutionError("HTTPSConnection(host='api.exchange.coinbase.com', port=443): Failed to resolve 'api.exchange.coinbase.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-23 02:09:40,100 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:40,101 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:42,444 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:42,444 WARNING Idk metadata: Estimate unavailable
+2026-12-23 02:09:57,994 WARNING Idk metadata: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-12-23 02:11:46,032 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:11:48,142 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:11:50,547 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:11:53,536 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:11:55,626 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:11:58,078 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:15:02,772 WARNING Idk metadata: Market has closed
+2026-12-23 02:15:02,804 WARNING Idk metadata: Market has closed
+2026-12-23 02:15:04,854 WARNING Idk metadata: Market has closed
+2026-12-23 02:15:04,870 WARNING Idk metadata: Market has closed
+2026-12-23 02:30:02,801 WARNING Idk metadata: Market has closed
+2026-12-23 02:30:03,879 WARNING Idk metadata: Market has closed
+2026-12-23 02:30:04,930 WARNING Idk metadata: Market has closed
+2026-12-23 02:30:06,012 WARNING Idk metadata: Market has closed
+2026-12-23 02:31:24,738 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:26,880 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:29,034 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:31,126 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:33,231 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:35,379 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:37,426 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:39,583 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:41,730 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:43,878 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:45,923 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:48,077 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:50,233 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:52,378 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:54,528 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:56,608 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:31:58,826 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:13,587 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:15,710 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:18,073 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:20,621 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:22,731 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:25,119 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:27,556 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:29,617 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:32,047 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:34,529 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:36,638 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:38,981 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:41,526 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:43,634 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:45,921 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:41:48,435 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:45:03,875 WARNING Idk metadata: Market has closed
+2026-12-23 02:45:04,063 WARNING Idk metadata: Market has closed
+2026-12-23 02:45:06,261 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:06,528 WARNING Idk metadata: Market has closed
+2026-12-23 02:45:08,611 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:10,698 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:12,810 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:15,051 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:17,155 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:19,595 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:21,696 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:24,071 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:26,549 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:29,138 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:31,204 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 02:45:33,826 WARNING Idk metadata: Market has closed
+2026-12-23 02:56:04,670 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:07,059 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:09,237 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:11,697 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:14,084 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:16,415 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:19,493 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:22,384 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:24,470 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:27,053 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:29,772 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:31,845 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:34,230 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:36,648 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:38,767 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:41,297 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:44,156 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:46,248 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:48,679 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:51,083 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:53,167 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:55,682 WARNING Idk metadata: Invalid candle price
+2026-12-23 02:56:58,120 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:00:03,247 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:03,984 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:05,355 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:06,070 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:07,362 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:08,080 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:09,448 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:10,162 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:11,449 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:12,171 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:13,510 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:14,262 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:15,514 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:16,265 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:17,580 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:18,346 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:19,584 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:20,349 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:21,674 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:22,425 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:23,675 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:24,441 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:25,751 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:26,523 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:27,761 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:28,526 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:29,842 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:30,609 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:31,846 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:32,614 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:33,916 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:34,680 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:35,927 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:36,696 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:37,996 WARNING Idk metadata: Market has closed
+2026-12-23 03:00:38,764 WARNING Idk metadata: Market has closed
+2026-12-23 03:02:41,946 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:44,041 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:46,129 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:48,192 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:50,231 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:52,329 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:54,547 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:56,691 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:02:58,843 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:15:02,270 WARNING Idk metadata: Market has closed
+2026-12-23 03:15:03,874 WARNING Idk metadata: Market has closed
+2026-12-23 03:15:05,461 WARNING Idk metadata: Market has closed
+2026-12-23 03:15:06,823 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:09,043 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:11,552 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:13,649 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:16,124 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:18,258 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:20,561 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:22,617 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:24,700 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:26,779 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:28,878 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:31,293 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 03:15:33,379 WARNING Idk metadata: Market has closed
+2026-12-23 03:21:39,559 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:42,644 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:44,845 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:46,995 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:49,892 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:52,386 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:54,475 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:57,150 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:21:59,407 WARNING Idk metadata: Invalid candle price
+2026-12-23 03:30:02,226 WARNING Idk metadata: Market has closed
+2026-12-23 03:30:03,762 WARNING Idk metadata: Market has closed
+2026-12-23 03:30:05,367 WARNING Idk metadata: Market has closed
+2026-12-23 03:30:06,358 WARNING Idk metadata: Market has closed
+2026-12-23 03:45:02,581 WARNING Idk metadata: Market has closed
+2026-12-23 03:45:02,597 WARNING Idk metadata: Market has closed
+2026-12-23 03:45:05,148 WARNING Idk metadata: Market has closed
+2026-12-23 03:45:05,276 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:02,245 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:03,169 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:04,626 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:05,231 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:06,640 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:07,238 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:08,719 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:09,316 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:10,730 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:11,325 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:12,795 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:13,390 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:14,795 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:15,405 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:17,063 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:17,467 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:19,077 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:19,483 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:21,135 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:21,570 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:23,147 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:23,584 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:25,223 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:25,662 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:27,234 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:27,670 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:29,318 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:29,755 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:31,332 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:31,770 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:33,406 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:33,842 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:35,418 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:35,854 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:37,488 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:37,942 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:39,493 WARNING Idk metadata: Market has closed
+2026-12-23 04:00:41,558 WARNING Idk metadata: Market has closed
+2026-12-23 04:15:02,326 WARNING Idk metadata: Market has closed
+2026-12-23 04:15:02,532 WARNING Idk metadata: Market has closed
+2026-12-23 04:15:04,953 WARNING Idk metadata: Market has closed
+2026-12-23 04:15:04,999 WARNING Idk metadata: Market has closed
+2026-12-23 04:16:08,114 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:10,213 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:12,435 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:14,495 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:16,546 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:18,709 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:20,960 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:23,357 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:25,565 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:27,678 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:29,738 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:31,778 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:33,863 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:36,013 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:38,106 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:40,311 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:42,433 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:44,540 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:46,587 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:48,637 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:50,695 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:52,789 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:55,056 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:57,312 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:16:59,463 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:30:01,569 ERROR Fatal error on SSL protocol
+protocol: <asyncio.sslproto.SSLProtocol object at 0x00000174FEA38590>
+transport: <_ProactorSocketTransport closing fd=1996>
+Traceback (most recent call last):
+  File "asyncio\sslproto.py", line 697, in _write_appdata
+  File "asyncio\sslproto.py", line 712, in _do_write
+IndexError: deque index out of range
+2026-12-23 04:30:02,946 WARNING Idk metadata: Market has closed
+2026-12-23 04:30:03,371 WARNING Idk metadata: Market has closed
+2026-12-23 04:30:05,443 WARNING Idk metadata: Market has closed
+2026-12-23 04:30:05,538 WARNING Idk metadata: Market has closed
+2026-12-23 04:45:02,356 WARNING Idk metadata: Market has closed
+2026-12-23 04:45:03,124 WARNING Idk metadata: Market has closed
+2026-12-23 04:45:04,719 WARNING Idk metadata: Market has closed
+2026-12-23 04:45:05,205 WARNING Idk metadata: Market has closed
+2026-12-23 04:46:37,719 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:39,862 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:41,956 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:44,039 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:46,259 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:48,464 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:50,531 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:52,590 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:54,678 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:56,747 WARNING Idk metadata: Invalid candle price
+2026-12-23 04:46:58,809 WARNING Idk metadata: Invalid candle price
+2026-12-23 05:00:02,650 WARNING Idk metadata: Market has closed
+2026-12-23 05:00:02,714 WARNING Idk metadata: Market has closed
+2026-12-23 05:00:05,227 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:05,259 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:07,309 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:07,324 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:09,396 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:09,396 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:11,477 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:11,478 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:13,547 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:13,547 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:15,635 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:15,635 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:17,696 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:17,696 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:19,767 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:19,767 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:21,836 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:21,851 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:23,916 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:23,916 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:25,985 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:25,986 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:28,069 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:28,084 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:30,151 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:30,151 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:32,218 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:32,218 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:34,321 WARNING Idk metadata: Market has closed
+2026-12-23 05:00:34,321 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:36,388 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:00:38,472 WARNING Idk metadata: Market has closed
+2026-12-23 05:15:02,370 WARNING Idk metadata: Market has closed
+2026-12-23 05:15:02,480 WARNING Idk metadata: Market has closed
+2026-12-23 05:15:04,715 WARNING Idk metadata: Market has closed
+2026-12-23 05:15:05,184 WARNING Idk metadata: Market has closed
+2026-12-23 05:26:05,558 WARNING Idk metadata: Invalid candle price
+2026-12-23 05:26:07,950 WARNING Idk metadata: Invalid candle price
+2026-12-23 05:30:02,524 WARNING Idk metadata: Market has closed
+2026-12-23 05:30:03,810 WARNING Idk metadata: Market has closed
+2026-12-23 05:30:04,720 WARNING Idk metadata: Market has closed
+2026-12-23 05:30:06,779 WARNING Idk metadata: Market has closed
+2026-12-23 05:45:02,742 WARNING Idk metadata: Market has closed
+2026-12-23 05:45:03,339 WARNING Idk metadata: Market has closed
+2026-12-23 05:45:05,314 WARNING Idk metadata: Market has closed
+2026-12-23 05:45:05,783 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:07,888 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:10,321 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:12,395 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:14,579 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:16,980 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:19,112 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:21,259 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:23,728 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:25,953 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:28,056 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:30,415 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 05:45:32,660 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:02,698 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:03,577 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:05,294 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:05,671 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:07,299 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:07,674 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:09,404 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:09,763 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:11,412 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:11,770 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:13,515 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:13,862 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:15,526 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:15,869 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:17,607 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:17,933 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:19,619 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:19,947 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:21,699 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:22,011 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:23,706 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:24,020 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:25,781 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:26,098 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:27,787 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:28,103 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:29,860 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:30,190 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:31,871 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:32,200 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:33,953 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:34,280 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:35,969 WARNING Idk metadata: Market has closed
+2026-12-23 06:00:38,302 WARNING Idk metadata: Market has closed
+2026-12-23 06:15:02,037 WARNING Idk metadata: Market has closed
+2026-12-23 06:15:03,246 WARNING Idk metadata: Market has closed
+2026-12-23 06:15:04,678 WARNING Idk metadata: Market has closed
+2026-12-23 06:15:05,984 WARNING Idk metadata: Market has closed
+2026-12-23 06:30:02,529 WARNING Idk metadata: Market has closed
+2026-12-23 06:30:03,058 WARNING Idk metadata: Market has closed
+2026-12-23 06:30:04,674 WARNING Idk metadata: Market has closed
+2026-12-23 06:30:05,192 WARNING Idk metadata: Market has closed
+2026-12-23 06:41:25,397 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:27,721 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:29,964 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:32,448 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:34,691 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:36,835 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:39,141 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:41,531 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:43,585 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:45,941 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:48,497 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:50,572 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:53,018 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:55,306 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:57,408 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:41:59,788 WARNING Idk metadata: Invalid candle price
+2026-12-23 06:45:02,893 WARNING Idk metadata: Market has closed
+2026-12-23 06:45:03,143 WARNING Idk metadata: Market has closed
+2026-12-23 06:45:05,090 WARNING Idk metadata: Market has closed
+2026-12-23 06:45:05,372 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:07,442 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:09,543 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:11,626 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:13,704 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:15,775 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:17,992 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:20,075 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:22,503 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:24,574 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:26,637 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:28,710 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:30,779 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:32,844 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:34,909 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 06:45:36,991 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:02,476 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:03,295 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:04,936 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:05,675 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:07,123 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:07,715 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:09,194 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:09,839 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:11,202 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:11,840 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:13,285 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:13,916 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:15,290 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:15,917 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:17,357 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:17,994 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:19,369 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:20,009 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:21,440 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:22,131 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:23,446 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:24,135 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:25,526 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:26,211 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:27,540 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:28,227 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:29,619 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:30,520 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:31,628 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:32,537 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:33,692 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:34,615 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:35,693 WARNING Idk metadata: Market has closed
+2026-12-23 07:00:37,772 WARNING Idk metadata: Market has closed
+2026-12-23 07:15:02,956 WARNING Idk metadata: Market has closed
+2026-12-23 07:15:03,963 WARNING Idk metadata: Market has closed
+2026-12-23 07:15:05,583 WARNING Idk metadata: Market has closed
+2026-12-23 07:15:06,446 WARNING Idk metadata: Market has closed
+2026-12-23 07:23:11,229 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 07:23:11,230 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 07:23:11,230 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 07:23:11,395 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 07:23:11,395 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 07:23:11,395 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 07:23:13,431 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 07:23:13,752 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 07:23:15,552 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 07:23:16,269 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 07:26:22,267 WARNING Idk metadata: Invalid candle price
+2026-12-23 07:26:24,593 WARNING Idk metadata: Invalid candle price
+2026-12-23 07:30:02,314 WARNING Idk metadata: Market has closed
+2026-12-23 07:30:03,050 WARNING Idk metadata: Market has closed
+2026-12-23 07:30:04,911 WARNING Idk metadata: Market has closed
+2026-12-23 07:30:05,474 WARNING Idk metadata: Market has closed
+2026-12-23 07:45:03,539 WARNING Idk metadata: Market has closed
+2026-12-23 07:45:03,787 WARNING Idk metadata: Market has closed
+2026-12-23 07:45:05,637 WARNING Idk metadata: Market has closed
+2026-12-23 07:45:06,072 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:02,405 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:02,672 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:04,540 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:04,931 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:06,551 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:07,018 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:08,647 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:09,302 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:10,712 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:11,320 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:12,777 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:13,373 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:14,792 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:15,384 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:16,929 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:17,488 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:18,935 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:19,493 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:21,053 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:21,559 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:23,062 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:23,560 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:25,169 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:25,624 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:27,180 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:27,631 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:29,241 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:29,713 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:31,246 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:31,716 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:33,298 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:33,770 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:35,313 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:35,779 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:37,406 WARNING Idk metadata: Market has closed
+2026-12-23 08:00:37,848 WARNING Idk metadata: Market has closed
+2026-12-23 08:15:02,193 WARNING Idk metadata: Market has closed
+2026-12-23 08:15:02,758 WARNING Idk metadata: Market has closed
+2026-12-23 08:15:04,427 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:05,031 WARNING Idk metadata: Market has closed
+2026-12-23 08:15:06,819 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:08,888 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:10,951 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:13,030 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:15,090 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:17,219 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:19,373 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:21,430 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:23,495 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:25,777 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:27,851 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:29,910 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:31,977 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:34,052 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:36,120 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:15:38,190 WARNING Idk metadata: Market has closed
+2026-12-23 08:30:02,276 WARNING Idk metadata: Market has closed
+2026-12-23 08:30:03,554 WARNING Idk metadata: Market has closed
+2026-12-23 08:30:04,460 WARNING Idk metadata: Market has closed
+2026-12-23 08:30:05,729 WARNING Idk metadata: Market has closed
+2026-12-23 08:45:02,828 WARNING Idk metadata: Market has closed
+2026-12-23 08:45:03,656 WARNING Idk metadata: Market has closed
+2026-12-23 08:45:05,045 WARNING Idk metadata: Market has closed
+2026-12-23 08:45:05,889 WARNING Idk metadata: Market has closed
+2026-12-23 08:48:33,352 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:35,397 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:37,453 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:39,517 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:41,579 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:43,608 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:45,650 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:47,694 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:49,732 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:51,768 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:53,814 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:55,853 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:57,898 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:48:59,938 WARNING Idk metadata: Invalid candle price
+2026-12-23 08:55:13,802 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:55:13,802 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 08:55:13,802 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:55:13,977 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:55:13,977 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 08:55:13,977 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:55:15,990 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:55:16,166 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:55:18,058 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:55:18,229 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:57:07,777 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:57:07,778 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 08:57:07,778 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:57:07,944 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:57:07,945 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 08:57:07,945 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 08:57:09,904 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:57:10,107 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:57:11,993 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 08:57:12,181 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:00:02,289 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:04,154 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:04,954 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:07,026 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:07,134 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:09,027 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:09,227 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:11,087 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:11,228 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:13,093 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:13,402 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:15,247 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:15,404 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:17,258 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:17,477 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:19,344 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:19,483 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:21,350 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:21,554 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:23,420 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:23,560 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:25,431 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:25,634 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:27,507 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:27,647 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:29,516 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:29,719 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:31,593 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:31,734 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:33,604 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:33,806 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:35,697 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:35,807 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:37,713 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:37,901 WARNING Idk metadata: Market has closed
+2026-12-23 09:00:39,804 WARNING Idk metadata: Market has closed
+2026-12-23 09:05:23,601 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:05:23,601 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:05:23,601 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:05:23,752 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:05:23,752 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:05:23,752 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:05:25,967 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:05:25,983 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:05:28,044 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:05:28,215 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:13:42,455 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:13:42,455 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:13:42,455 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:13:42,600 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:13:42,601 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:13:42,606 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:13:44,591 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:13:44,734 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:13:46,679 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:13:46,803 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:15:02,404 WARNING Idk metadata: Market has closed
+2026-12-23 09:15:02,715 WARNING Idk metadata: Market has closed
+2026-12-23 09:15:04,524 WARNING Idk metadata: Market has closed
+2026-12-23 09:15:04,853 WARNING Idk metadata: Market has closed
+2026-12-23 09:18:06,298 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:06,298 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:18:06,298 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:06,456 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:06,457 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:18:06,456 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:08,442 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:08,587 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:10,525 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:10,664 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:44,938 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:44,938 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:18:44,938 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:45,101 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:45,101 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:18:45,101 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:18:47,143 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:47,275 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:49,222 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:18:49,347 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:39:52,798 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:39:52,799 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:39:52,799 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:39:52,799 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:39:53,007 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:39:53,008 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:39:53,008 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:39:53,008 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:39:54,989 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:39:55,173 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:39:57,071 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:39:57,241 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:44:49,686 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:44:49,687 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:44:49,687 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:44:49,687 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:44:49,858 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:44:49,858 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:44:49,858 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:44:49,858 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:44:51,832 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:44:52,137 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:44:53,897 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:44:54,239 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:45:02,789 WARNING Idk metadata: Market has closed
+2026-12-23 09:45:03,605 WARNING Idk metadata: Market has closed
+2026-12-23 09:45:05,202 WARNING Idk metadata: Market has closed
+2026-12-23 09:45:06,060 WARNING Idk metadata: Market has closed
+2026-12-23 09:47:00,103 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:02,166 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:04,204 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:06,270 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:08,309 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:10,370 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:12,419 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:14,464 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:16,530 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:18,666 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:20,816 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:22,868 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:24,909 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:26,965 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:29,110 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:31,157 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:33,220 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:35,336 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:37,408 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:39,457 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:41,603 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:43,754 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:45,803 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:47,943 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:50,002 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:52,058 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:54,236 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:56,349 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:47:58,394 WARNING Idk metadata: Invalid candle price
+2026-12-23 09:53:59,871 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:53:59,872 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:53:59,872 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:53:59,872 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:54:00,017 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:54:00,017 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:54:00,018 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:54:00,018 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:54:02,032 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:54:02,172 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:54:04,099 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:54:04,242 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:54:11,029 WARNING Idk metadata: 'Feed' object has no attribute 'force_sell_button'
+2026-12-23 09:55:33,155 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:55:33,156 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:55:33,156 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:55:33,156 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:55:33,314 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:55:33,314 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:55:33,314 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:55:33,314 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:55:35,304 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:55:35,470 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:55:37,385 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:55:37,557 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:56:37,484 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:37,485 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:37,485 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:56:37,487 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:37,683 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:37,683 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:37,684 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:56:37,684 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:39,613 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:56:39,857 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:56:41,726 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:56:41,929 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:56:57,448 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:57,448 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:57,449 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:56:57,449 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:57,629 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:57,629 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:57,629 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:56:57,630 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:56:59,587 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:56:59,789 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:57:01,653 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:57:01,858 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:13,389 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:13,390 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:13,390 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:58:13,390 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:13,549 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:13,550 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:13,550 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:58:13,550 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:15,580 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:15,747 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:17,661 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:17,832 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:42,874 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:42,875 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:42,875 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:58:42,875 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:43,039 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:43,040 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:43,040 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 09:58:43,040 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 09:58:44,993 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:45,206 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:47,055 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 09:58:47,276 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:00:02,153 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:04,058 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:04,729 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:06,144 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:06,733 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:08,149 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:08,804 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:10,221 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:10,816 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:12,231 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:12,881 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:14,298 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:14,890 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:16,314 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:16,955 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:18,389 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:18,966 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:20,398 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:21,036 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:22,464 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:23,039 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:24,471 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:25,096 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:26,542 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:27,106 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:28,550 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:29,172 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:30,631 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:31,175 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:32,644 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:33,251 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:34,735 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:35,265 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:36,740 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:37,333 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:38,813 WARNING Idk metadata: Market has closed
+2026-12-23 10:00:47,567 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:00:47,567 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:00:47,568 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:00:47,568 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:00:47,738 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:00:47,739 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:00:47,739 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:00:47,739 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:00:49,876 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:00:49,911 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:00:51,935 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:00:52,140 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:06:58,657 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:07:55,666 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:07:55,667 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:07:55,667 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:07:55,667 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:07:55,889 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:07:55,889 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:07:55,889 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:07:55,890 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:07:57,958 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:07:58,030 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:08:00,024 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:08:00,102 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:08:21,065 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:08:21,066 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:08:21,066 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:08:21,226 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:08:21,227 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:08:21,228 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:08:23,238 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:08:23,327 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:08:25,303 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:08:25,395 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:11:33,557 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:35,619 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:38,147 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:40,687 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:42,744 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:45,243 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:47,909 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:50,043 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:52,392 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:55,069 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:57,248 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:11:59,379 WARNING Idk metadata: Invalid candle price
+2026-12-23 10:15:02,246 WARNING Idk metadata: Market has closed
+2026-12-23 10:15:03,340 WARNING Idk metadata: Market has closed
+2026-12-23 10:15:04,556 WARNING Idk metadata: Market has closed
+2026-12-23 10:15:05,838 WARNING Idk metadata: Market has closed
+2026-12-23 10:26:10,742 WARNING Idk metadata: Estimate unavailable
+2026-12-23 10:26:10,819 WARNING Idk metadata: Estimate unavailable
+2026-12-23 10:30:03,197 WARNING Idk metadata: Market has closed
+2026-12-23 10:30:03,417 WARNING Idk metadata: Market has closed
+2026-12-23 10:30:06,176 WARNING Idk metadata: Market has closed
+2026-12-23 10:30:06,238 WARNING Idk metadata: Market has closed
+2026-12-23 10:42:39,296 WARNING Idk metadata: Estimate unavailable
+2026-12-23 10:42:39,296 WARNING Idk metadata: Estimate unavailable
+2026-12-23 10:43:49,077 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:43:49,078 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:43:49,078 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:43:49,225 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:43:49,225 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:43:49,225 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:43:51,216 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:43:51,492 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:43:53,271 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:43:53,569 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:03,522 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:03,962 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:06,008 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:06,071 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:08,096 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:08,144 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:10,166 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:10,213 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:12,174 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:12,299 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:14,229 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:14,384 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:16,237 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:16,456 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:18,325 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:18,527 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:20,334 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:20,597 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:22,401 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:22,680 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:24,404 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:24,747 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:26,479 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:26,822 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:28,486 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:28,878 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:30,564 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:30,953 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:32,577 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:33,031 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:34,639 WARNING Idk metadata: Market has closed
+2026-12-23 10:45:35,106 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:45:37,165 WARNING Idk metadata: Market has closed
+2026-12-23 10:51:52,615 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:51:52,615 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:51:52,616 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:51:52,616 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:51:53,027 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:51:53,027 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:51:53,028 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:51:53,028 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:51:54,794 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:51:55,239 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:51:56,856 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:51:57,308 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:52:46,037 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:52:46,038 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:52:46,037 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:52:46,191 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:52:46,191 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 10:52:46,191 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 10:52:48,220 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:52:48,344 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:52:50,291 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 10:52:50,416 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 11:00:02,834 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:02,835 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:04,925 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:04,925 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:06,936 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:06,936 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:08,997 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:08,998 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:11,000 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:11,000 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:13,067 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:13,068 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:15,072 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:15,072 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:17,144 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:17,144 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:19,146 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:19,146 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:21,215 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:21,215 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:23,221 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:23,221 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:25,305 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:25,305 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:27,317 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:27,317 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:29,396 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:29,396 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:31,409 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:31,409 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:33,486 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:33,486 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:35,500 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:35,500 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:37,577 WARNING Idk metadata: Market has closed
+2026-12-23 11:00:37,577 WARNING Idk metadata: Market has closed
+2026-12-23 11:22:03,341 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 11:22:03,341 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 11:22:03,341 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 11:22:03,484 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 11:22:03,485 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 11:22:03,485 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 11:22:05,697 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 11:22:05,697 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 11:22:07,755 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 11:22:08,006 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 11:30:02,085 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:03,751 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:04,143 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:06,057 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:06,151 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:08,220 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:10,334 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:12,399 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:14,407 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:16,472 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:18,479 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:20,543 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:22,556 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:24,622 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:26,630 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:28,692 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:30,697 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:32,762 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:34,767 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:36,834 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:38,847 WARNING Idk metadata: Market has closed
+2026-12-23 11:30:40,927 WARNING Idk metadata: Market has closed
+2026-12-23 11:45:02,411 WARNING Idk metadata: Market has closed
+2026-12-23 11:45:03,709 WARNING Idk metadata: Market has closed
+2026-12-23 11:45:04,596 WARNING Idk metadata: Market has closed
+2026-12-23 11:45:05,843 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:03,230 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:03,976 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:05,295 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:06,057 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:07,302 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:08,064 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:09,375 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:10,124 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:11,382 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:12,130 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:13,454 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:14,202 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:15,455 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:16,204 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:17,515 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:18,295 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:19,528 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:20,306 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:21,606 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:22,427 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:23,669 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:24,435 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:25,741 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:26,490 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:27,743 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:28,493 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:29,806 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:30,555 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:31,807 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:32,557 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:33,890 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:34,671 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:35,892 WARNING Idk metadata: Market has closed
+2026-12-23 12:00:37,993 WARNING Idk metadata: Market has closed
+2026-12-23 12:01:56,634 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:01:58,702 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:02,305 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:04,349 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:06,509 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:08,663 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:10,708 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:12,773 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:14,869 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:16,965 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:19,031 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:21,257 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:23,323 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:25,390 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:27,646 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:29,729 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:31,914 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:34,281 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:36,415 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:38,465 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:40,611 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:42,671 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:44,744 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:46,837 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:48,869 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:50,931 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:52,967 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:55,047 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:57,206 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:06:59,271 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:15:02,528 WARNING Idk metadata: Market has closed
+2026-12-23 12:15:02,949 WARNING Idk metadata: Market has closed
+2026-12-23 12:15:04,601 WARNING Idk metadata: Market has closed
+2026-12-23 12:15:05,026 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:07,115 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:09,194 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:11,261 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:13,348 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:15,507 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:17,577 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:19,635 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:21,709 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:23,770 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:25,835 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:27,899 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:29,989 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:32,049 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:34,158 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:36,251 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:15:38,325 WARNING Idk metadata: Market has closed
+2026-12-23 12:16:40,888 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:42,938 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:45,026 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:47,132 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:49,229 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:51,306 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:53,382 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:55,533 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:57,621 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:16:59,734 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:03,521 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:05,594 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:07,743 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:09,817 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:12,041 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:14,195 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:16,350 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:18,417 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:20,460 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:22,539 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:24,744 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:26,831 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:29,042 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:31,128 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:33,343 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:35,494 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:37,745 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:39,897 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:41,997 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:44,061 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:46,244 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:48,397 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:50,448 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:52,601 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:54,714 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:56,816 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:21:59,046 WARNING Idk metadata: Invalid candle price
+2026-12-23 12:30:02,413 WARNING Idk metadata: Market has closed
+2026-12-23 12:30:02,850 WARNING Idk metadata: Market has closed
+2026-12-23 12:30:04,510 WARNING Idk metadata: Market has closed
+2026-12-23 12:30:04,916 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:06,974 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:09,046 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:11,105 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:13,196 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:15,263 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:17,362 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:19,475 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:21,552 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:23,618 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:26,117 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:28,178 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:30,249 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:32,309 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:34,373 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 12:30:36,438 WARNING Idk metadata: Market has closed
+2026-12-23 12:45:02,633 WARNING Idk metadata: Market has closed
+2026-12-23 12:45:02,866 WARNING Idk metadata: Market has closed
+2026-12-23 12:45:04,736 WARNING Idk metadata: Market has closed
+2026-12-23 12:45:05,003 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:03,291 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:03,431 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:05,369 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:05,494 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:07,371 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:07,495 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:09,448 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:09,588 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:11,459 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:11,601 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:13,548 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:13,674 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:15,561 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:15,687 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:17,651 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:17,778 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:19,652 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:19,792 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:21,733 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:21,872 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:23,738 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:23,879 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:25,963 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:26,228 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:27,966 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:28,231 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:30,045 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:30,340 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:32,055 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:32,351 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:34,129 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:34,426 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:36,140 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:36,438 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:38,218 WARNING Idk metadata: Market has closed
+2026-12-23 13:00:38,530 WARNING Idk metadata: Market has closed
+2026-12-23 13:06:55,425 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:06:57,519 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:06:59,670 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:15:03,013 WARNING Idk metadata: Market has closed
+2026-12-23 13:15:03,044 WARNING Idk metadata: Market has closed
+2026-12-23 13:15:05,152 WARNING Idk metadata: Market has closed
+2026-12-23 13:15:05,363 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:02,500 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:03,850 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:04,583 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:06,080 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:08,083 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:10,162 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:12,211 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:14,300 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:16,306 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:18,386 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:20,401 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:22,469 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:24,483 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:26,561 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:28,563 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:30,731 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:32,734 WARNING Idk metadata: Market has closed
+2026-12-23 13:30:34,827 WARNING Idk metadata: Market has closed
+2026-12-23 13:31:37,337 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:39,374 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:41,428 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:43,775 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:45,831 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:47,899 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:49,946 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:52,016 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:54,103 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:56,489 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:31:58,567 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:02,945 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:05,011 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:07,115 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:09,167 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:11,344 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:13,409 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:15,542 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:17,691 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:19,778 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:21,991 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:24,142 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:26,227 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:28,333 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:30,372 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:32,706 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:34,892 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:37,045 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:39,473 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:41,523 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:43,582 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:45,766 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:47,830 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:50,153 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:52,205 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:54,248 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:56,312 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:36:58,447 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:02,366 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:04,529 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:06,604 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:08,703 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:10,761 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:12,860 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:14,950 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:17,268 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:19,378 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:21,500 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:23,566 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:25,713 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:27,750 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:30,014 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:32,267 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:34,418 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:36,668 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:38,874 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:40,962 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:43,017 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:45,170 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:47,245 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:49,474 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:51,557 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:53,669 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:55,729 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:41:57,869 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:42:00,019 WARNING Idk metadata: Invalid candle price
+2026-12-23 13:45:02,858 WARNING Idk metadata: Market has closed
+2026-12-23 13:45:03,340 WARNING Idk metadata: Market has closed
+2026-12-23 13:45:04,916 WARNING Idk metadata: Market has closed
+2026-12-23 13:45:05,417 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:02,642 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:03,750 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:04,704 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:05,842 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:06,713 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:07,852 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:08,807 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:10,083 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:10,820 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:12,085 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:12,944 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:14,152 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:14,950 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:16,245 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:17,116 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:18,313 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:19,129 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:20,316 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:21,201 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:22,392 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:23,210 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:24,397 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:25,304 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:26,461 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:27,307 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:28,464 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:29,387 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:30,540 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:31,491 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:32,556 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:33,555 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:34,649 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:35,569 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:36,665 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:37,667 WARNING Idk metadata: Market has closed
+2026-12-23 14:00:38,735 WARNING Idk metadata: Market has closed
+2026-12-23 14:11:29,659 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:11:29,660 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:11:29,660 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:11:29,660 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:11:29,816 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:11:29,816 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:11:29,817 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:11:29,817 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:11:31,961 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:11:32,096 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:11:34,026 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:11:34,166 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:13:59,332 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:13:59,333 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:13:59,333 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:13:59,333 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:13:59,496 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:13:59,496 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:13:59,496 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:13:59,497 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:17,353 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:17,353 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:17,354 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:14:17,354 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:17,506 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:17,506 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:17,507 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:14:17,507 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:14:19,535 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:14:19,664 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:14:21,593 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:14:21,719 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:00,718 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:00,719 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:00,719 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:15:00,719 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:00,881 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:00,882 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:00,882 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:15:00,882 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:02,883 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:03,059 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:04,964 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:05,136 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:29,487 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:29,488 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:29,488 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:15:29,488 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:29,660 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:29,660 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:29,661 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:15:29,661 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:15:31,612 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:31,780 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:33,675 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:15:33,861 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:16:18,937 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:16:18,937 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:16:18,938 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:16:18,938 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:16:19,114 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:16:19,115 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:16:19,116 WARNING Idk metadata: 'Machine' object has no attribute 'gambling_puppy'
+2026-12-23 14:16:19,116 WARNING Idk metadata: cannot access local variable 'orders' where it is not associated with a value
+2026-12-23 14:16:21,088 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:16:21,303 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:16:23,162 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'
+2026-12-23 14:16:23,365 WARNING Idk metadata: float() argument must be a string or a real number, not 'NoneType'

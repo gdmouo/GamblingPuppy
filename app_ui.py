@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import ttk, filedialog
 
-from config import (MARKETS, ESTIMATION_METHODS)
+from config import (MARKETS, ESTIMATION_METHODS, KELLY_FRACTIONS, TIME_IN_FORCE_OPTIONS, ENVIRONMENTS)
 
 class AppUI:
     def __init__(self, root, app):
@@ -66,8 +66,8 @@ class AppUI:
         row = ttk.Frame(frame); row.pack(fill='x', pady=5)
         
         ttk.Label(row, text='Environment:', width=14).pack(side='left')
-        self.environment = tk.StringVar(value="Production")
-        self.environment_combo_box = ttk.Combobox(row, textvariable=self.environment, values=["Production","Demo"],state='readonly', width=15)
+        self.environment = tk.StringVar(value=ENVIRONMENTS[0])
+        self.environment_combo_box = ttk.Combobox(row, textvariable=self.environment, values=ENVIRONMENTS,state='readonly', width=15)
         self.environment_combo_box.pack(side='left')
 
         row = ttk.Frame(frame); row.pack(fill='x', pady=3)
@@ -108,11 +108,11 @@ class AppUI:
         leftleft = ttk.LabelFrame(frame, text="Schedule", padding=8)
         leftleft.grid(row=0, column=3, sticky="nsew", padx=(0, 4))
 
-        left = ttk.LabelFrame(frame, text="Machine settings", padding=8)
-        left.grid(row=0, column=5, sticky="nsew", padx=(0, 4))
-
         right = ttk.LabelFrame(frame, text="Extensions", padding=8)
         right.grid(row=0, column=4, sticky="nsew", padx=(4, 0))
+
+        left = ttk.LabelFrame(frame, text="Machine settings", padding=8)
+        left.grid(row=0, column=5, sticky="nsew", padx=(0, 4))
 
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         self.execute_loop_button = ttk.Button(row, text='Execute', command=self.app.execute_machines)
@@ -126,14 +126,12 @@ class AppUI:
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text='Buy time in force: ', width = 15).pack(side='left')
                 
-        self.time_in_force = tk.StringVar(value="immediate_or_cancel")
+        self.time_in_force = tk.StringVar(value=TIME_IN_FORCE_OPTIONS[0])
 
         self.time_in_force_combo = ttk.Combobox(
         row,
         textvariable=self.time_in_force,
-        values=[
-            "immediate_or_cancel","fill_or_kill"
-        ],
+        values=TIME_IN_FORCE_OPTIONS,
         state="readonly",
         width=18
         )
@@ -141,15 +139,11 @@ class AppUI:
 
         row = ttk.Frame(left); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text="Kelly Fraction:", width=13).pack(side="left")
-        self.kelly_fraction = tk.StringVar(value="QUARTER_KELLY")
+        self.kelly_fraction = tk.StringVar(value=KELLY_FRACTIONS[0])
         self.kelly_fraction_combo = ttk.Combobox(
         row,
         textvariable=self.kelly_fraction,
-        values=[
-            "FULL_KELLY",
-            "HALF_KELLY",
-            "QUARTER_KELLY",
-        ],
+        values=KELLY_FRACTIONS,
         state="readonly",
         width=18
         )
@@ -327,7 +321,7 @@ class AppUI:
         row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
         ttk.Label(row, text='Estimation method: ', width = 17).pack(side='left')
         row = ttk.Frame(column); row.pack(fill='x', pady=(6, 2))
-        self.machine_estimation_method[market] = tk.StringVar(value='Historical')
+        self.machine_estimation_method[market] = tk.StringVar(value=ESTIMATION_METHODS[0])
         self.machine_estimation_method_combo[market] = ttk.Combobox(
         row,
         textvariable=self.machine_estimation_method[market],

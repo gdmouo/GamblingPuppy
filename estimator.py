@@ -11,13 +11,14 @@ SECONDS_IN_HOUR = 3600
 HOURS_IN_YEAR = 8760
 DEFAULT_MC_SIMS = 25_000
 VOL_REFRESH_SECONDS = 60
+DRIFT_REFRESH_SECONDS = 60
+EWMA_DECAY_FACTOR = 0.94
+DRIFT_MAX_CLOSES = 1440
 
 class WinEstimator:
-    def __init__(self, series, dada):
+    def __init__(self, series):
         self.series = series
         self.coinbase_api = CoinbaseAPI(series)
-        self.dada = dada
-
         self._volatility_lock = threading.Lock()
         self._volatility_refreshed_at = float("-inf")
         self._drift_refreshed_at = float("-inf")
@@ -33,7 +34,7 @@ class WinEstimator:
 
     def refresh_volatility(self):
         with self._volatility_lock:
-            if time.monotonic() - self._volatility_refreshed_at < 60:
+            if time.monotonic() - self._volatility_refreshed_at < VOL_REFRESH_SECONDS:
                 return
 
             if len(self._closes) <= 0:
@@ -60,7 +61,7 @@ class WinEstimator:
                 raise RuntimeError("Invalid candle prices")
 
             returns = np.diff(np.log(closes))
-            weights = 0.90 ** np.arange(returns.size - 1, -1, -1)
+            weights = EWMA_DECAY_FACTOR ** np.arange(returns.size - 1, -1, -1)
             volatility = np.sqrt(np.average(returns**2, weights=weights))
             if not np.isfinite(volatility) or volatility <= 0:
                 raise RuntimeError("Invalid volatility")
@@ -71,61 +72,52 @@ class WinEstimator:
             self._volatility_refreshed_at = time.monotonic()
 
     def refresh_drift(self, minutes_to_close, strike, current_price):
-        with self._drift_lock:
-            if time.monotonic() - self._drift_refreshed_at < 60:
-                return
-            
-            minute_float = float(minutes_to_close)
-            strike_float = float(strike)
-            price_float = float(current_price)
+        minute_float = float(minutes_to_close)
+        strike_float = float(strike)
+        price_float = float(current_price)
 
-            if minute_float <= 0:
-                raise RuntimeError("Market has closed")
-            if price_float <= 0 or strike_float <= 0:
-                raise ValueError("Price and strike must be positive")
+        if minute_float <= 0:
+            raise RuntimeError("Market has closed")
+        if price_float <= 0 or strike_float <= 0:
+            raise ValueError("Price and strike must be positive")
+
+        with self._drift_lock:
+            if time.monotonic() - self._drift_refreshed_at < DRIFT_REFRESH_SECONDS:
+                return
 
             vol_1m = float(getattr(self, "vol_1m", 0.0) or 0.0)
             if not np.isfinite(vol_1m) or vol_1m <= 0:
                 raise RuntimeError("Invalid vol_1m")
 
-            if len(self._closes_24) <= 0:
-                closes = np.asarray(
-                    self.coinbase_api.get_raw_candles(lookback_hours=24),
-                    dtype=float,
-                )
-                for close in closes:
-                    self._closes_24.append(close)
+            if len(self._closes_24) == 0:
+                raw = np.asarray(self.coinbase_api.get_raw_candles(lookback_hours=24), dtype=float).ravel()
+                if raw.size < 2 or not np.all(np.isfinite(raw) & (raw > 0)):
+                    raise RuntimeError("Invalid initial historical candles")
+                self._closes_24.clear()
+                self._closes_24.extend(raw.tolist())
             else:
-                closes = np.asarray(
-                    self.coinbase_api.get_raw_candle(),
-                    dtype=float,
-                )
-                for close in closes:
-                    self._closes_24.popleft()
+                raw = np.asarray(self.coinbase_api.get_raw_candle(), dtype=float).ravel()
+                if raw.size == 0 or not np.all(np.isfinite(raw) & (raw > 0)):
+                    raise RuntimeError("Invalid candle price")
+                for close in raw.tolist():
+                    if len(self._closes_24) >= DRIFT_MAX_CLOSES:  # cap if needed, or keep maxlen on deque
+                        self._closes_24.popleft()
                     self._closes_24.append(close)
 
-            closes = np.array(self._closes_24)
-
-            if closes.ndim != 1 or closes.size < 2:
+            closes = np.fromiter(self._closes_24, dtype=float, count=len(self._closes_24))
+            if closes.size < 2:
                 raise RuntimeError("Not enough historical candles")
-            if not np.all(np.isfinite(closes) & (closes > 0)):
-                raise RuntimeError("Invalid candle prices")
 
             returns = np.diff(np.log(closes))
-            self.log_returns = returns
-  
-            returns = np.asarray(getattr(self, "log_returns", []), dtype=float)
             returns = returns[np.isfinite(returns)]
-            if returns.size >= 10:
-                raw_mu = float(np.mean(returns))
-            else:
-                raw_mu = 0.0
+            self.log_returns = returns
 
+            raw_mu = float(np.mean(returns)) if returns.size >= 10 else 0.0
             shrink = 0.25
             max_mu_1m = 0.25 * vol_1m
-            mu_1m = float(np.clip(shrink * raw_mu, -max_mu_1m, max_mu_1m))
-            self.drift = mu_1m
+            self.drift = float(np.clip(shrink * raw_mu, -max_mu_1m, max_mu_1m))
             self._drift_refreshed_at = time.monotonic()
+
 
     def prob_historical(self, minutes_to_close, strike, benchmark):
         with self._estimate_lock:
@@ -133,8 +125,8 @@ class WinEstimator:
             price = Decimal(frame["value"])
 
             end = int(time.time()) // 60 * 60
-            start = end - HOURS_IN_YEAR/12 * 3600
-            start = (start // 86400) * 86400
+            start = end - HOURS_IN_YEAR/12 * SECONDS_IN_HOUR
+            start = (start // SECONDS_IN_DAY) * SECONDS_IN_DAY
 
             start_key = str(start)
             coinbase_api = self.coinbase_api

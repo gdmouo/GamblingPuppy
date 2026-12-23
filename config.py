@@ -10,3 +10,6 @@ MARKET_DATA = {
         "cf_tag": 'XRPUSD_RTI'
     }
 }
+KELLY_FRACTIONS = ["FULL_KELLY", "HALF_KELLY", "QUARTER_KELLY"]
+TIME_IN_FORCE_OPTIONS = ["immediate_or_cancel","fill_or_kill"]
+ENVIRONMENTS = ["Demo","Production"]

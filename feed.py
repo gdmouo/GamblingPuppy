@@ -2,6 +2,7 @@ import threading
 from tkinter import messagebox
 import logging
 import time
+import datetime as dt
 from datetime import datetime, timezone
 from feed_ui import (MonitorUI)
 from coinbase_socket import (CoinbaseSocket)
@@ -12,25 +13,31 @@ KS_INTERVAL = 0.1
 API_INTERVAL = 2
 UI_INTERVAL = 0.2
 WIN_RATE_INTERVAL = 10
+MAX_LINES = 200
 
 class Feed:
     def __init__(self, root, panel, series_ticker, login_details, dada):
         self.panel = panel
         self.series_ticker = series_ticker
         self.root = root
+        self.dada = dada
+
         self.ui = MonitorUI(root,panel,series_ticker,self)
 
-        self.dada = dada
-        self.kalshi_api = dada.dada.kalshi_api
-        self.portfolio = None
+        try:
+            self.kalshi_api = dada.kalshi_api
+            self.portfolio = None
 
-        markets = self.kalshi_api.markets(self.series_ticker)['markets']
-        market_data = markets[0]
-        market_ticker = market_data['ticker']
-        self.current_market_ticker = market_ticker
+            markets = self.kalshi_api.markets(self.series_ticker)['markets']
+            market_data = markets[0]
+            market_ticker = market_data['ticker']
+            self.current_market_ticker = market_ticker
 
-        self.kalshi_socket = KalshiSocket(series_ticker,login_details,self.current_market_ticker)
-        self.coinbase_socket = CoinbaseSocket(series_ticker)
+            self.kalshi_socket = KalshiSocket(series_ticker,login_details,self.current_market_ticker)
+            self.coinbase_socket = CoinbaseSocket(series_ticker)
+        except Exception as exc:
+            logging.warning('%s metadata: %s', 'Idk', exc)
+
         self.refresh_cbs_data_thread = threading.Event()
         self.refresh_cbs_data_running = False
         self.refresh_ks_data_thread = threading.Event()
@@ -63,6 +70,7 @@ class Feed:
         self._kbs_lock = threading.Lock()
         self._api_lock = threading.Lock()
         self._ui_lock = threading.Lock()
+        self._text_lock = threading.Lock()
 
         self.yes_estimate_float = None
 
@@ -197,6 +205,7 @@ class Feed:
             try:
                 self.refresh_api_data_loop(interval)
             except Exception as exc:
+                logging.warning('%s metadata: %s', 'Idk', exc)
                 messagebox.showinfo('Error:', str(exc))          
             finally:
                 self.refresh_api_data_thread.set()
@@ -205,12 +214,12 @@ class Feed:
         threading.Thread(target=worker, daemon=True).start()
 
     def refresh_api_data_loop(self, interval):
-        kalshi_api = self.dada.dada.kalshi_api
+        kalshi_api = self.dada.kalshi_api
 
         try:
             self.refresh_api_data(kalshi_api)
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'Idk', exc)
 
         while not self.refresh_api_data_thread.wait(interval):
             try:
@@ -329,46 +338,46 @@ class Feed:
                 self.ui._yes_bid = self.yes_bid_dollars_str
                 self.ui.yes_bid_dollars.config(text=f'{self.yes_bid_dollars_str}')
 
-            if self.dada.gambling_puppy.ui._yes_chance != self.dada.gambling_puppy.yes_estimate:
-                self.dada.gambling_puppy.ui._yes_chance = self.dada.gambling_puppy.yes_estimate
-                self.dada.gambling_puppy.ui.yes_chance.config(text=f'{self.dada.gambling_puppy.yes_estimate}')
+            if self.ui._yes_chance != self.dada.gambling_puppy.yes_estimate:
+                self.ui._yes_chance = self.dada.gambling_puppy.yes_estimate
+                self.ui.yes_chance.config(text=f'{self.dada.gambling_puppy.yes_estimate}')
 
             if self.dada.gambling_puppy.last_order is not None:
                 last_order = self.dada.gambling_puppy.last_order
                 side = last_order["side"]
-                if self.dada.gambling_puppy.ui._side != side:
-                    self.dada.gambling_puppy.ui._side = side
-                    self.dada.gambling_puppy.ui.side.config(text=f'{side}')
+                if self.ui._side != side:
+                    self.ui._side = side
+                    self.ui.side.config(text=f'{side}')
                 limit = last_order["limit"]
-                if self.dada.gambling_puppy.ui._limit != limit:
-                    self.dada.gambling_puppy.ui._limit = limit
-                    self.dada.gambling_puppy.ui.limit.config(text=f'{limit}')
+                if self.ui._limit != limit:
+                    self.ui._limit = limit
+                    self.ui.limit.config(text=f'{limit}')
                 count = last_order["count"]
-                if self.dada.gambling_puppy.ui._count != count:
-                    self.dada.gambling_puppy.ui._count = count
-                    self.dada.gambling_puppy.ui.count.config(text=f'{count}')
+                if self.ui._count != count:
+                    self.ui._count = count
+                    self.ui.count.config(text=f'{count}')
             else:
-                if self.dada.gambling_puppy.ui._side != None:
-                    self.dada.gambling_puppy.ui._side = None
-                    self.dada.gambling_puppy.ui.side.config(text=f'{None}')
-                if self.dada.gambling_puppy.ui._limit != None:
-                    self.dada.gambling_puppy.ui._limit = None
-                    self.dada.gambling_puppy.ui.limit.config(text=f'{None}')
-                if self.dada.gambling_puppy.ui._count != None:
-                    self.dada.gambling_puppy.ui._count = None
-                    self.dada.gambling_puppy.ui.count.config(text=f'{None}')
+                if self.ui._side != None:
+                    self.ui._side = None
+                    self.ui.side.config(text=f'{None}')
+                if self.ui._limit != None:
+                    self.ui._limit = None
+                    self.ui.limit.config(text=f'{None}')
+                if self.ui._count != None:
+                    self.ui._count = None
+                    self.ui.count.config(text=f'{None}')
 
-            if self.dada.gambling_puppy.ui._vol_1m != self.dada.gambling_puppy.estimator.vol_1m:
-                self.dada.gambling_puppy.ui._vol_1m = self.dada.gambling_puppy.estimator.vol_1m
-                self.dada.gambling_puppy.ui.vol_1m.config(text=f'{self.dada.gambling_puppy.estimator.vol_1m}')
+            if self.ui._vol_1m != self.dada.gambling_puppy.estimator.vol_1m:
+                self.ui._vol_1m = self.dada.gambling_puppy.estimator.vol_1m
+                self.ui.vol_1m.config(text=f'{self.dada.gambling_puppy.estimator.vol_1m}')
 
-            if self.dada.gambling_puppy.ui._drift != self.dada.gambling_puppy.estimator.drift:
-                self.dada.gambling_puppy.ui._drift = self.dada.gambling_puppy.estimator.drift
-                self.dada.gambling_puppy.ui.drift.config(text=f'{self.dada.gambling_puppy.estimator.drift}')
+            if self.ui._drift != self.dada.gambling_puppy.estimator.drift:
+                self.ui._drift = self.dada.gambling_puppy.estimator.drift
+                self.ui.drift.config(text=f'{self.dada.gambling_puppy.estimator.drift}')
 
-            if self.dada.gambling_puppy.ui._win_rate != self.win_rate:
-                self.dada.gambling_puppy.ui._win_rate = self.win_rate
-                self.dada.gambling_puppy.ui.win_rate.config(text=f'{self.win_rate}')
+            if self.ui._win_rate != self.win_rate:
+                self.ui._win_rate = self.win_rate
+                self.ui.win_rate.config(text=f'{self.win_rate}')
 
     def start_refresh_ui(self, interval=UI_INTERVAL):
         self.refresh_ui_running = True
@@ -401,8 +410,6 @@ class Feed:
 
         order_count = 0
         win_count = 0
-
-        print("JF")
 
         for order in orders:
             try:
@@ -464,4 +471,20 @@ class Feed:
                 continue
             continue
 
+    def write_to_machine(self, text):
+        line = f'[{dt.datetime.now(dt.timezone.utc).strftime("%H:%M:%S")}] {text}\n'
 
+        def _update():
+            self.ui.app_text.configure(state='normal')
+            self.ui.app_text.insert('1.0', line)
+
+            #self.ui.last_log.config(text=f'{text}')
+
+            line_count = int(self.ui.app_text.index('end-1c').split('.')[0])
+            if line_count > MAX_LINES:
+                self.ui.app_text.delete(f'{MAX_LINES + 1}.0', 'end')
+
+            self.ui.app_text.configure(state='disabled')
+
+        with self._text_lock:
+            self.root.after(0,lambda:_update())
