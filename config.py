@@ -1,13 +1,13 @@
-ESTIMATION_METHODS = ['Historical']
-MARKETS = ['KXBTC15M','KXXRP15M']
+ESTIMATION_METHODS = ['BenchmarkCloseAnchoredHistorical','BenchmarkAvgValueHistorical','BenchmarkCloseHistorical']
+MARKETS = ['KXXRP15M','KXETH15M']
 MARKET_DATA = {
-    'KXBTC15M': {
-        "coinbase_tag": 'BTC',
-        "cf_tag": 'BRTI'
-    },
     'KXXRP15M': {
         "coinbase_tag": 'XRP',
         "cf_tag": 'XRPUSD_RTI'
+    },
+    'KXETH15M': {
+        "coinbase_tag": 'ETH',
+        "cf_tag": 'ETHUSD_RTI'
     }
 }
 KELLY_FRACTIONS = ["FULL_KELLY", "HALF_KELLY", "QUARTER_KELLY"]

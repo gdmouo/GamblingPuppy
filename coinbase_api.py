@@ -2,6 +2,7 @@ import numpy as np
 from datetime import datetime, timezone
 import time
 import requests
+import threading
 from memory import (Memory)
 from config import (MARKET_DATA, MARKETS)
 
@@ -101,8 +102,8 @@ class CoinbaseAPI:
 
         ordered = sorted(candles.values(), key=lambda c: c[0])
 
-        if len(ordered) < 30:
-            raise RuntimeError("Not enough historical candles")
+        #if len(ordered) < 30:
+         #   raise RuntimeError("Not enough historical candles")
 
         timestamps = np.array([c[0] for c in ordered])
 

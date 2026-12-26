@@ -31,7 +31,7 @@ class CoinbaseSocket:
         try:
             asyncio.run(self.connect())
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'coinbase_socket.py', exc)
 
     async def subscribe_to_ticker(self, websocket, tag):
         subscription = {
@@ -76,10 +76,10 @@ class CoinbaseSocket:
 
             except (websockets.ConnectionClosed, OSError, asyncio.TimeoutError) as e:
                 print(f"Connection dropped ({e}). Reconnecting in {backoff}s...")
-                logging.warning('%s metadata: %s', 'Idk', e)
+                logging.warning('%s metadata: %s', 'coinbase_socket.py', e)
             except Exception as e:
                 print(f"Unexpected error ({e}). Reconnecting in {backoff}s...")
-                logging.warning('%s metadata: %s', 'Idk', e)
+                logging.warning('%s metadata: %s', 'coinbase_socket.py', e)
 
             await asyncio.sleep(backoff)
             backoff = min(backoff * 2, max_backoff)

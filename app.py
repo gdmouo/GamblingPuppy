@@ -2,7 +2,6 @@ import threading
 from tkinter import messagebox
 import tkinter as tk
 import datetime as dt
-import tkinter as tk
 import logging
 from logging.handlers import RotatingFileHandler
 from app_ui import (AppUI)
@@ -22,7 +21,6 @@ class App:
         self.machines = {}
         self.login_details = None
         self.machine_settings = None
-        self.market_settings = {market: {} for market in MARKETS}
         self.memory = Memory(FILE)
         self.kalshi_api = None
         self.balance = 0
@@ -31,7 +29,6 @@ class App:
         self.portfolio = None
         self.machines_running = False
         self.extensions = None
-        self.schedule = None
 
         try:
             self.memory.file.parent.mkdir(parents=True, exist_ok=True)
@@ -61,11 +58,6 @@ class App:
 
             machine_settings = data["machine_settings"]
             self.machine_settings = machine_settings
-            market_wait_time=machine_settings.get("wait_time","")
-            ui.market_wait_time.delete(0, tk.END)
-            ui.market_wait_time.insert(
-                0, market_wait_time
-            )
 
             min_balance=machine_settings.get("balance_minimum", "")
             ui.minimum_balance.delete(0, tk.END)
@@ -73,48 +65,75 @@ class App:
                 0, min_balance
             )
 
-            constant_bankroll=machine_settings.get("constant_bankroll", "")
-            ui.constant_bankroll.delete(0, tk.END)
-            ui.constant_bankroll.insert(
-                0, constant_bankroll
-            )
-
-            disable_when=machine_settings.get("disable_when", "")
-            ui.disable_when.delete(0, tk.END)
-            ui.disable_when.insert(
-                0, disable_when
-            )
-
-            minimum_price=machine_settings.get("minimum_price", "")
-            ui.minimum_price.delete(0, tk.END)
-            ui.minimum_price.insert(
-                0, minimum_price
-            )
-
-            for market in MARKETS:
-                self.market_settings[market] = data[f"{market}_settings"]
-
             for m in MARKETS:
                 e = machine_settings.get(f"{m}_edge_minimum", "")
-                ui.machine_edge_min[m].delete(0, tk.END)
-                ui.machine_edge_min[m].insert(
+                market_widgets = ui.market_widgets[m]
+
+                market_widgets["machine_edge_min"].delete(0, tk.END)
+                market_widgets["machine_edge_min"].insert(
                     0, e
                 )
                 e = machine_settings.get(f"{m}_edge_maximum", "")
-                ui.machine_edge_max[m].delete(0, tk.END)
-                ui.machine_edge_max[m].insert(
+                market_widgets["machine_edge_max"].delete(0, tk.END)
+                market_widgets["machine_edge_max"].insert(
                     0, e
                 )
                 e = machine_settings.get(f"{m}_market_cap", "")
-                ui.machine_market_cap[m].delete(0, tk.END)
-                ui.machine_market_cap[m].insert(
+                market_widgets["machine_market_cap"].delete(0, tk.END)
+                market_widgets["machine_market_cap"].insert(
                     0, e
                 )
+                minimum_price=machine_settings.get(f"{m}_minimum_price", "")
+                market_widgets["machine_minimum_price"].delete(0, tk.END)
+                market_widgets["machine_minimum_price"].insert(
+                    0, minimum_price
+                )
+                maximum_price=machine_settings.get(f"{m}_maximum_price", "")
+                market_widgets["machine_maximum_price"].delete(0, tk.END)
+                market_widgets["machine_maximum_price"].insert(
+                    0, maximum_price
+                )
+
+                sit_out_interval_a=machine_settings.get(f"{m}_sit_out_interval_a", "")
+                market_widgets["machine_sit_out_interval_a"].delete(0, tk.END)
+                market_widgets["machine_sit_out_interval_a"].insert(
+                    0, sit_out_interval_a
+                )
+
+                sit_out_interval_b=machine_settings.get(f"{m}_sit_out_interval_b", "")
+                market_widgets["machine_sit_out_interval_b"].delete(0, tk.END)
+                market_widgets["machine_sit_out_interval_b"].insert(
+                    0, sit_out_interval_b
+                )
+
+                vol_interval_a=machine_settings.get(f"{m}_vol_interval_a", "")
+                market_widgets["machine_volatility_interval_a"].delete(0, tk.END)
+                market_widgets["machine_volatility_interval_a"].insert(
+                    0, vol_interval_a
+                )
+
+                vol_interval_b=machine_settings.get(f"{m}_vol_interval_b", "")
+                market_widgets["machine_volatility_interval_b"].delete(0, tk.END)
+                market_widgets["machine_volatility_interval_b"].insert(
+                    0, vol_interval_b
+                )
+                
                 e = machine_settings.get(f"{m}_estimation_method","")
                 if e in ESTIMATION_METHODS:
-                    ui.machine_estimation_method[m].set(e)
+                    market_widgets["machine_estimation_method"].set(e)
 
-                ui.machine_enabled[m].set(self.market_settings[m].get("market_enabled", False))
+                market_widgets["machine_enabled"].set(machine_settings.get(f"{m}_market_enabled", False))
+
+                market_widgets["machine_extensions"]['extension_a']['value'].set(machine_settings.get(f"{m}_extension_a", False))
+                market_widgets["machine_extensions"]['extension_e']['value'].set(machine_settings.get(f"{m}_extension_e", False))
+                market_widgets["machine_extensions"]['extension_g']['value'].set(machine_settings.get(f"{m}_extension_g", False))
+                market_widgets["machine_extensions"]['extension_i']['value'].set(machine_settings.get(f"{m}_extension_i", False))
+
+                market_widgets["machine_regimes"]['regime_a']['value'].set(machine_settings.get(f"{m}_regime_a", False))
+                market_widgets["machine_regimes"]['regime_b']['value'].set(machine_settings.get(f"{m}_regime_b", False))
+                market_widgets["machine_regimes"]['regime_c']['value'].set(machine_settings.get(f"{m}_regime_c", False))
+                market_widgets["machine_regimes"]['regime_d']['value'].set(machine_settings.get(f"{m}_regime_d", False))
+                market_widgets["machine_regimes"]['regime_e']['value'].set(machine_settings.get(f"{m}_regime_e", False))
 
             kelly_fraction = machine_settings.get("kelly_fraction","")
             if kelly_fraction in KELLY_FRACTIONS:
@@ -129,53 +148,18 @@ class App:
 
             extensions = data["extensions"]
             self.extensions = extensions
-            extension_a=extensions.get("extension_a", False)
-            ui.extension_a_bool.set(extension_a)
-            
+
             extension_b=extensions.get("extension_b", False)
             ui.extension_b_bool.set(extension_b)
-
-            extension_c=extensions.get("extension_c", False)
-            ui.extension_c_bool.set(extension_c)
 
             extension_d=extensions.get("extension_d", False)
             ui.extension_d_bool.set(extension_d)
 
-            extension_e=extensions.get("extension_e", False)
-            ui.extension_e_bool.set(extension_e)
+            extension_c=extensions.get("extension_c", False)
+            ui.extension_c_bool.set(extension_c)
 
-            extension_f=extensions.get("extension_f", False)
-            ui.extension_f_bool.set(extension_f)
-
-            extension_g=extensions.get("extension_g", False)
-            ui.extension_g_bool.set(extension_g)
-
-            extension_h=extensions.get("extension_h", False)
-            ui.extension_h_bool.set(extension_h)
-
-            extension_i=extensions.get("extension_i", False)
-            ui.extension_i_bool.set(extension_i)
-
-            schedule = data["schedule"]
-            self.schedule = schedule
-
-            regime_a=schedule.get("regime_a", False)
-            ui.regime_a_bool.set(regime_a)
-
-            regime_b=schedule.get("regime_b", False)
-            ui.regime_b_bool.set(regime_b)
-
-            regime_c=schedule.get("regime_c", False)
-            ui.regime_c_bool.set(regime_c)
-
-            regime_d=schedule.get("regime_d", False)
-            ui.regime_d_bool.set(regime_d)
-
-            regime_e=schedule.get("regime_e", False)
-            ui.regime_e_bool.set(regime_e)
-            
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'app.py', exc)
 
     def save_memory(self):
         try:
@@ -189,65 +173,57 @@ class App:
             data["login_details"] = self.login_details
             machine_settings = {
                 "balance_minimum": str(ui.minimum_balance.get().strip()),
-                "constant_bankroll": str(ui.constant_bankroll.get().strip()),
-                "disable_when": str(ui.disable_when.get().strip()),
-                "minimum_price": str(ui.minimum_price.get().strip()),
-                "wait_time": str(ui.market_wait_time.get()),
                 "kelly_fraction": ui.kelly_fraction.get(),
                 "time_in_force": ui.time_in_force.get(),
             }
+
             for m in MARKETS:
+                market_widgets = ui.market_widgets[m]
                 machine_settings.update({
-                    f"{m}_edge_minimum": str(ui.machine_edge_min[m].get()),
-                    f"{m}_edge_maximum": str(ui.machine_edge_max[m].get()),
-                    f"{m}_market_cap": str(ui.machine_market_cap[m].get().strip()),
-                    f"{m}_estimation_method": ui.machine_estimation_method[m].get(),
+                    f"{m}_edge_minimum": str(market_widgets["machine_edge_min"].get()),
+                    f"{m}_edge_maximum": str(market_widgets["machine_edge_max"].get()),
+                    f"{m}_market_cap": str(market_widgets["machine_market_cap"].get().strip()),
+                    f"{m}_estimation_method": market_widgets["machine_estimation_method"].get(),
+                    f"{m}_minimum_price": str(market_widgets["machine_minimum_price"].get().strip()),
+                    f"{m}_maximum_price": str(market_widgets["machine_maximum_price"].get().strip()),
+                    f"{m}_sit_out_interval_a": str(market_widgets["machine_sit_out_interval_a"].get().strip()),
+                    f"{m}_sit_out_interval_b": str(market_widgets["machine_sit_out_interval_b"].get().strip()),
+                    f"{m}_vol_interval_a": str(market_widgets["machine_volatility_interval_a"].get().strip()),
+                    f"{m}_vol_interval_b": str(market_widgets["machine_volatility_interval_b"].get().strip()),
+                    f"{m}_market_enabled": market_widgets['machine_enabled'].get(),
+                    f"{m}_extension_a": market_widgets['machine_extensions']['extension_a']['value'].get(),
+                    f"{m}_extension_e": market_widgets['machine_extensions']['extension_e']['value'].get(),
+                    f"{m}_extension_g": market_widgets['machine_extensions']['extension_g']['value'].get(),
+                    f"{m}_extension_i": market_widgets['machine_extensions']['extension_i']['value'].get(),
+                    f"{m}_regime_a": market_widgets['machine_regimes']['regime_a']['value'].get(),
+                    f"{m}_regime_b":market_widgets['machine_regimes']['regime_b']['value'].get(),
+                    f"{m}_regime_c": market_widgets['machine_regimes']['regime_c']['value'].get(),
+                    f"{m}_regime_d": market_widgets['machine_regimes']['regime_d']['value'].get(),
+                    f"{m}_regime_e": market_widgets['machine_regimes']['regime_e']['value'].get()
                 })
+
             self.machine_settings = machine_settings
             data["machine_settings"] = self.machine_settings
 
             extensions = {
-                "extension_a": ui.extension_a_bool.get(),
                 "extension_b": ui.extension_b_bool.get(),
-                "extension_c": ui.extension_c_bool.get(),
                 "extension_d": ui.extension_d_bool.get(),
-                "extension_e": ui.extension_e_bool.get(),
-                "extension_f": ui.extension_f_bool.get(),
-                "extension_g": ui.extension_g_bool.get(),
-                "extension_h": ui.extension_h_bool.get(),
-                "extension_i": ui.extension_i_bool.get()
+                "extension_c": ui.extension_c_bool.get(),
             }
+
             self.extensions = extensions
             data["extensions"] = self.extensions
 
-            schedule = {
-                "regime_a": ui.regime_a_bool.get(),
-                "regime_b": ui.regime_b_bool.get(),
-                "regime_c": ui.regime_c_bool.get(),
-                "regime_d": ui.regime_d_bool.get(),
-                "regime_e": ui.regime_e_bool.get(),
-            }
-            self.schedule = schedule
-            data["schedule"] = self.schedule
-
-            for m in MARKETS:
-                s = {
-                    "market_enabled": ui.machine_enabled[m].get()
-                }
-                self.market_settings[m] = s
-
-            for market in MARKETS:
-                data[f"{market}_settings"] = self.market_settings[market]
-
             self.memory.save_to_file(data)
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'app.py', exc)
 
     def run_worker(self, job, success, error=None):
         def worker():
             try:
                 result = job()
             except Exception as exc:
+                logging.warning('%s metadata: %s', 'app.py', exc)
                 self.root.after(0, lambda e=str(exc):
                                 (error(e) if error else messagebox.showinfo('Error:', e)))
             else:
@@ -256,10 +232,10 @@ class App:
 
     def init_machines(self):
         ui = self.ui
-        panel_index = 0
+        panel_index = 1
         for market in MARKETS:
             self.machines.update({market: Machine(self.root, ui.machine_panels[panel_index], market, self.login_details, self)})
-            panel_index+=1
+            panel_index+=2
 
     def connect_to_api(self):
         ui = self.ui
@@ -284,6 +260,9 @@ class App:
             ui.api_connection_label.config(text='Connected')
             ui.connect_button.configure(state='disabled')
             ui.browse_button.configure(state='disabled')
+            ui.environment_combo_box.state(["disabled"])
+            ui.api_key_entry.configure(state='disabled')
+            ui.private_key_path_entry.configure(state='disabled')
 
         self.run_worker(job, success,
             lambda error: (self.ui.api_connection_label.config(text='Not connected'),
@@ -310,7 +289,7 @@ class App:
         enabled_machines = []
 
         for m in MARKETS:
-            if self.market_settings[m].get("market_enabled", False):
+            if self.machine_settings.get(f"{m}_market_enabled", False):
                 enabled_machines.append(self.machines[m])
 
         if not enabled_machines:
@@ -344,6 +323,7 @@ class App:
             try:
                 self.refresh_balance_loop(kalshi_api, interval)
             except Exception as exc:
+                logging.warning('%s metadata: %s', 'app.py', exc)
                 messagebox.showinfo('Error:', str(exc))        
             finally:
                 self.refresh_balance_thread.set()
@@ -355,12 +335,13 @@ class App:
         try:
             self.refresh_balance(api)
         except Exception as exc:
-            logging.warning('%s metadata: %s', exc)
+            logging.warning('%s metadata: %s', 'app.py', exc)
 
         while not self.refresh_balance_thread.wait(interval):
             try:
                 self.refresh_balance(api)
-            except Exception:
+            except Exception as exc:
+                logging.warning('%s metadata: %s', 'app.py', exc)
                 continue
             continue
 

@@ -72,19 +72,19 @@ class KalshiSocket:
         try:
             asyncio.run(self.connect())
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'kalshi_socket.py', exc)
 
     def add_market(self, ticker):
         try:
             asyncio.run(self.add_market_subscription(self.ws,ticker))
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'kalshi_socket.py', exc)
 
     def delete_market(self, ticker):
         try:
             asyncio.run(self.delete_market_subscription(self.ws,ticker))
         except Exception as exc:
-            print(str(exc))
+            logging.warning('%s metadata: %s', 'kalshi_socket.py', exc)
  
     async def subscribe_to_benchmarks(self, websocket, index_ids):
         subscription = {
@@ -192,12 +192,12 @@ class KalshiSocket:
                         await self.process_message(message)
 
             except (websockets.ConnectionClosed, OSError, asyncio.TimeoutError) as e:
-                logging.warning('%s metadata: %s', 'Idk', e)
+                logging.warning('%s metadata: %s', 'kalshi_socket.py', e)
                 print(f"Connection dropped ({e}). Reconnecting in {backoff}s...")
             except Exception as e:
-                logging.warning('%s metadata: %s', 'Idk', e)
+                logging.warning('%s metadata: %s', 'kalshi_socket.py', e)
                 print(f"Unexpected error ({e}). Reconnecting in {backoff}s...")
 
             await asyncio.sleep(backoff)
-            backoff = min(backoff * 2, max_backoff)  # Exponential backoff
+            backoff = min(backoff * 2, max_backoff)  
 

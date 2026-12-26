@@ -21,25 +21,27 @@ class Memory:
                 json.dump(item, file, indent=4)   
 
     def get_file_data(self, is_list):
-        if self.file.exists() and self.file.stat().st_size > 0:
-            with open(self.file, "r", encoding="utf-8") as file:
-                data = json.load(file)
-        else:
-            if is_list == True:
-                data = []
-            else: 
-                data = {}
+        with self._save_lock:
+            if self.file.exists() and self.file.stat().st_size > 0:
+                with open(self.file, "r", encoding="utf-8") as file:
+                    data = json.load(file)
+            else:
+                if is_list == True:
+                    data = []
+                else: 
+                    data = {}
 
-        return data
+            return data
 
     def append_file(self, item):
-        if self.file.exists() and self.file.stat().st_size > 0:
-            with open(self.file, "r", encoding="utf-8") as file:
-                data = json.load(file)
-        else:
-            data = []  # Start with an empty list if missing or empty
+        with self._save_lock:
+            if self.file.exists() and self.file.stat().st_size > 0:
+                with open(self.file, "r", encoding="utf-8") as file:
+                    data = json.load(file)
+            else:
+                data = []  # Start with an empty list if missing or empty
 
-        data.append(item)
+            data.append(item)
 
-        with open(self.file, "w", encoding="utf-8") as file:
-            json.dump(data, file, indent=4)
+            with open(self.file, "w", encoding="utf-8") as file:
+                json.dump(data, file, indent=4)

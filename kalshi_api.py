@@ -129,13 +129,11 @@ class KalshiAPI:
             for entry in portfolio.get("balance_breakdown", [])
         }
         index_balance = balances_by_exchange.get(index)
-        required = estimated_total
-        shortfall = (Decimal(float(required) - float(index_balance))).quantize(Decimal("0.0001"), rounding=ROUND_UP)
-        candidates = [(amount, source) for source, amount in balances_by_exchange.items() if source != index and amount >= shortfall]
-        _, source = max(candidates)
-
-        transfer_id = str(uuid4())
-
         if index_balance < estimated_total:
+            required = estimated_total
+            shortfall = (Decimal(float(required) - float(index_balance))).quantize(Decimal("0.0001"), rounding=ROUND_UP)
+            candidates = [(amount, source) for source, amount in balances_by_exchange.items() if source != index and amount >= shortfall]
+            _, source = max(candidates)
+            transfer_id = str(uuid4())
             self.transfer_between_indexes(source, index, shortfall, transfer_id)
         return
